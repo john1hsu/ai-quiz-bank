@@ -1,0 +1,20 @@
+id: ai-000735
+area: deep-learning
+kind: mechanism
+topic: Variational autoencoder
+topic_type: Architecture
+maturity: established
+true_statement: A VAE's log-likelihood equals the ELBO plus the KL divergence from its encoder's approximate posterior to the true posterior, so the ELBO is a lower bound on the log-likelihood.
+false_statement: A VAE's log-likelihood equals the ELBO minus the KL divergence from its encoder's approximate posterior to the true posterior, so the ELBO is an upper bound on the log-likelihood.
+explanation: A KL divergence is never negative, so the gap can only push the ELBO below the true value. Raising the ELBO therefore improves the generative model and pulls the encoder's posterior toward the true one at the same time.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/variational-autoencoder.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 3adbba90af16d23b00047d505fd1bea97d2171d8
+concepts:
+- kt:variational-autoencoder
+- kt:variational-inference
+difficulty: 3
+created: '2026-11-30'
+status: active

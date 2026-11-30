@@ -1,0 +1,20 @@
+id: ai-000655
+area: ml-foundations
+kind: mechanism
+topic: Gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: For a convex function with L-Lipschitz gradient, gradient descent with a fixed step below 1/L converges at an O(1/k) rate, and strong convexity upgrades this to geometric convergence.
+false_statement: For a convex function with L-Lipschitz gradient, gradient descent with a fixed step below 1/L converges geometrically, and only strong convexity guarantees the slower O(1/k) rate.
+explanation: Plain smooth convexity gives an error bound shrinking like 1/k, so accuracy ε costs O(1/ε) iterations. Strong convexity adds curvature everywhere, so the error falls by a constant factor each step, at a rate that worsens with the condition number L/m.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/gradient-descent.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 07fa0e60e81c95a3eb2a22d53a2bb7a0a9aedd98
+concepts:
+- kt:gradient-descent
+- kt:mathematical-optimization
+difficulty: 3
+created: '2026-11-30'
+status: active

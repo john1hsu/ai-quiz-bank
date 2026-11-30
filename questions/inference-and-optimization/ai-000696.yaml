@@ -1,0 +1,22 @@
+id: ai-000696
+area: inference-and-optimization
+kind: origin
+topic: Prefix caching
+topic_type: Technique
+maturity: established
+true_statement: SGLang's RadixAttention (NeurIPS 2024) stores cached prefixes in a radix tree, while vLLM's automatic prefix caching identifies reusable KV blocks by hashing them.
+false_statement: vLLM's automatic prefix caching stores cached prefixes in a radix tree, while SGLang's RadixAttention (NeurIPS 2024) identifies reusable KV blocks by hashing them.
+explanation: 'RadixAttention made multi-level prefix reuse an automatic runtime feature: a request walks the tree to its longest cached prefix and computes only the rest. vLLM reaches the same goal without an explicit tree by chaining block hashes.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/prefix-caching.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: edbc212235890eded95e166d9632923a2b118425
+concepts:
+- kt:prefix-caching
+- kt:sglang
+- kt:vllm
+- kt:sglang-efficient-execution-of-structured-language-model-programs
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,22 @@
+id: ai-000729
+area: agents-and-tool-use
+kind: origin
+topic: SWE-agent
+topic_type: Tool
+maturity: established
+true_statement: SWE-agent's Princeton-led authors (NeurIPS 2024) argued language-model agents are a new kind of end user that works better through purpose-built agent-computer interfaces, with model weights left unchanged.
+false_statement: SWE-agent's Princeton-led authors (NeurIPS 2024) argued language-model agents are a new kind of end user that works better after fine-tuning on human shell transcripts, with the interface left unchanged.
+explanation: 'The analogy is to human-computer interfaces: a plain Linux shell suits people but floods a model with noisy output. All of SWE-agent''s gains came from the command set and feedback around an unmodified model.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/swe-agent.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: d1632083001729642cfa9f7e4b595f2855d71205
+concepts:
+- kt:swe-agent
+- kt:swe-agent-agent-computer-interfaces-enable-automated-software-engineering
+- kt:princeton-university
+- kt:tool-use
+difficulty: 1
+created: '2026-11-30'
+status: active

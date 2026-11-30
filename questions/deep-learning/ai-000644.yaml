@@ -1,0 +1,21 @@
+id: ai-000644
+area: deep-learning
+kind: origin
+topic: Layer normalization
+topic_type: Technique
+maturity: established
+true_statement: Jimmy Ba, Jamie Kiros and Geoffrey Hinton proposed layer normalization in 2016 to keep batch normalization's speed-ups without its dependence on mini-batch size.
+false_statement: Sergey Ioffe and Christian Szegedy proposed layer normalization in 2016 to keep batch normalization's speed-ups without its dependence on mini-batch size.
+explanation: Ioffe and Szegedy are the batch normalization authors; layer normalization came from Ba, Kiros and Hinton as a fix for batch norm's weak spots, small or variable batches and recurrent networks.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/layer-normalization.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 5ce0f07b8ae493a13b1c51df034f4553947fd638
+concepts:
+- kt:layer-normalization
+- kt:geoffrey-hinton
+- kt:batch-normalization
+difficulty: 1
+created: '2026-11-30'
+status: active

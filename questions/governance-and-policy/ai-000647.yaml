@@ -1,0 +1,21 @@
+id: ai-000647
+area: governance-and-policy
+kind: origin
+topic: Datasheets for datasets
+topic_type: Technique
+maturity: established
+true_statement: Timnit Gebru and colleagues proposed datasheets for datasets in 2018, borrowing the idea from electronics, where every component ships with a sheet of its characteristics and recommended uses.
+false_statement: Timnit Gebru and colleagues proposed datasheets for datasets in 2018, borrowing the idea from pharmacy, where every drug ships with a leaflet of its ingredients and recommended doses.
+explanation: 'The electronics analogy is the point of the name: nobody would use a component without knowing its operating limits, so nobody should train on a dataset without knowing its contents and intended uses. The authors also cited medical trial-reporting standards, but the name comes from electronics.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/datasheets-for-datasets.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 431d24b5bfb0744a28e52eed918dbd5e3281257d
+concepts:
+- kt:datasheets-for-datasets
+- kt:timnit-gebru
+- kt:datasheets-for-datasets-paper
+difficulty: 1
+created: '2026-11-30'
+status: active

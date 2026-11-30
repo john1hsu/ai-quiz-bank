@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 642,
- "active": 642,
+ "count": 733,
+ "active": 733,
  "questions": [
   {
    "id": "ai-000001",
@@ -10634,6 +10634,1524 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/pipeline-parallelism.html"
+  },
+  {
+   "id": "ai-000644",
+   "area": "deep-learning",
+   "kind": "origin",
+   "topic": "Layer normalization",
+   "t": "Jimmy Ba, Jamie Kiros and Geoffrey Hinton proposed layer normalization in 2016 to keep batch normalization's speed-ups without its dependence on mini-batch size.",
+   "f": "Sergey Ioffe and Christian Szegedy proposed layer normalization in 2016 to keep batch normalization's speed-ups without its dependence on mini-batch size.",
+   "x": "Ioffe and Szegedy are the batch normalization authors; layer normalization came from Ba, Kiros and Hinton as a fix for batch norm's weak spots, small or variable batches and recurrent networks.",
+   "concepts": [
+    "kt:layer-normalization",
+    "kt:geoffrey-hinton",
+    "kt:batch-normalization"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/layer-normalization.html"
+  },
+  {
+   "id": "ai-000645",
+   "area": "deep-learning",
+   "kind": "mechanism",
+   "topic": "Layer normalization",
+   "t": "In a recurrent network, layer normalization computes its statistics afresh at every time step from that step's summed inputs, so sequences of varying length pose no problem.",
+   "f": "In a recurrent network, layer normalization keeps separate running statistics for every time step, so sequences of varying length need padding to a fixed maximum.",
+   "x": "Keeping per-time-step statistics is exactly what makes batch normalization awkward in RNNs. Because LN only looks at the current example's own units, it needs no stored statistics and was reported to stabilise hidden-state dynamics.",
+   "concepts": [
+    "kt:layer-normalization",
+    "kt:recurrent-neural-network",
+    "kt:batch-normalization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/layer-normalization.html"
+  },
+  {
+   "id": "ai-000646",
+   "area": "deep-learning",
+   "kind": "evidence",
+   "topic": "Layer normalization",
+   "t": "RMSNorm drops layer normalization's mean subtraction and keeps only rescaling by the root mean square, and its authors found it matched LN's accuracy while running 7% to 64% faster.",
+   "f": "RMSNorm drops layer normalization's rescaling and keeps only mean subtraction, and its authors found it matched LN's accuracy while running 7% to 64% faster.",
+   "x": "Zhang and Sennrich bet that re-centering was the unnecessary part and re-scaling invariance did the useful work. Removing the mean reduction saves per-token compute, which adds up in large models.",
+   "concepts": [
+    "kt:layer-normalization",
+    "kt:rmsnorm"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/layer-normalization.html"
+  },
+  {
+   "id": "ai-000647",
+   "area": "governance-and-policy",
+   "kind": "origin",
+   "topic": "Datasheets for datasets",
+   "t": "Timnit Gebru and colleagues proposed datasheets for datasets in 2018, borrowing the idea from electronics, where every component ships with a sheet of its characteristics and recommended uses.",
+   "f": "Timnit Gebru and colleagues proposed datasheets for datasets in 2018, borrowing the idea from pharmacy, where every drug ships with a leaflet of its ingredients and recommended doses.",
+   "x": "The electronics analogy is the point of the name: nobody would use a component without knowing its operating limits, so nobody should train on a dataset without knowing its contents and intended uses. The authors also cited medical trial-reporting standards, but the name comes from electronics.",
+   "concepts": [
+    "kt:datasheets-for-datasets",
+    "kt:timnit-gebru",
+    "kt:datasheets-for-datasets-paper"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/datasheets-for-datasets.html"
+  },
+  {
+   "id": "ai-000648",
+   "area": "governance-and-policy",
+   "kind": "mechanism",
+   "topic": "Datasheets for datasets",
+   "t": "A datasheet's questions are open-ended and explicitly not a checklist, and filling one in is meant to stay manual because the creators' reflection is part of the purpose.",
+   "f": "A datasheet's questions are yes/no items forming a compliance checklist, and filling one in is meant to be automated so documentation adds no work for creators.",
+   "x": "The authors wanted creators to think about motivation, consent, sampling and misuse while building the data, ideally answering each section at the matching lifecycle stage. Automating it would skip the reflection that surfaces problems.",
+   "concepts": [
+    "kt:datasheets-for-datasets"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/datasheets-for-datasets.html"
+  },
+  {
+   "id": "ai-000649",
+   "area": "governance-and-policy",
+   "kind": "figure",
+   "topic": "Datasheets for datasets",
+   "t": "In a March 2023 snapshot of Hugging Face, only 30.9% of dataset repositories had a non-empty dataset card, yet those repositories drew 95.0% of downloads.",
+   "f": "In a March 2023 snapshot of Hugging Face, 95.0% of dataset repositories had a non-empty dataset card, yet those repositories drew only 30.9% of downloads.",
+   "x": "Documentation is concentrated in the popular datasets, so most repositories are undocumented while most actual use touches documented data. The same ICLR 2024 study found the creation and usage-considerations sections were the least completed.",
+   "concepts": [
+    "kt:datasheets-for-datasets",
+    "kt:dataset-cards",
+    "kt:hugging-face-hub"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/datasheets-for-datasets.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000650",
+   "area": "inference-and-optimization",
+   "kind": "mechanism",
+   "topic": "Triton Inference Server",
+   "t": "In Triton Inference Server, stateless models use the dynamic batcher, while stateful models whose requests must reach the same model instance in order use the sequence batcher.",
+   "f": "In Triton Inference Server, stateful models use the dynamic batcher, while stateless models whose requests can go to any model instance in any order use the sequence batcher.",
+   "x": "The dynamic batcher can freely merge independent requests into one batch, optionally waiting a bounded queue delay for more. A stateful model needs every request of a sequence routed to the instance holding its state, which is what the sequence batcher guarantees.",
+   "concepts": [
+    "kt:triton-inference-server",
+    "kt:model-serving"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/triton-inference-server.html"
+  },
+  {
+   "id": "ai-000651",
+   "area": "inference-and-optimization",
+   "kind": "application",
+   "topic": "Triton Inference Server",
+   "t": "Triton ensembles chain models into a fixed pipeline or directed acyclic graph, and Business Logic Scripting was added so Python code could add loops, conditionals and data-dependent calls.",
+   "f": "Triton's Business Logic Scripting chains models into a fixed pipeline or directed acyclic graph, and ensembles were added so Python code could add loops, conditionals and data-dependent calls.",
+   "x": "An ensemble suits a static preprocess, model, postprocess flow. When the next step depends on an intermediate result, a Python-backend model using BLS calls other served models itself, though circular calls can deadlock.",
+   "concepts": [
+    "kt:triton-inference-server",
+    "kt:model-serving"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/triton-inference-server.html"
+  },
+  {
+   "id": "ai-000652",
+   "area": "inference-and-optimization",
+   "kind": "evidence",
+   "topic": "Triton Inference Server",
+   "t": "Orca's authors argued that Triton's request-level batching suits text generation poorly, since requests that finish early wait for the whole batch and new arrivals cannot join a running batch.",
+   "f": "Orca's authors argued that Triton's request-level batching suits image classification poorly, since requests that finish early wait for the whole batch and new arrivals cannot join a running batch.",
+   "x": "Generated outputs vary in length, so a batch is only as fast as its longest request. That critique led to iteration-level scheduling, which now lives mostly inside LLM engines like vLLM and TensorRT-LLM that Triton hosts as backends.",
+   "concepts": [
+    "kt:triton-inference-server",
+    "kt:orca-serving-system",
+    "kt:batching-and-paged-attention"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/triton-inference-server.html"
+  },
+  {
+   "id": "ai-000653",
+   "area": "ml-foundations",
+   "kind": "origin",
+   "topic": "Gradient descent",
+   "t": "Gradient descent is usually credited to Augustin-Louis Cauchy in 1847, while its stochastic form descends from Robbins and Monro's 1951 stochastic approximation method.",
+   "f": "Gradient descent is usually credited to Robbins and Monro in 1951, while its stochastic form descends from Augustin-Louis Cauchy's 1847 stochastic approximation method.",
+   "x": "Cauchy's short note minimised a function by stepping against its partial derivatives, aimed at computing planetary orbits. A century later Robbins and Monro handled functions seen only through noisy measurements with shrinking steps, the template for SGD.",
+   "concepts": [
+    "kt:gradient-descent",
+    "kt:augustin-louis-cauchy",
+    "kt:stochastic-gradient-descent"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/gradient-descent.html"
+  },
+  {
+   "id": "ai-000654",
+   "area": "ml-foundations",
+   "kind": "evidence",
+   "topic": "Gradient descent",
+   "t": "Minimising f(x) = x² by gradient descent, a learning rate of 1.1 overshoots so much that the iterate diverges, while a rate of 0.2 gets close to the minimum within 10 steps.",
+   "f": "Minimising f(x) = x² by gradient descent, a learning rate of 0.2 overshoots so much that the iterate diverges, while a rate of 1.1 gets close to the minimum within 10 steps.",
+   "x": "Each step multiplies x by (1 − 2η), so once η passes 1 the factor exceeds 1 in magnitude and x grows with alternating sign. Too small a rate is also bad: 0.05 is still far away after 10 steps.",
+   "concepts": [
+    "kt:gradient-descent",
+    "kt:loss-function"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/gradient-descent.html"
+  },
+  {
+   "id": "ai-000655",
+   "area": "ml-foundations",
+   "kind": "mechanism",
+   "topic": "Gradient descent",
+   "t": "For a convex function with L-Lipschitz gradient, gradient descent with a fixed step below 1/L converges at an O(1/k) rate, and strong convexity upgrades this to geometric convergence.",
+   "f": "For a convex function with L-Lipschitz gradient, gradient descent with a fixed step below 1/L converges geometrically, and only strong convexity guarantees the slower O(1/k) rate.",
+   "x": "Plain smooth convexity gives an error bound shrinking like 1/k, so accuracy ε costs O(1/ε) iterations. Strong convexity adds curvature everywhere, so the error falls by a constant factor each step, at a rate that worsens with the condition number L/m.",
+   "concepts": [
+    "kt:gradient-descent",
+    "kt:mathematical-optimization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/gradient-descent.html"
+  },
+  {
+   "id": "ai-000656",
+   "area": "prompting-and-reasoning",
+   "kind": "definition",
+   "topic": "Zero-shot prompting",
+   "t": "In zero-shot prompting the zero counts solved demonstrations in the prompt; the model still learned from vast pretraining data, and its weights stay unchanged at use time.",
+   "f": "In zero-shot prompting the zero counts training examples for the task; the model is briefly fine-tuned on the instruction alone before it answers.",
+   "x": "The term comes from the GPT-3 spectrum of zero, one and few demonstrations, all without gradient updates. It shares a name with zero-shot learning in the classic sense but is about what sits in the context window, not about training data.",
+   "concepts": [
+    "kt:zero-shot-prompting",
+    "kt:in-context-learning",
+    "kt:zero-shot-learning",
+    "kt:language-models-are-few-shot-learners"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-prompting.html"
+  },
+  {
+   "id": "ai-000657",
+   "area": "prompting-and-reasoning",
+   "kind": "evidence",
+   "topic": "Zero-shot prompting",
+   "t": "In the 2020 GPT-3 experiments, zero-shot accuracy rose steadily with model size but few-shot accuracy rose faster, so the gap between the settings tended to widen as models grew.",
+   "f": "In the 2020 GPT-3 experiments, few-shot accuracy rose steadily with model size but zero-shot accuracy rose faster, so the gap between the settings tended to shrink as models grew.",
+   "x": "Larger models were better at exploiting demonstrations in context, which is why the paper's title stresses few-shot learning. Brown et al. still called zero-shot the most convenient setting, though at times unfairly hard because an instruction can leave the format ambiguous.",
+   "concepts": [
+    "kt:zero-shot-prompting",
+    "kt:few-shot-prompting",
+    "kt:language-models-are-few-shot-learners"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-prompting.html"
+  },
+  {
+   "id": "ai-000658",
+   "area": "prompting-and-reasoning",
+   "kind": "figure",
+   "topic": "Zero-shot prompting",
+   "t": "In 2022 Kojima and colleagues raised InstructGPT's MultiArith accuracy from 17.7% to 78.7% just by adding \"Let's think step by step\" before the answer, with no demonstrations.",
+   "f": "In 2022 Kojima and colleagues raised InstructGPT's MultiArith accuracy from 17.7% to 78.7% by adding eight hand-written worked examples before the question.",
+   "x": "Zero-shot chain-of-thought showed a single trigger phrase can elicit multi-step reasoning without exemplars. The authors offered it as a strong baseline to try before building few-shot chains or fine-tuning data.",
+   "concepts": [
+    "kt:zero-shot-prompting",
+    "kt:chain-of-thought"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-prompting.html",
+   "asOf": "2022"
+  },
+  {
+   "id": "ai-000659",
+   "area": "retrieval-and-knowledge",
+   "kind": "figure",
+   "topic": "Knowledge graph",
+   "t": "Google's Knowledge Graph, announced in May 2012 as \"things, not strings\", launched with more than 500 million objects and over 3.5 billion facts and relationships.",
+   "f": "Google's Knowledge Graph, announced in May 2012 as \"things, not strings\", launched with more than 3.5 billion objects and over 500 million facts and relationships.",
+   "x": "Facts outnumber entities because each entity links to many others. Google's announcement is what made the term mainstream, though it appears in the literature as early as 1972, and other firms soon described graphs of their own.",
+   "concepts": [
+    "kt:knowledge-graph",
+    "kt:semantic-search"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-graph.html",
+   "asOf": "2012"
+  },
+  {
+   "id": "ai-000660",
+   "area": "retrieval-and-knowledge",
+   "kind": "definition",
+   "topic": "Knowledge graph",
+   "t": "In RDF every fact is a subject–predicate–object triple, where the predicate must be an IRI while the object may be a literal such as a string or a date.",
+   "f": "In RDF every fact is a subject–predicate–object triple, where the object must be an IRI while the predicate may be a literal such as a string or a date.",
+   "x": "Predicates name relations, so they need globally identifiable IRIs; values like names and dates sit in the object position as literals. An RDF graph is simply a set of such triples, and named graphs let one store hold several.",
+   "concepts": [
+    "kt:knowledge-graph",
+    "kt:resource-description-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-graph.html"
+  },
+  {
+   "id": "ai-000661",
+   "area": "retrieval-and-knowledge",
+   "kind": "mechanism",
+   "topic": "Knowledge graph",
+   "t": "The TransE knowledge graph embedding model represents each relation as a translation vector, so a true fact's head embedding plus the relation should land near its tail embedding.",
+   "f": "The TransE knowledge graph embedding model represents each relation as a full matrix, so a true fact's head embedding multiplied by the relation should land near its tail embedding.",
+   "x": "A translation needs only one vector per relation, which kept TransE low-parameter yet strong at link prediction and able to scale to about a million entities in 2013. Embeddings like this let a graph predict missing links its schema never stated.",
+   "concepts": [
+    "kt:knowledge-graph",
+    "kt:knowledge-graph-embedding",
+    "kt:embeddings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-graph.html"
+  },
+  {
+   "id": "ai-000662",
+   "area": "safety-alignment-and-security",
+   "kind": "definition",
+   "topic": "Data poisoning",
+   "t": "NIST separates data poisoning, where an attacker inserts or alters training samples, from model poisoning, where the attacker manipulates a model's parameters directly.",
+   "f": "NIST separates data poisoning, where an attacker manipulates a model's parameters directly, from model poisoning, where the attacker inserts or alters training samples.",
+   "x": "Data poisoning works only through what the model learns from, while model poisoning tampers with the weights themselves, as in a malicious federated-learning client or a compromised model supply chain. Each calls for different defenses: data sanitization versus robust aggregation and model inspection.",
+   "concepts": [
+    "kt:data-poisoning",
+    "kt:federated-learning",
+    "kt:adversarial-machine-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/data-poisoning.html"
+  },
+  {
+   "id": "ai-000663",
+   "area": "safety-alignment-and-security",
+   "kind": "evidence",
+   "topic": "Data poisoning",
+   "t": "A 2025 Anthropic-led study found about 250 poisoned documents planted a simple backdoor in models from 600 million to 13 billion parameters, so the absolute number of poisons mattered, not their share.",
+   "f": "A 2025 Anthropic-led study found about 250 poisoned documents planted a simple backdoor only in the smallest models tested, so the poisons' share of the corpus mattered, not their absolute number.",
+   "x": "Bigger models train on far more data, yet the same small count of poisons worked at every size, which means defenses cannot rely on dilution. The authors stressed the backdoor only produced gibberish and that larger models and harmful behaviors remain untested.",
+   "concepts": [
+    "kt:data-poisoning",
+    "kt:backdoor-attack",
+    "kt:pretraining"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/data-poisoning.html"
+  },
+  {
+   "id": "ai-000664",
+   "area": "safety-alignment-and-security",
+   "kind": "mechanism",
+   "topic": "Data poisoning",
+   "t": "Split-view poisoning exploits web content changing between when a dataset is indexed and when it is downloaded, while frontrunning poisoning targets datasets that snapshot crowd-sourced sites.",
+   "f": "Frontrunning poisoning exploits web content changing between when a dataset is indexed and when it is downloaded, while split-view poisoning targets datasets that snapshot crowd-sourced sites.",
+   "x": "A URL list is only a pointer, so whoever controls a domain later decides what users fetch; integrity checks on the content close that gap. Frontrunning instead needs only a brief window of malicious edits timed just before a snapshot is taken.",
+   "concepts": [
+    "kt:data-poisoning",
+    "kt:pretraining"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/data-poisoning.html"
+  },
+  {
+   "id": "ai-000665",
+   "area": "training-and-adaptation",
+   "kind": "origin",
+   "topic": "Self-supervised learning",
+   "t": "Doersch, Gupta and Efros (ICCV 2015) trained a convolutional network to predict where one image patch sat relative to another, a self-supervised pretext task needing no labels.",
+   "f": "Doersch, Gupta and Efros (ICCV 2015) trained a convolutional network to predict how far an image had been rotated, a self-supervised pretext task needing no labels.",
+   "x": "The label comes free from the image's own layout, and solving it pushes the network to recognise objects and their parts. Rotation prediction (RotNet) was a different pretext task of the same pre-2020 era, alongside colorization, inpainting and jigsaw puzzles.",
+   "concepts": [
+    "kt:self-supervised-learning",
+    "kt:representation-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/self-supervised-learning.html"
+  },
+  {
+   "id": "ai-000666",
+   "area": "training-and-adaptation",
+   "kind": "mechanism",
+   "topic": "Self-supervised learning",
+   "t": "SimCLR avoids representation collapse by pushing apart negative pairs from other samples, while BYOL and DINO drop negatives and train a student to match a momentum teacher's targets.",
+   "f": "BYOL and DINO avoid representation collapse by pushing apart negative pairs from other samples, while SimCLR drops negatives and trains a student to match a momentum teacher's targets.",
+   "x": "Pulling two views of one input together has a trivial solution where every input maps to the same vector. Contrastive methods block it with explicit negatives; self-distillation methods block it with an asymmetric student–teacher setup instead.",
+   "concepts": [
+    "kt:self-supervised-learning",
+    "kt:contrastive-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/self-supervised-learning.html"
+  },
+  {
+   "id": "ai-000667",
+   "area": "training-and-adaptation",
+   "kind": "evidence",
+   "topic": "Self-supervised learning",
+   "t": "LeCun and Misra argue self-supervised learning advanced faster in text than images because a finite vocabulary lets a softmax express uncertainty over every candidate missing word.",
+   "f": "LeCun and Misra argue self-supervised learning advanced faster in images than text because continuous pixel values let a softmax express uncertainty over every candidate missing patch.",
+   "x": "Predicting a masked word means scoring a fixed list of tokens, so the model can spread probability over plausible options. A missing image patch has effectively infinite high-dimensional completions, which is much harder to represent.",
+   "concepts": [
+    "kt:self-supervised-learning",
+    "kt:masked-language-modeling"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/self-supervised-learning.html"
+  },
+  {
+   "id": "ai-000668",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "origin",
+   "topic": "Google DeepMind",
+   "t": "DeepMind was started in London by Demis Hassabis, Shane Legg and Mustafa Suleyman, and Google bought it in January 2014 with Hassabis staying on as chief executive.",
+   "f": "DeepMind was started in London by Demis Hassabis, Shane Legg and Mustafa Suleyman, and Google bought it in March 2016, just after AlphaGo's match against Lee Sedol.",
+   "x": "Google acquired DeepMind as a small, secretive startup of about 50 people, before its famous results; the DQN Atari paper and AlphaGo both came after the purchase. Sources differ on whether the company launched in 2010 or 2011.",
+   "concepts": [
+    "kt:google-deepmind",
+    "kt:google"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/google-deepmind.html"
+  },
+  {
+   "id": "ai-000670",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "figure",
+   "topic": "Google DeepMind",
+   "t": "AlphaFold reached about 60% accuracy at the CASP13 protein-structure assessment in 2018, and AlphaFold2 reached about 90% at CASP14 in 2020.",
+   "f": "AlphaFold reached about 90% accuracy at the CASP13 protein-structure assessment in 2018, and AlphaFold2 reached about 60% at CASP14 in 2020.",
+   "x": "The jump to roughly 90% was described as comparable to experimental methods, which is why protein-structure prediction came to be seen as largely solved. The work earned Hassabis and John Jumper a share of the 2024 Nobel Prize in Chemistry.",
+   "concepts": [
+    "kt:google-deepmind",
+    "kt:alphafold"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/google-deepmind.html",
+   "asOf": "2020"
+  },
+  {
+   "id": "ai-000671",
+   "area": "computer-vision-and-multimodal",
+   "kind": "figure",
+   "topic": "MS COCO",
+   "t": "Because it collected non-iconic scenes, the 2014 MS COCO dataset averaged 7.7 object instances per image, against roughly 3.0 for ImageNet and 2.3 for PASCAL VOC.",
+   "f": "Because it collected iconic single-object shots, the 2014 MS COCO dataset averaged 2.3 object instances per image, against roughly 3.0 for ImageNet and 7.7 for PASCAL VOC.",
+   "x": "The team searched Flickr for pairs of categories and object-scene combinations and filtered out centred, iconic photos. More objects per image means more small, occluded and cluttered instances, which is what made COCO harder than earlier benchmarks.",
+   "concepts": [
+    "kt:ms-coco",
+    "kt:imagenet-and-alexnet",
+    "kt:pascal-voc"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ms-coco.html",
+   "asOf": "2014"
+  },
+  {
+   "id": "ai-000672",
+   "area": "computer-vision-and-multimodal",
+   "kind": "definition",
+   "topic": "MS COCO",
+   "t": "MS COCO deliberately labels only countable things such as people, cars and chairs, leaving amorphous stuff such as sky or grass unannotated.",
+   "f": "MS COCO deliberately labels only amorphous stuff such as sky or grass, leaving countable things such as people, cars and chairs unannotated.",
+   "x": "COCO's goal was instance-level recognition, so every labelled object gets its own segmentation mask. Regions like sky have no countable instances, so the authors left them for future work.",
+   "concepts": [
+    "kt:ms-coco",
+    "kt:object-detection",
+    "kt:semantic-segmentation"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ms-coco.html"
+  },
+  {
+   "id": "ai-000673",
+   "area": "computer-vision-and-multimodal",
+   "kind": "application",
+   "topic": "MS COCO",
+   "t": "In the widely used COCO 2017 split, test-dev labels are withheld, so researchers submit detections to an evaluation server rather than scoring them locally.",
+   "f": "In the widely used COCO 2017 split, validation labels are withheld, so researchers submit detections to an evaluation server rather than scoring them locally.",
+   "x": "Hiding test annotations limits overfitting to the test set, a concern the original paper already raised. The 5,000 validation images do come with labels, which is why papers often report val results during development.",
+   "concepts": [
+    "kt:ms-coco",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ms-coco.html"
+  },
+  {
+   "id": "ai-000674",
+   "area": "evaluation-and-benchmarks",
+   "kind": "mechanism",
+   "topic": "HumanEval",
+   "t": "HumanEval estimates pass@k by drawing n ≥ k samples per problem and counting the c that pass, because the simpler plug-in formula 1 − (1 − c/n)^k underestimates pass@k.",
+   "f": "HumanEval estimates pass@k by drawing n ≥ k samples per problem and counting the c that pass, because the simpler plug-in formula 1 − (1 − c/n)^k overestimates pass@k.",
+   "x": "Generating exactly k samples gives a noisy estimate, so the Codex paper drew 200 and used a combinatorial formula, 1 − C(n−c, k)/C(n, k), that is unbiased. The plug-in version treats samples as drawn with replacement and comes out too low.",
+   "concepts": [
+    "kt:humaneval",
+    "kt:evaluating-large-language-models-trained-on-code"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/humaneval.html"
+  },
+  {
+   "id": "ai-000675",
+   "area": "evaluation-and-benchmarks",
+   "kind": "evidence",
+   "topic": "HumanEval",
+   "t": "The Codex authors found functionally wrong programs often scored as high on BLEU as correct ones, which is why HumanEval judges code by running unit tests instead.",
+   "f": "The Codex authors found correct programs consistently scored higher on BLEU than wrong ones, yet HumanEval still judges code by running unit tests instead.",
+   "x": "Text overlap with a reference says little about whether code works: a one-character bug can keep BLEU high while breaking the program. Execution-based grading measures function directly, at the cost of needing a sandbox to run untrusted code.",
+   "concepts": [
+    "kt:humaneval",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/humaneval.html"
+  },
+  {
+   "id": "ai-000676",
+   "area": "evaluation-and-benchmarks",
+   "kind": "figure",
+   "topic": "HumanEval",
+   "t": "In 2021 the 12-billion-parameter Codex solved 28.8% of HumanEval problems with one sample, while GPT-3 solved 0% and GPT-J 11.4%.",
+   "f": "In 2021 the 12-billion-parameter Codex solved 11.4% of HumanEval problems with one sample, while GPT-3 solved 0% and GPT-J 28.8%.",
+   "x": "Training on public GitHub code is what separated Codex from general-purpose GPT-3. Letting it sample 100 completions raised the share solved to about 70%, showing how much pass@k depends on k.",
+   "concepts": [
+    "kt:humaneval",
+    "kt:evaluating-large-language-models-trained-on-code",
+    "kt:large-language-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/humaneval.html",
+   "asOf": "2021"
+  },
+  {
+   "id": "ai-000677",
+   "area": "reinforcement-learning",
+   "kind": "mechanism",
+   "topic": "Upper confidence bound",
+   "t": "In UCB1 an arm's exploration bonus √(2 ln n / nⱼ) grows slowly with the total number of rounds n and shrinks as that arm's own play count nⱼ rises.",
+   "f": "In UCB1 an arm's exploration bonus √(2 ln n / nⱼ) shrinks slowly with the total number of rounds n and grows as that arm's own play count nⱼ rises.",
+   "x": "The bonus is a confidence width: rarely tried arms look optimistic and get explored, while well-sampled arms are judged mostly on their mean. Because ln n keeps creeping up, a neglected arm is eventually revisited, which is optimism in the face of uncertainty.",
+   "concepts": [
+    "kt:upper-confidence-bound",
+    "kt:exploration-exploitation",
+    "kt:multi-armed-bandit"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/upper-confidence-bound.html"
+  },
+  {
+   "id": "ai-000678",
+   "area": "reinforcement-learning",
+   "kind": "origin",
+   "topic": "Upper confidence bound",
+   "t": "Lai and Robbins (1985) proved that bandit regret must grow at least logarithmically, and Auer, Cesa-Bianchi and Fischer (2002) showed UCB1 achieves logarithmic regret uniformly over time.",
+   "f": "Auer, Cesa-Bianchi and Fischer (2002) proved that bandit regret must grow at least logarithmically, and Lai and Robbins (1985) showed UCB1 achieves logarithmic regret uniformly over time.",
+   "x": "The 1985 result is a lower bound and an asymptotic analysis; the 2002 paper's contribution was a simple index policy with a finite-time guarantee for rewards in [0, 1]. Together they frame UCB1 as near-optimal, though its constant is worse than the Lai–Robbins optimum.",
+   "concepts": [
+    "kt:upper-confidence-bound",
+    "kt:asymptotically-efficient-adaptive-allocation-rules",
+    "kt:finite-time-analysis-of-the-multiarmed-bandit-problem"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/upper-confidence-bound.html"
+  },
+  {
+   "id": "ai-000679",
+   "area": "reinforcement-learning",
+   "kind": "evidence",
+   "topic": "Upper confidence bound",
+   "t": "Garivier and Cappé showed in 2011 that KL-UCB matches the Lai–Robbins lower bound for Bernoulli rewards, whereas the heuristic UCB1-Tuned has no proven regret bound.",
+   "f": "Garivier and Cappé showed in 2011 that UCB1-Tuned matches the Lai–Robbins lower bound for Bernoulli rewards, whereas the heuristic KL-UCB has no proven regret bound.",
+   "x": "KL-UCB builds its confidence bound from the Kullback–Leibler divergence, which fits the reward distribution more tightly than UCB1's fixed width. UCB1-Tuned's variance-aware width worked well in experiments, but only empirically.",
+   "concepts": [
+    "kt:upper-confidence-bound",
+    "kt:multi-armed-bandit"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/upper-confidence-bound.html"
+  },
+  {
+   "id": "ai-000680",
+   "area": "transformers-and-llms",
+   "kind": "origin",
+   "topic": "Machine translation",
+   "t": "The 1954 Georgetown–IBM demonstration translated more than 60 prepared Russian sentences into English using a vocabulary of roughly 250 items and just six rules.",
+   "f": "The 1954 Georgetown–IBM demonstration translated more than 60 prepared Russian sentences into English using a vocabulary of roughly 25,000 items and six hundred rules.",
+   "x": "The demo was tiny and curated, yet it prompted predictions of practical machine translation within three to five years. When a decade of research fell short, the 1966 ALPAC report's verdict was all the harsher, a standard caution about extrapolating from small demos.",
+   "concepts": [
+    "kt:machine-translation",
+    "kt:georgetown-ibm-experiment"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/machine-translation.html"
+  },
+  {
+   "id": "ai-000681",
+   "area": "transformers-and-llms",
+   "kind": "mechanism",
+   "topic": "Machine translation",
+   "t": "IBM's statistical translation chose the English sentence e maximizing Pr(e)·Pr(f|e), where Pr(e) is a language model for fluency and Pr(f|e) a translation model for fidelity.",
+   "f": "IBM's statistical translation chose the English sentence e maximizing Pr(e)·Pr(f|e), where Pr(e) is a translation model for fidelity and Pr(f|e) a language model for fluency.",
+   "x": "Bayes' rule splits the job: one model judges whether the output reads as good English, the other whether it matches the French. Brown and colleagues learned the translation side, IBM Models 1–5, from parallel parliamentary text with expectation-maximization.",
+   "concepts": [
+    "kt:machine-translation",
+    "kt:statistical-machine-translation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/machine-translation.html"
+  },
+  {
+   "id": "ai-000682",
+   "area": "transformers-and-llms",
+   "kind": "evidence",
+   "topic": "Machine translation",
+   "t": "Koehn, Och and Marcu (2003) found phrase-based translation beat word-based IBM Model 4, with phrases up to three words giving most of the gain, while restricting phrases to syntactic constituents hurt.",
+   "f": "Koehn, Och and Marcu (2003) found phrase-based translation beat word-based IBM Model 4, with phrases up to three words giving most of the gain, while restricting phrases to syntactic constituents helped.",
+   "x": "Useful translation chunks are often not linguistic constituents, so forcing phrases to match syntax threw away good pairs. Phrase-based systems stayed the production baseline until neural translation such as Google's GNMT in 2016.",
+   "concepts": [
+    "kt:machine-translation",
+    "kt:statistical-machine-translation",
+    "kt:neural-machine-translation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/machine-translation.html"
+  },
+  {
+   "id": "ai-000683",
+   "area": "agents-and-tool-use",
+   "kind": "definition",
+   "topic": "ALFWorld",
+   "t": "ALFWorld keeps the ALFRED benchmark's goal descriptions but drops its step-by-step instructions, so an agent must work out the sequence of steps itself.",
+   "f": "ALFWorld keeps the ALFRED benchmark's step-by-step instructions but drops its goal descriptions, so an agent must infer the overall task from the steps.",
+   "x": "Removing the instructions turns instruction following into planning: given a goal like heating an object and placing it, the agent must find, take, heat and place it on its own. Each scene has an aligned text game generated from a PDDL description.",
+   "concepts": [
+    "kt:alfworld",
+    "kt:alfred-benchmark",
+    "kt:planning-in-llms"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/alfworld.html"
+  },
+  {
+   "id": "ai-000684",
+   "area": "agents-and-tool-use",
+   "kind": "evidence",
+   "topic": "ALFWorld",
+   "t": "ALFWorld's BUTLER agent trained about seven times faster in text than in the embodied simulator, and text pretraining also transferred better to unseen embodied tasks.",
+   "f": "ALFWorld's BUTLER agent trained about seven times faster in text than in the embodied simulator, but text pretraining transferred worse to unseen embodied tasks.",
+   "x": "Text episodes ran at 6.1 per second against 0.9, and text-trained policies reached 34.3% success on unseen embodied tasks versus 23.1% for embodied-only training. Abstract high-level policies seemed to generalise across rooms better than ones tangled with perception.",
+   "concepts": [
+    "kt:alfworld",
+    "kt:textworld",
+    "kt:embodied-ai"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/alfworld.html"
+  },
+  {
+   "id": "ai-000685",
+   "area": "agents-and-tool-use",
+   "kind": "figure",
+   "topic": "ALFWorld",
+   "t": "In the 2023 ReAct paper, few-shot ReAct prompting of PaLM-540B succeeded on 71% of ALFWorld's 134 unseen text games, against 45% for action-only prompting.",
+   "f": "In the 2023 ReAct paper, few-shot ReAct prompting of PaLM-540B succeeded on 45% of ALFWorld's 134 unseen text games, against 71% for action-only prompting.",
+   "x": "Interleaving reasoning with actions helped the model track subgoals over long household tasks. Both prompts beat BUTLER at 37%, even though BUTLER had imitated about 100,000 expert trajectories per task type.",
+   "concepts": [
+    "kt:alfworld",
+    "kt:react-prompting",
+    "kt:ai-agent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/alfworld.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000686",
+   "area": "ai-history",
+   "kind": "mechanism",
+   "topic": "General Problem Solver",
+   "t": "In GPS's means-ends analysis, when the operator chosen to reduce a difference cannot yet be applied, satisfying its preconditions becomes a new subgoal.",
+   "f": "In GPS's means-ends analysis, when the operator chosen to reduce a difference cannot yet be applied, GPS discards it and tries the operator for the next-largest difference.",
+   "x": "GPS compares the current state with the goal, picks an operator that shrinks a difference, and recurses on whatever blocks that operator. If the car must be fixed before driving to school, fixing it becomes the subgoal; this goal–subgoal recursion is GPS's lasting idea.",
+   "concepts": [
+    "kt:general-problem-solver",
+    "kt:heuristic-search",
+    "kt:automated-planning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/general-problem-solver.html"
+  },
+  {
+   "id": "ai-000687",
+   "area": "ai-history",
+   "kind": "origin",
+   "topic": "General Problem Solver",
+   "t": "Newell and Simon said many of the General Problem Solver's mechanisms came from analysing transcripts of people thinking aloud while they solved problems.",
+   "f": "Newell and Simon said many of the General Problem Solver's mechanisms came from analysing the proofs that the Logic Theorist had found in Principia Mathematica.",
+   "x": "GPS was meant as a theory of human cognition as well as a program, which is why the work led to their 1972 theory of human problem solving. The Logic Theorist was its predecessor, but the method was modelled on human protocols.",
+   "concepts": [
+    "kt:general-problem-solver",
+    "kt:allen-newell",
+    "kt:herbert-a-simon"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/general-problem-solver.html"
+  },
+  {
+   "id": "ai-000688",
+   "area": "ai-history",
+   "kind": "evidence",
+   "topic": "General Problem Solver",
+   "t": "Norvig judged GPS mostly a failure as a solver partly because its representation could not express variables, time, costs or uncertain outcomes.",
+   "f": "Norvig judged GPS mostly a failure as a solver partly because its operators could not express preconditions or which conditions an action adds and deletes.",
+   "x": "GPS-style operators did carry preconditions plus add- and delete-lists, the format later used by STRIPS. What they lacked was richer structure, and many problems are computationally hard anyway, so search time explodes with size.",
+   "concepts": [
+    "kt:general-problem-solver",
+    "kt:symbolic-ai",
+    "kt:automated-planning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/general-problem-solver.html"
+  },
+  {
+   "id": "ai-000689",
+   "area": "deep-learning",
+   "kind": "definition",
+   "topic": "Autoencoder",
+   "t": "A purely linear autoencoder has a closed-form solution equivalent to principal components analysis, so nonlinear layers are what let autoencoders go beyond PCA.",
+   "f": "A purely linear autoencoder has a closed-form solution equivalent to k-means clustering, so nonlinear layers are what let autoencoders go beyond k-means.",
+   "x": "Squeezing data through a k-dimensional linear bottleneck recovers the subspace PCA finds. Nonlinear encoders and decoders generalise PCA much as a multilayer network generalises linear regression, letting the code capture curved structure.",
+   "concepts": [
+    "kt:autoencoder",
+    "kt:principal-component-analysis",
+    "kt:dimensionality-reduction"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/autoencoder.html"
+  },
+  {
+   "id": "ai-000690",
+   "area": "deep-learning",
+   "kind": "mechanism",
+   "topic": "Autoencoder",
+   "t": "A denoising autoencoder is trained to recover the clean input from a corrupted copy, so it learns useful features even with an overcomplete layer wider than the input.",
+   "f": "A denoising autoencoder is trained to reproduce its corrupted input exactly, so it learns useful features only with a bottleneck layer narrower than the input.",
+   "x": "Plain autoencoders need a narrow bottleneck because a wide one could just copy the input. Corruption makes copying useless, since the identity map no longer solves the task, so Vincent and colleagues' best models often had overcomplete first layers.",
+   "concepts": [
+    "kt:autoencoder",
+    "kt:representation-learning",
+    "kt:self-supervised-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/autoencoder.html"
+  },
+  {
+   "id": "ai-000691",
+   "area": "deep-learning",
+   "kind": "evidence",
+   "topic": "Autoencoder",
+   "t": "Anthropic's 2023 sparse autoencoders on a one-layer transformer's 512 MLP neurons learned features more monosemantic than single neurons, and features split into finer ones as the dictionary grew.",
+   "f": "Anthropic's 2023 sparse autoencoders on a one-layer transformer's 512 MLP neurons learned features less monosemantic than single neurons, and features merged into coarser ones as the dictionary grew.",
+   "x": "Here the autoencoder is overcomplete, with up to 131,072 features, and sparsity replaces the bottleneck. Each feature tends to mean one thing, and larger dictionaries resolve broad concepts into narrower variants, which is why sparse autoencoders became an interpretability workhorse.",
+   "concepts": [
+    "kt:autoencoder",
+    "kt:sparse-autoencoder",
+    "kt:mechanistic-interpretability"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/autoencoder.html"
+  },
+  {
+   "id": "ai-000692",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "evidence",
+   "topic": "Google DeepMind",
+   "t": "Google's December 2023 Gemini report claimed Gemini Ultra, the largest of its Ultra, Pro and Nano sizes in 2023, was the first model to reach human-expert performance on MMLU.",
+   "f": "Google's December 2023 Gemini report claimed Gemini Nano, the smallest of its Ultra, Pro and Nano sizes in 2023, was the first model to reach human-expert performance on MMLU.",
+   "x": "Ultra was the flagship size, while Nano targets on-device use. These are the developer's own claims, and cross-lab benchmark comparisons shift with prompting and evaluation choices, so they deserve independent checks.",
+   "concepts": [
+    "kt:google-deepmind",
+    "kt:gemini"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/google-deepmind.html"
+  },
+  {
+   "id": "ai-000693",
+   "area": "governance-and-policy",
+   "kind": "mechanism",
+   "topic": "AI risk management",
+   "t": "The EU AI Act sets a preference order for treating high-risk system risks: design them out where feasible, then mitigate and control what remains, then inform and train deployers.",
+   "f": "The EU AI Act sets a preference order for treating high-risk system risks: inform and train deployers first, then mitigate and control what remains, and design risks out only as a last resort.",
+   "x": "Removing a hazard at the design stage is more reliable than relying on people downstream to handle it, so information and training come last. Whatever residual risk remains must still be judged acceptable, and testing against predefined metrics happens before market release.",
+   "concepts": [
+    "kt:ai-risk-management",
+    "kt:eu-ai-act"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-risk-management.html"
+  },
+  {
+   "id": "ai-000694",
+   "area": "governance-and-policy",
+   "kind": "origin",
+   "topic": "AI risk management",
+   "t": "ISO/IEC 23894, published in February 2023, gives AI risk-management guidance meant to be read together with ISO 31000:2018, the general risk-management guideline.",
+   "f": "ISO/IEC 23894, published in February 2023, gives AI risk-management guidance meant to be read together with ISO/IEC 42001, the general risk-management guideline.",
+   "x": "AI risk management adapts enterprise risk management rather than inventing a new discipline, so 23894 builds on ISO 31000 and adds AI-specific risk sources such as opacity and automation level. ISO/IEC 42001 is a separate, certifiable AI management-system standard.",
+   "concepts": [
+    "kt:ai-risk-management",
+    "kt:iso-iec-23894",
+    "kt:iso-31000",
+    "kt:iso-iec-42001"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-risk-management.html"
+  },
+  {
+   "id": "ai-000695",
+   "area": "governance-and-policy",
+   "kind": "application",
+   "topic": "AI risk management",
+   "t": "In the three lines of defense model Schuett applies to AI developers, risk, legal and compliance functions form the second line, while internal audit forms the third and reports to the board.",
+   "f": "In the three lines of defense model Schuett applies to AI developers, internal audit forms the second line, while risk, legal and compliance functions form the third and report to the board.",
+   "x": "Product and research teams own their risks as the first line, the second line advises and challenges them, and internal audit independently assures both. The structure answers a common problem: inside companies, responsibility for AI risk is often unclear.",
+   "concepts": [
+    "kt:ai-risk-management",
+    "kt:ai-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-risk-management.html"
+  },
+  {
+   "id": "ai-000696",
+   "area": "inference-and-optimization",
+   "kind": "origin",
+   "topic": "Prefix caching",
+   "t": "SGLang's RadixAttention (NeurIPS 2024) stores cached prefixes in a radix tree, while vLLM's automatic prefix caching identifies reusable KV blocks by hashing them.",
+   "f": "vLLM's automatic prefix caching stores cached prefixes in a radix tree, while SGLang's RadixAttention (NeurIPS 2024) identifies reusable KV blocks by hashing them.",
+   "x": "RadixAttention made multi-level prefix reuse an automatic runtime feature: a request walks the tree to its longest cached prefix and computes only the rest. vLLM reaches the same goal without an explicit tree by chaining block hashes.",
+   "concepts": [
+    "kt:prefix-caching",
+    "kt:sglang",
+    "kt:vllm",
+    "kt:sglang-efficient-execution-of-structured-language-model-programs"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/prefix-caching.html"
+  },
+  {
+   "id": "ai-000697",
+   "area": "inference-and-optimization",
+   "kind": "mechanism",
+   "topic": "Prefix caching",
+   "t": "vLLM hashes each full KV block together with its parent block's hash, so a cached block can match only when every earlier token in the prompt matches too.",
+   "f": "vLLM hashes each full KV block from its own token ids alone, so a cached block can match wherever the same tokens recur, even after a different earlier prompt.",
+   "x": "Keys and values at a position depend on all preceding tokens, so reuse is only safe for an identical prefix. Chaining the parent hash encodes that rule; extra keys such as LoRA adapter ids and an optional cache salt are mixed in as well.",
+   "concepts": [
+    "kt:prefix-caching",
+    "kt:vllm",
+    "kt:kv-cache"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/prefix-caching.html"
+  },
+  {
+   "id": "ai-000698",
+   "area": "inference-and-optimization",
+   "kind": "evidence",
+   "topic": "Prefix caching",
+   "t": "Gu and colleagues (ICML 2025) used the faster response of cache hits as a timing side channel and detected prompt caches shared globally across users at seven API providers.",
+   "f": "Gu and colleagues (ICML 2025) used the faster response of cache hits as a timing side channel and found every API provider they audited isolated prompt caches per user.",
+   "x": "If one user's prompt warms a cache another user can hit, response time reveals what others have sent. Mitigations include per-organization or per-workspace isolation and vLLM's per-request cache salt.",
+   "concepts": [
+    "kt:prefix-caching",
+    "kt:timing-side-channel"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/prefix-caching.html"
+  },
+  {
+   "id": "ai-000699",
+   "area": "ml-foundations",
+   "kind": "mechanism",
+   "topic": "AdaGrad",
+   "t": "AdaGrad sums every past squared gradient, so each coordinate's effective learning rate keeps shrinking, roughly as t^−1/2, which is often too aggressive for deep networks.",
+   "f": "AdaGrad keeps an exponential moving average of squared gradients, so each coordinate's effective learning rate levels off rather than shrinking, which suits deep networks well.",
+   "x": "The ever-growing accumulator is fine for convex problems but can stall deep-network training while steps still need to be large. RMSProp and Adam swap the sum for exponential moving averages so old gradients fade out.",
+   "concepts": [
+    "kt:adagrad",
+    "kt:rmsprop",
+    "kt:adam-optimizer"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adagrad.html"
+  },
+  {
+   "id": "ai-000700",
+   "area": "ml-foundations",
+   "kind": "origin",
+   "topic": "AdaGrad",
+   "t": "Duchi, Hazan and Singer introduced AdaGrad at COLT 2010, adapting step sizes to the data's geometry so that rare but highly predictive features get relatively large steps.",
+   "f": "Duchi, Hazan and Singer introduced AdaGrad at COLT 2010, adapting step sizes to the data's geometry so that frequent, high-gradient features get relatively large steps.",
+   "x": "Coordinates that see large or frequent gradients accumulate big sums and get small steps, while rarely touched ones keep large steps. For sparse data the paper's regret bound scales like log d · √T instead of √(dT) for plain online gradient descent.",
+   "concepts": [
+    "kt:adagrad",
+    "kt:john-duchi",
+    "kt:adaptive-subgradient-methods-for-online-learning-and-stochastic-optimization",
+    "kt:online-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adagrad.html"
+  },
+  {
+   "id": "ai-000701",
+   "area": "ml-foundations",
+   "kind": "application",
+   "topic": "AdaGrad",
+   "t": "Google's DistBelief paired AdaGrad with asynchronous Downpour SGD, keeping per-parameter learning rates locally in each parameter-server shard.",
+   "f": "Google's DistBelief paired AdaGrad with asynchronous Downpour SGD, keeping one global learning rate synchronized across all parameter-server shards.",
+   "x": "Because AdaGrad's state is per parameter, each shard could update its own slice with no extra coordination. The authors reported this let more model replicas work productively and, with warm starting, virtually removed stability problems.",
+   "concepts": [
+    "kt:adagrad",
+    "kt:distributed-training"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adagrad.html"
+  },
+  {
+   "id": "ai-000702",
+   "area": "prompting-and-reasoning",
+   "kind": "definition",
+   "topic": "Program-aided language models",
+   "t": "In program-aided language models (PAL), the model writes a commented Python program mirroring its reasoning, and an ordinary interpreter runs it to compute the answer.",
+   "f": "In program-aided language models (PAL), the model writes a commented Python program mirroring its reasoning, then reads it back and computes the answer itself without running it.",
+   "x": "PAL splits the work: the model handles decomposition, which it is good at, and the runtime handles arithmetic and logic, where models slip. Exemplars pair questions with code and comments but leave the final answer out.",
+   "concepts": [
+    "kt:program-aided-language-models",
+    "kt:pal-program-aided-language-models",
+    "kt:tool-use"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/program-aided-language-models.html"
+  },
+  {
+   "id": "ai-000703",
+   "area": "prompting-and-reasoning",
+   "kind": "evidence",
+   "topic": "Program-aided language models",
+   "t": "When PAL's authors had the model predict its program's output instead of running it, GSM8K accuracy collapsed to 23.2%, showing the interpreter drives most of the gain.",
+   "f": "When PAL's authors had the model predict its program's output instead of running it, GSM8K accuracy barely changed, showing the code-shaped prompt drives most of the gain.",
+   "x": "Writing code without executing it left the model doing arithmetic in its head again, close to direct answering. A second ablation found meaningful variable names also mattered, cutting math accuracy from 71.8% to 59.0% when replaced by single letters.",
+   "concepts": [
+    "kt:program-aided-language-models",
+    "kt:gsm8k"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/program-aided-language-models.html"
+  },
+  {
+   "id": "ai-000704",
+   "area": "prompting-and-reasoning",
+   "kind": "figure",
+   "topic": "Program-aided language models",
+   "t": "On GSM-HARD, a 2022 GSM8K variant with much larger numbers, PAL with Codex reached 61.2% while Codex chain-of-thought fell to 23.1%.",
+   "f": "On GSM-HARD, a 2022 GSM8K variant with much larger numbers, Codex chain-of-thought reached 61.2% while PAL with Codex fell to 23.1%.",
+   "x": "Bigger numbers do not change the reasoning steps, only the arithmetic, so the collapse of text-only reasoning points to calculation as its weak spot. An interpreter handles large numbers as easily as small ones.",
+   "concepts": [
+    "kt:program-aided-language-models",
+    "kt:chain-of-thought",
+    "kt:gsm8k"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/program-aided-language-models.html",
+   "asOf": "2022"
+  },
+  {
+   "id": "ai-000705",
+   "area": "retrieval-and-knowledge",
+   "kind": "definition",
+   "topic": "Knowledge representation",
+   "t": "Davis, Shrobe and Szolovits argued that because every representation is a simplifying surrogate, broad reasoning about the world will eventually err even when each inference step is sound.",
+   "f": "Davis, Shrobe and Szolovits argued that because every representation is a faithful surrogate, broad reasoning about the world can never err as long as each inference step is sound.",
+   "x": "A surrogate stands in for the world so a system can reason instead of acting things out, but it always omits something. Soundness only guarantees the reasoning step is not the source of error; the representation itself still can be.",
+   "concepts": [
+    "kt:knowledge-representation",
+    "kt:symbolic-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-representation.html"
+  },
+  {
+   "id": "ai-000706",
+   "area": "retrieval-and-knowledge",
+   "kind": "origin",
+   "topic": "Knowledge representation",
+   "t": "Marvin Minsky's 1974 MIT memo proposed frames: stored templates for stereotyped situations that carry expectations about what should happen next.",
+   "f": "John McCarthy's 1974 Stanford memo proposed frames: stored templates for stereotyped situations that carry expectations about what should happen next.",
+   "x": "A reasoner retrieves a frame and adapts it, with defaults filling in what it has not yet observed and fallbacks for when expectations fail. Frames fed into inheritance hierarchies and the structured descriptions that became description logics.",
+   "concepts": [
+    "kt:knowledge-representation",
+    "kt:description-logic"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-representation.html"
+  },
+  {
+   "id": "ai-000707",
+   "area": "retrieval-and-knowledge",
+   "kind": "mechanism",
+   "topic": "Knowledge representation",
+   "t": "OWL 2's EL, QL and RL profiles each give up some of the full language's expressive power in exchange for more tractable reasoning, such as polynomial-time inference.",
+   "f": "OWL 2's EL, QL and RL profiles each add expressive power beyond the full language in exchange for less tractable reasoning, such as undecidable inference.",
+   "x": "More expressive languages make reasoning harder, the trade-off at the heart of knowledge representation. The profiles pick useful corners: polynomial-time reasoning, query answering over relational databases, or rules run directly on RDF triples.",
+   "concepts": [
+    "kt:knowledge-representation",
+    "kt:description-logic",
+    "kt:knowledge-graph"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/knowledge-representation.html"
+  },
+  {
+   "id": "ai-000708",
+   "area": "safety-alignment-and-security",
+   "kind": "mechanism",
+   "topic": "Adversarial training",
+   "t": "In Madry and colleagues' min-max view of adversarial training, the inner maximization finds the worst perturbation in an allowed set, and the outer minimization trains on those attacked points.",
+   "f": "In Madry and colleagues' min-max view of adversarial training, the inner minimization trains on clean points, and the outer maximization then finds the worst perturbation in an allowed set.",
+   "x": "Framing training as a saddle-point problem gives a precise target: low saddle-point loss means robustness to every perturbation in the set, not to one attack. The inner problem is approximated with projected gradient descent from a random start inside the ε-ball.",
+   "concepts": [
+    "kt:adversarial-training",
+    "kt:robust-optimization",
+    "kt:projected-gradient-descent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adversarial-training.html"
+  },
+  {
+   "id": "ai-000709",
+   "area": "safety-alignment-and-security",
+   "kind": "evidence",
+   "topic": "Adversarial training",
+   "t": "Tsipras and colleagues proved a robustness–accuracy trade-off is unavoidable in a simple setting, arguing robust classifiers learn different features that align better with human perception.",
+   "f": "Tsipras and colleagues proved a robustness–accuracy trade-off is avoidable in a simple setting, arguing robust classifiers learn the same features as standard ones, only with smaller weights.",
+   "x": "The drop in clean accuracy is not just an optimisation failure: robust and standard models rely on different features. That is why adversarial training acts as a regulariser that changes what the model uses, and why TRADES makes the trade-off explicit.",
+   "concepts": [
+    "kt:adversarial-training",
+    "kt:adversarial-example",
+    "kt:regularization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adversarial-training.html"
+  },
+  {
+   "id": "ai-000710",
+   "area": "safety-alignment-and-security",
+   "kind": "figure",
+   "topic": "Adversarial training",
+   "t": "In 2020 Wong, Rice and Kolter reported that single-step FGSM adversarial training with random initialization reached 45% robust accuracy on CIFAR-10 at ε = 8/255 in 6 minutes.",
+   "f": "In 2020 Wong, Rice and Kolter reported that single-step FGSM adversarial training with random initialization reached 45% robust accuracy on CIFAR-10 at ε = 8/255 in 6 hours.",
+   "x": "Adversarial training was long considered expensive because each PGD step needs several extra forward and backward passes. A random start kept the cheap one-step attack from overfitting, matching PGD training, whereas the earlier free method took about 10 hours.",
+   "concepts": [
+    "kt:adversarial-training",
+    "kt:cifar-10"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/adversarial-training.html",
+   "asOf": "2020"
+  },
+  {
+   "id": "ai-000711",
+   "area": "training-and-adaptation",
+   "kind": "origin",
+   "topic": "Contrastive learning",
+   "t": "Hadsell, Chopra and LeCun's 2006 contrastive loss pulls similar pairs together and pushes dissimilar pairs apart only while their distance is inside a margin m.",
+   "f": "Hadsell, Chopra and LeCun's 2006 contrastive loss pushes dissimilar pairs apart and pulls similar pairs together only while their distance is outside a margin m.",
+   "x": "Similar pairs pay ½D² at any distance, while dissimilar pairs pay ½max(0, m − D)², so far-apart negatives cost nothing. The authors pictured attract-only and repel-only springs, and the repulsive term is what stops every input mapping to one point.",
+   "concepts": [
+    "kt:contrastive-learning",
+    "kt:embeddings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contrastive-learning.html"
+  },
+  {
+   "id": "ai-000712",
+   "area": "training-and-adaptation",
+   "kind": "mechanism",
+   "topic": "Contrastive learning",
+   "t": "Contrastive Predictive Coding's InfoNCE loss picks one true sample out of N candidates, and minimising it maximises a mutual-information lower bound that tightens as N grows.",
+   "f": "Contrastive Predictive Coding's InfoNCE loss picks one true sample out of N candidates, and minimising it maximises a mutual-information lower bound that loosens as N grows.",
+   "x": "InfoNCE is a cross-entropy over N classes, and the bound I ≥ log N − L can never exceed log N. More negatives therefore allow a stronger learning signal, one reason contrastive methods chase very large batches or queues.",
+   "concepts": [
+    "kt:contrastive-learning",
+    "kt:self-supervised-learning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contrastive-learning.html"
+  },
+  {
+   "id": "ai-000713",
+   "area": "training-and-adaptation",
+   "kind": "evidence",
+   "topic": "Contrastive learning",
+   "t": "SimCLR's authors found random cropping alone let the network match two views by their colour histograms, so composing crops with colour distortion was critical.",
+   "f": "SimCLR's authors found colour distortion alone let the network match two views by their spatial layout, so composing it with random cropping was critical.",
+   "x": "If two crops share the same colour distribution, the encoder can solve the task with a shortcut that teaches nothing about objects. Distorting colour removes that shortcut, showing that learned invariances are only as good as the chosen augmentations.",
+   "concepts": [
+    "kt:contrastive-learning",
+    "kt:image-classification",
+    "kt:geoffrey-hinton"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contrastive-learning.html"
+  },
+  {
+   "id": "ai-000714",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "origin",
+   "topic": "OpenAI",
+   "t": "OpenAI was announced in December 2015 as a nonprofit research company, with Sam Altman and Elon Musk as co-chairs, Greg Brockman as CTO and Ilya Sutskever as research director.",
+   "f": "OpenAI was announced in December 2015 as a nonprofit research company, with Greg Brockman and Elon Musk as co-chairs, Sam Altman as CTO and Ilya Sutskever as research director.",
+   "x": "The launch framed OpenAI as research free of pressure to produce financial returns, backed by $1 billion in commitments of which little was expected to be spent early on. Its later structural changes were driven by the cost of compute.",
+   "concepts": [
+    "kt:openai",
+    "kt:artificial-intelligence"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/openai.html"
+  },
+  {
+   "id": "ai-000715",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "definition",
+   "topic": "OpenAI",
+   "t": "After OpenAI's October 2025 recapitalization, the nonprofit became the OpenAI Foundation, which controls the for-profit business, a public benefit corporation called OpenAI Group PBC.",
+   "f": "After OpenAI's October 2025 recapitalization, the for-profit business became OpenAI Group PBC, a public benefit corporation that now controls the nonprofit OpenAI Foundation.",
+   "x": "Each restructuring, first the 2019 capped-profit partnership and then the 2025 public benefit corporation, aimed to raise capital while keeping the original nonprofit in control. Whether a nonprofit can meaningfully steer a company of this scale is still debated.",
+   "concepts": [
+    "kt:openai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/openai.html"
+  },
+  {
+   "id": "ai-000716",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "mechanism",
+   "topic": "OpenAI",
+   "t": "OpenAI's 2018 GPT report pre-trained a 12-layer decoder-only Transformer on the BooksCorpus collection of unpublished books, then fine-tuned it separately on each labeled task.",
+   "f": "OpenAI's 2018 GPT report pre-trained a 12-layer encoder-only Transformer on the BooksCorpus collection of unpublished books, then fine-tuned it separately on each labeled task.",
+   "x": "GPT predicts the next token with a causal decoder, the design later scaled into GPT-3 and ChatGPT; encoder-only models such as BERT came afterwards with a masked objective. The pre-train-then-adapt recipe became the template for large language models.",
+   "concepts": [
+    "kt:openai",
+    "kt:pretraining",
+    "kt:transformer-architecture",
+    "kt:large-language-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/openai.html"
+  },
+  {
+   "id": "ai-000717",
+   "area": "computer-vision-and-multimodal",
+   "kind": "mechanism",
+   "topic": "PASCAL VOC",
+   "t": "In PASCAL VOC detection scoring, a second box on an object that is already matched counts as a false positive, while objects marked difficult are left out of scoring.",
+   "f": "In PASCAL VOC detection scoring, a second box on an object that is already matched counts as a true positive, while objects marked difficult are scored twice.",
+   "x": "Penalising duplicates forces detectors to suppress redundant boxes rather than spray many guesses at each object. Difficult objects, such as heavily truncated ones, are excluded so detecting them is neither required nor punished.",
+   "concepts": [
+    "kt:pascal-voc",
+    "kt:object-detection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/pascal-voc.html"
+  },
+  {
+   "id": "ai-000718",
+   "area": "computer-vision-and-multimodal",
+   "kind": "application",
+   "topic": "PASCAL VOC",
+   "t": "From 2010 PASCAL VOC computed average precision from every point on the precision–recall curve instead of 11 recall levels, because coarse interpolation blurred differences between low-scoring methods.",
+   "f": "From 2010 PASCAL VOC computed average precision at 11 evenly spaced recall levels instead of every curve point, because full curves exaggerated differences between top-scoring methods.",
+   "x": "Sampling precision at only 11 recall points can hide real gaps when curves are low and close together. The change is one reason VOC 2007 and VOC 2010+ AP numbers are not strictly comparable.",
+   "concepts": [
+    "kt:pascal-voc",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/pascal-voc.html"
+  },
+  {
+   "id": "ai-000719",
+   "area": "computer-vision-and-multimodal",
+   "kind": "evidence",
+   "topic": "PASCAL VOC",
+   "t": "PASCAL VOC's organisers found many classifiers leaned on scene context rather than the object itself, for example mistaking birds perched on branches for bicycles.",
+   "f": "PASCAL VOC's organisers found many classifiers leaned on the object's outline rather than scene context, for example mistaking bicycles for motorbikes.",
+   "x": "A classifier only has to say whether a class is present, so background cues that correlate with a class can inflate scores without real recognition. The same self-audit found seasonal bias from Flickr and signs of dataset-specific overfitting.",
+   "concepts": [
+    "kt:pascal-voc",
+    "kt:computer-vision"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/pascal-voc.html"
+  },
+  {
+   "id": "ai-000720",
+   "area": "evaluation-and-benchmarks",
+   "kind": "mechanism",
+   "topic": "MT-Bench",
+   "t": "MT-Bench asks 80 hand-written questions, each with a scripted follow-up turn, and a model's score is GPT-4's mean 1–10 grade across all 160 turns.",
+   "f": "MT-Bench asks 80 hand-written questions, each with a scripted follow-up turn, and a model's score is its pairwise win rate against GPT-3.5 across all 160 turns.",
+   "x": "Single-answer grading on a 1–10 scale keeps the benchmark cheap to rerun on new models. The second turn tests whether a model keeps context, and for math, reasoning and coding the judge also sees a reference solution so plausible wrong answers do not fool it.",
+   "concepts": [
+    "kt:mt-bench",
+    "kt:llm-as-a-judge"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/mt-bench.html"
+  },
+  {
+   "id": "ai-000721",
+   "area": "evaluation-and-benchmarks",
+   "kind": "evidence",
+   "topic": "MT-Bench",
+   "t": "Fine-tuning LLaMA-7B on about 3,000 selected conversations lifted its MT-Bench score from 2.74 to 5.95 while its MMLU score barely moved, from 35.2 to 37.3.",
+   "f": "Fine-tuning LLaMA-7B on about 3,000 selected conversations lifted its MMLU score from 35.2 to 59.5 while its MT-Bench score barely moved, from 2.74 to 2.95.",
+   "x": "Light instruction tuning mostly changes conversational style and helpfulness, not the knowledge a multiple-choice test probes. That is why the authors urged reporting a capability benchmark and a preference benchmark together.",
+   "concepts": [
+    "kt:mt-bench",
+    "kt:instruction-tuning",
+    "kt:mmlu"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/mt-bench.html"
+  },
+  {
+   "id": "ai-000722",
+   "area": "evaluation-and-benchmarks",
+   "kind": "figure",
+   "topic": "MT-Bench",
+   "t": "In 2024 the Arena-Hard authors found MT-Bench's model ranking had an 89.9% Spearman correlation with Chatbot Arena, yet it confidently separated only 22.6% of model pairs.",
+   "f": "In 2024 the Arena-Hard authors found MT-Bench's model ranking had a 22.6% Spearman correlation with Chatbot Arena, yet it confidently separated 89.9% of model pairs.",
+   "x": "Rank correlation ignores the variance of rankings, so a small benchmark can order models roughly right while being too noisy to tell close competitors apart. The 500-prompt Arena-Hard-Auto separated 87.4% of pairs.",
+   "concepts": [
+    "kt:mt-bench",
+    "kt:arena-hard",
+    "kt:chatbot-arena"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/mt-bench.html",
+   "asOf": "2024"
+  },
+  {
+   "id": "ai-000723",
+   "area": "reinforcement-learning",
+   "kind": "definition",
+   "topic": "Contextual bandit",
+   "t": "In a contextual bandit, the learner sees a context, picks one of k actions and observes the reward only for the action it chose, unlike supervised learning where every label is seen.",
+   "f": "In a contextual bandit, the learner sees a context, picks one of k actions and observes the rewards for all k actions, just as supervised learning sees every label.",
+   "x": "Partial feedback is the defining difficulty: the learner chooses which label it gets to see, so poor exploration produces biased data that later training cannot repair. Unlike full reinforcement learning, the chosen action does not change future contexts.",
+   "concepts": [
+    "kt:contextual-bandit",
+    "kt:supervised-learning",
+    "kt:multi-armed-bandit"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-bandit.html"
+  },
+  {
+   "id": "ai-000724",
+   "area": "reinforcement-learning",
+   "kind": "mechanism",
+   "topic": "Contextual bandit",
+   "t": "For off-policy evaluation, estimators that model rewards tend to be biased while reweighting by logging probabilities tends to have high variance, and the doubly robust estimator combines both.",
+   "f": "For off-policy evaluation, estimators that model rewards tend to have high variance while reweighting by logging probabilities tends to be biased, and the doubly robust estimator combines both.",
+   "x": "A reward model can be systematically wrong, while dividing by small logged probabilities blows up noise. Dudík, Langford and Li's doubly robust estimator stays accurate if either the reward model or the model of the past policy is good.",
+   "concepts": [
+    "kt:contextual-bandit",
+    "kt:off-policy-evaluation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-bandit.html"
+  },
+  {
+   "id": "ai-000725",
+   "area": "reinforcement-learning",
+   "kind": "origin",
+   "topic": "Contextual bandit",
+   "t": "Langford and Zhang's 2007 Epoch-Greedy alternates single uniformly random exploration rounds with growing exploitation runs, needs no known horizon, and has worst-case regret of order T^(2/3).",
+   "f": "Langford and Zhang's 2007 Epoch-Greedy alternates single uniformly random exploration rounds with growing exploitation runs, needs a known horizon, and has worst-case regret of order T^(1/3).",
+   "x": "Exploration rounds produce unbiased data, while exploitation uses the best hypothesis found so far. The paper also set out the policy-class formulation later work built on; methods such as ILOVETOCONBANDITS later reached the optimal regret rate with few calls to a classification oracle.",
+   "concepts": [
+    "kt:contextual-bandit",
+    "kt:the-epoch-greedy-algorithm-for-contextual-multi-armed-bandits"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-bandit.html"
+  },
+  {
+   "id": "ai-000726",
+   "area": "transformers-and-llms",
+   "kind": "origin",
+   "topic": "Foundation model",
+   "t": "Stanford CRFM researchers coined \"foundation model\" in 2021, choosing the word to stress that such models are central yet incomplete, meant to be built upon rather than used as finished products.",
+   "f": "Stanford CRFM researchers coined \"foundation model\" in 2021, choosing the word to stress that such models are complete, finished products meant to be used directly rather than built upon.",
+   "x": "A foundation is necessary but not the building: the base model only becomes useful once adapted by fine-tuning, prompting or integration into a system. The report, led by Rishi Bommasani, used BERT, GPT-3 and CLIP as its examples.",
+   "concepts": [
+    "kt:foundation-model",
+    "kt:stanford-crfm",
+    "kt:on-the-opportunities-and-risks-of-foundation-models"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/foundation-model.html"
+  },
+  {
+   "id": "ai-000727",
+   "area": "transformers-and-llms",
+   "kind": "definition",
+   "topic": "Foundation model",
+   "t": "Bommasani and colleagues call it homogenization when a few base models underlie many applications, and emergence when capabilities arise implicitly from scale rather than by design.",
+   "f": "Bommasani and colleagues call it emergence when a few base models underlie many applications, and homogenization when capabilities arise implicitly from scale rather than by design.",
+   "x": "Homogenization gives leverage, since improving the base helps every adapted model, but any defect or bias is inherited by all of them. Emergence makes capabilities hard to predict, because nobody designed them in.",
+   "concepts": [
+    "kt:foundation-model",
+    "kt:emergent-abilities"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/foundation-model.html"
+  },
+  {
+   "id": "ai-000728",
+   "area": "transformers-and-llms",
+   "kind": "figure",
+   "topic": "Foundation model",
+   "t": "In its December 2025 edition, Stanford's Foundation Model Transparency Index gave 13 developers a mean score of 41 out of 100, down 17 points from 2024.",
+   "f": "In its December 2025 edition, Stanford's Foundation Model Transparency Index gave 13 developers a mean score of 41 out of 100, up 17 points from 2024.",
+   "x": "The index scores 100 disclosure indicators, and training-data acquisition and properties were the least disclosed areas. Open-weight developers scored higher on average than closed ones, though openness alone did not guarantee a high score.",
+   "concepts": [
+    "kt:foundation-model",
+    "kt:stanford-crfm"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/foundation-model.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "ai-000729",
+   "area": "agents-and-tool-use",
+   "kind": "origin",
+   "topic": "SWE-agent",
+   "t": "SWE-agent's Princeton-led authors (NeurIPS 2024) argued language-model agents are a new kind of end user that works better through purpose-built agent-computer interfaces, with model weights left unchanged.",
+   "f": "SWE-agent's Princeton-led authors (NeurIPS 2024) argued language-model agents are a new kind of end user that works better after fine-tuning on human shell transcripts, with the interface left unchanged.",
+   "x": "The analogy is to human-computer interfaces: a plain Linux shell suits people but floods a model with noisy output. All of SWE-agent's gains came from the command set and feedback around an unmodified model.",
+   "concepts": [
+    "kt:swe-agent",
+    "kt:swe-agent-agent-computer-interfaces-enable-automated-software-engineering",
+    "kt:princeton-university",
+    "kt:tool-use"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/swe-agent.html"
+  },
+  {
+   "id": "ai-000730",
+   "area": "agents-and-tool-use",
+   "kind": "mechanism",
+   "topic": "SWE-agent",
+   "t": "SWE-agent's edit command runs a linter and rejects any edit that introduces a syntax or indentation error, showing the agent what went wrong before the file changes.",
+   "f": "SWE-agent's edit command applies every edit straight away, even one with a syntax or indentation error, and leaves the test run to reveal what went wrong later.",
+   "x": "Guardrails that catch mistakes early are one of the paper's four interface principles. Failed edits tend to cascade, so stopping them at once matters; removing the linter cut SWE-bench Lite resolution from 18.0% to 15.0%.",
+   "concepts": [
+    "kt:swe-agent",
+    "kt:ai-agent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/swe-agent.html"
+  },
+  {
+   "id": "ai-000731",
+   "area": "agents-and-tool-use",
+   "kind": "evidence",
+   "topic": "SWE-agent",
+   "t": "In SWE-agent's ablations, showing whole files instead of a 100-line window lowered SWE-bench Lite resolution from 18.0% to 12.7%, so more information was not always better.",
+   "f": "In SWE-agent's ablations, showing whole files instead of a 100-line window raised SWE-bench Lite resolution from 12.7% to 18.0%, so more information was always better.",
+   "x": "Long file dumps crowd the context window and bury the relevant lines, while too small a view also hurt: a 30-line window scored 14.3%. The full interface beat a plain shell, at 11.0%, by 64% in relative terms.",
+   "concepts": [
+    "kt:swe-agent",
+    "kt:swe-bench",
+    "kt:context-window"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/swe-agent.html"
+  },
+  {
+   "id": "ai-000732",
+   "area": "ai-history",
+   "kind": "origin",
+   "topic": "Lighthill report",
+   "t": "Sir James Lighthill wrote his 1972 survey of artificial intelligence for Britain's Science Research Council, as a personal view formed after about two months of study.",
+   "f": "Sir James Lighthill wrote his 1972 survey of artificial intelligence for the US Defense Advanced Research Projects Agency, as a personal view formed after about two months of study.",
+   "x": "The SRC chairman, Brian Flowers, invited the Cambridge applied mathematician in 1971, and the report was published in 1973 with rebuttals. Its reception led the SRC to reorganise funding, contributing to a British AI winter of about a decade.",
+   "concepts": [
+    "kt:lighthill-report",
+    "kt:james-lighthill",
+    "kt:ai-winter"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lighthill-report.html"
+  },
+  {
+   "id": "ai-000733",
+   "area": "ai-history",
+   "kind": "definition",
+   "topic": "Lighthill report",
+   "t": "The Lighthill report split AI into advanced automation (A), studies of the central nervous system (C) and a robot-building bridge (B), and found the bridge category most disappointing.",
+   "f": "The Lighthill report split AI into advanced automation (A), studies of the central nervous system (C) and a robot-building bridge (B), and found advanced automation most disappointing.",
+   "x": "Lighthill credited some category A successes such as DENDRAL and automatic aircraft landing, while hand–eye robots, scene analysis and general problem solving had proved far harder than promised. After the report, the SRC funded A and C separately and left B without a home.",
+   "concepts": [
+    "kt:lighthill-report",
+    "kt:dendral",
+    "kt:symbolic-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lighthill-report.html"
+  },
+  {
+   "id": "ai-000734",
+   "area": "ai-history",
+   "kind": "evidence",
+   "topic": "Lighthill report",
+   "t": "Lighthill's central technical argument was the combinatorial explosion: as the knowledge a program must consider grows, possible combinations multiply faster than computer speed can keep up.",
+   "f": "Lighthill's central technical argument was the combinatorial explosion: as the knowledge a program must consider grows, possible combinations multiply slowly enough that faster computers would soon keep up.",
+   "x": "Exponential growth in search spaces meant hardware progress alone could not rescue general methods like logic-based search. His praise for systems loaded with domain knowledge anticipated the expert-system boom that followed.",
+   "concepts": [
+    "kt:lighthill-report",
+    "kt:symbolic-ai",
+    "kt:general-problem-solver"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lighthill-report.html"
+  },
+  {
+   "id": "ai-000735",
+   "area": "deep-learning",
+   "kind": "mechanism",
+   "topic": "Variational autoencoder",
+   "t": "A VAE's log-likelihood equals the ELBO plus the KL divergence from its encoder's approximate posterior to the true posterior, so the ELBO is a lower bound on the log-likelihood.",
+   "f": "A VAE's log-likelihood equals the ELBO minus the KL divergence from its encoder's approximate posterior to the true posterior, so the ELBO is an upper bound on the log-likelihood.",
+   "x": "A KL divergence is never negative, so the gap can only push the ELBO below the true value. Raising the ELBO therefore improves the generative model and pulls the encoder's posterior toward the true one at the same time.",
+   "concepts": [
+    "kt:variational-autoencoder",
+    "kt:variational-inference"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/variational-autoencoder.html"
   }
  ]
 }

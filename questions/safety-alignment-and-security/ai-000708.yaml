@@ -1,0 +1,21 @@
+id: ai-000708
+area: safety-alignment-and-security
+kind: mechanism
+topic: Adversarial training
+topic_type: Technique
+maturity: established
+true_statement: In Madry and colleagues' min-max view of adversarial training, the inner maximization finds the worst perturbation in an allowed set, and the outer minimization trains on those attacked points.
+false_statement: In Madry and colleagues' min-max view of adversarial training, the inner minimization trains on clean points, and the outer maximization then finds the worst perturbation in an allowed set.
+explanation: 'Framing training as a saddle-point problem gives a precise target: low saddle-point loss means robustness to every perturbation in the set, not to one attack. The inner problem is approximated with projected gradient descent from a random start inside the ε-ball.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/adversarial-training.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: d872df9ff78902da4e85a9dba5329a4e12da04f9
+concepts:
+- kt:adversarial-training
+- kt:robust-optimization
+- kt:projected-gradient-descent
+difficulty: 2
+created: '2026-11-30'
+status: active

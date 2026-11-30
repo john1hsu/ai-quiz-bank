@@ -1,0 +1,20 @@
+id: ai-000681
+area: transformers-and-llms
+kind: mechanism
+topic: Machine translation
+topic_type: Application
+maturity: established
+true_statement: IBM's statistical translation chose the English sentence e maximizing Pr(e)·Pr(f|e), where Pr(e) is a language model for fluency and Pr(f|e) a translation model for fidelity.
+false_statement: IBM's statistical translation chose the English sentence e maximizing Pr(e)·Pr(f|e), where Pr(e) is a translation model for fidelity and Pr(f|e) a language model for fluency.
+explanation: 'Bayes'' rule splits the job: one model judges whether the output reads as good English, the other whether it matches the French. Brown and colleagues learned the translation side, IBM Models 1–5, from parallel parliamentary text with expectation-maximization.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/machine-translation.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 4c799101331c3a79d2340bc26e0d92079e7f40f4
+concepts:
+- kt:machine-translation
+- kt:statistical-machine-translation
+difficulty: 2
+created: '2026-11-30'
+status: active

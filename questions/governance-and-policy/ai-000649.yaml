@@ -1,0 +1,22 @@
+id: ai-000649
+area: governance-and-policy
+kind: figure
+topic: Datasheets for datasets
+topic_type: Technique
+maturity: established
+true_statement: In a March 2023 snapshot of Hugging Face, only 30.9% of dataset repositories had a non-empty dataset card, yet those repositories drew 95.0% of downloads.
+false_statement: In a March 2023 snapshot of Hugging Face, 95.0% of dataset repositories had a non-empty dataset card, yet those repositories drew only 30.9% of downloads.
+explanation: Documentation is concentrated in the popular datasets, so most repositories are undocumented while most actual use touches documented data. The same ICLR 2024 study found the creation and usage-considerations sections were the least completed.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/datasheets-for-datasets.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 431d24b5bfb0744a28e52eed918dbd5e3281257d
+concepts:
+- kt:datasheets-for-datasets
+- kt:dataset-cards
+- kt:hugging-face-hub
+difficulty: 2
+created: '2026-11-30'
+status: active

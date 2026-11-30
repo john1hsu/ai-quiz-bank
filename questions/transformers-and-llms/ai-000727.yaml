@@ -1,0 +1,20 @@
+id: ai-000727
+area: transformers-and-llms
+kind: definition
+topic: Foundation model
+topic_type: Paradigm
+maturity: established
+true_statement: Bommasani and colleagues call it homogenization when a few base models underlie many applications, and emergence when capabilities arise implicitly from scale rather than by design.
+false_statement: Bommasani and colleagues call it emergence when a few base models underlie many applications, and homogenization when capabilities arise implicitly from scale rather than by design.
+explanation: Homogenization gives leverage, since improving the base helps every adapted model, but any defect or bias is inherited by all of them. Emergence makes capabilities hard to predict, because nobody designed them in.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/foundation-model.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: c24d9f215ad6819612e24d4d4c9b31c9903aeb7f
+concepts:
+- kt:foundation-model
+- kt:emergent-abilities
+difficulty: 2
+created: '2026-11-30'
+status: active

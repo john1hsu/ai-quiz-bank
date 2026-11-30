@@ -1,0 +1,21 @@
+id: ai-000734
+area: ai-history
+kind: evidence
+topic: Lighthill report
+topic_type: Work
+maturity: historical
+true_statement: 'Lighthill''s central technical argument was the combinatorial explosion: as the knowledge a program must consider grows, possible combinations multiply faster than computer speed can keep up.'
+false_statement: 'Lighthill''s central technical argument was the combinatorial explosion: as the knowledge a program must consider grows, possible combinations multiply slowly enough that faster computers would soon keep up.'
+explanation: Exponential growth in search spaces meant hardware progress alone could not rescue general methods like logic-based search. His praise for systems loaded with domain knowledge anticipated the expert-system boom that followed.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/lighthill-report.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: ce03107183b867c1bf60321854555cbdd1b0bd89
+concepts:
+- kt:lighthill-report
+- kt:symbolic-ai
+- kt:general-problem-solver
+difficulty: 2
+created: '2026-11-30'
+status: active

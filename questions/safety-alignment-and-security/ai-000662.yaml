@@ -1,0 +1,21 @@
+id: ai-000662
+area: safety-alignment-and-security
+kind: definition
+topic: Data poisoning
+topic_type: Risk
+maturity: established
+true_statement: NIST separates data poisoning, where an attacker inserts or alters training samples, from model poisoning, where the attacker manipulates a model's parameters directly.
+false_statement: NIST separates data poisoning, where an attacker manipulates a model's parameters directly, from model poisoning, where the attacker inserts or alters training samples.
+explanation: 'Data poisoning works only through what the model learns from, while model poisoning tampers with the weights themselves, as in a malicious federated-learning client or a compromised model supply chain. Each calls for different defenses: data sanitization versus robust aggregation and model inspection.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/data-poisoning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6e3c87721978a6a72720ddfe9a818635658190b3
+concepts:
+- kt:data-poisoning
+- kt:federated-learning
+- kt:adversarial-machine-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

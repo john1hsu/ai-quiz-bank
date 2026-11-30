@@ -1,0 +1,20 @@
+id: ai-000679
+area: reinforcement-learning
+kind: evidence
+topic: Upper confidence bound
+topic_type: Algorithm
+maturity: foundational
+true_statement: Garivier and Cappé showed in 2011 that KL-UCB matches the Lai–Robbins lower bound for Bernoulli rewards, whereas the heuristic UCB1-Tuned has no proven regret bound.
+false_statement: Garivier and Cappé showed in 2011 that UCB1-Tuned matches the Lai–Robbins lower bound for Bernoulli rewards, whereas the heuristic KL-UCB has no proven regret bound.
+explanation: KL-UCB builds its confidence bound from the Kullback–Leibler divergence, which fits the reward distribution more tightly than UCB1's fixed width. UCB1-Tuned's variance-aware width worked well in experiments, but only empirically.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/upper-confidence-bound.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: fb379dc5f54c4cf73e430b0bde121de1162de227
+concepts:
+- kt:upper-confidence-bound
+- kt:multi-armed-bandit
+difficulty: 3
+created: '2026-11-30'
+status: active

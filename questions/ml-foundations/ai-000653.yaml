@@ -1,0 +1,21 @@
+id: ai-000653
+area: ml-foundations
+kind: origin
+topic: Gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: Gradient descent is usually credited to Augustin-Louis Cauchy in 1847, while its stochastic form descends from Robbins and Monro's 1951 stochastic approximation method.
+false_statement: Gradient descent is usually credited to Robbins and Monro in 1951, while its stochastic form descends from Augustin-Louis Cauchy's 1847 stochastic approximation method.
+explanation: Cauchy's short note minimised a function by stepping against its partial derivatives, aimed at computing planetary orbits. A century later Robbins and Monro handled functions seen only through noisy measurements with shrinking steps, the template for SGD.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/gradient-descent.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 07fa0e60e81c95a3eb2a22d53a2bb7a0a9aedd98
+concepts:
+- kt:gradient-descent
+- kt:augustin-louis-cauchy
+- kt:stochastic-gradient-descent
+difficulty: 1
+created: '2026-11-30'
+status: active

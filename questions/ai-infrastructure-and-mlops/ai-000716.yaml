@@ -1,0 +1,22 @@
+id: ai-000716
+area: ai-infrastructure-and-mlops
+kind: mechanism
+topic: OpenAI
+topic_type: Organization
+maturity: established
+true_statement: OpenAI's 2018 GPT report pre-trained a 12-layer decoder-only Transformer on the BooksCorpus collection of unpublished books, then fine-tuned it separately on each labeled task.
+false_statement: OpenAI's 2018 GPT report pre-trained a 12-layer encoder-only Transformer on the BooksCorpus collection of unpublished books, then fine-tuned it separately on each labeled task.
+explanation: GPT predicts the next token with a causal decoder, the design later scaled into GPT-3 and ChatGPT; encoder-only models such as BERT came afterwards with a masked objective. The pre-train-then-adapt recipe became the template for large language models.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/openai.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 60f79a34cd94ea2e88e821a7ce4827898fc40338
+concepts:
+- kt:openai
+- kt:pretraining
+- kt:transformer-architecture
+- kt:large-language-model
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000692
+area: ai-infrastructure-and-mlops
+kind: evidence
+topic: Google DeepMind
+topic_type: Organization
+maturity: established
+true_statement: Google's December 2023 Gemini report claimed Gemini Ultra, the largest of its Ultra, Pro and Nano sizes in 2023, was the first model to reach human-expert performance on MMLU.
+false_statement: Google's December 2023 Gemini report claimed Gemini Nano, the smallest of its Ultra, Pro and Nano sizes in 2023, was the first model to reach human-expert performance on MMLU.
+explanation: Ultra was the flagship size, while Nano targets on-device use. These are the developer's own claims, and cross-lab benchmark comparisons shift with prompting and evaluation choices, so they deserve independent checks.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/google-deepmind.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: c3c20de7b96176d4813ad4f6ea747c37a38386bd
+concepts:
+- kt:google-deepmind
+- kt:gemini
+difficulty: 2
+created: '2026-11-30'
+status: active

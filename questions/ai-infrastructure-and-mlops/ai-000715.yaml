@@ -1,0 +1,19 @@
+id: ai-000715
+area: ai-infrastructure-and-mlops
+kind: definition
+topic: OpenAI
+topic_type: Organization
+maturity: established
+true_statement: After OpenAI's October 2025 recapitalization, the nonprofit became the OpenAI Foundation, which controls the for-profit business, a public benefit corporation called OpenAI Group PBC.
+false_statement: After OpenAI's October 2025 recapitalization, the for-profit business became OpenAI Group PBC, a public benefit corporation that now controls the nonprofit OpenAI Foundation.
+explanation: Each restructuring, first the 2019 capped-profit partnership and then the 2025 public benefit corporation, aimed to raise capital while keeping the original nonprofit in control. Whether a nonprofit can meaningfully steer a company of this scale is still debated.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/openai.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 60f79a34cd94ea2e88e821a7ce4827898fc40338
+concepts:
+- kt:openai
+difficulty: 2
+created: '2026-11-30'
+status: active

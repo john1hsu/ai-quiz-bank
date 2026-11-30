@@ -1,0 +1,21 @@
+id: ai-000677
+area: reinforcement-learning
+kind: mechanism
+topic: Upper confidence bound
+topic_type: Algorithm
+maturity: foundational
+true_statement: In UCB1 an arm's exploration bonus √(2 ln n / nⱼ) grows slowly with the total number of rounds n and shrinks as that arm's own play count nⱼ rises.
+false_statement: In UCB1 an arm's exploration bonus √(2 ln n / nⱼ) shrinks slowly with the total number of rounds n and grows as that arm's own play count nⱼ rises.
+explanation: 'The bonus is a confidence width: rarely tried arms look optimistic and get explored, while well-sampled arms are judged mostly on their mean. Because ln n keeps creeping up, a neglected arm is eventually revisited, which is optimism in the face of uncertainty.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/upper-confidence-bound.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: fb379dc5f54c4cf73e430b0bde121de1162de227
+concepts:
+- kt:upper-confidence-bound
+- kt:exploration-exploitation
+- kt:multi-armed-bandit
+difficulty: 2
+created: '2026-11-30'
+status: active

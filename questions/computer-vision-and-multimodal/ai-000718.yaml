@@ -1,0 +1,20 @@
+id: ai-000718
+area: computer-vision-and-multimodal
+kind: application
+topic: PASCAL VOC
+topic_type: Benchmark
+maturity: historical
+true_statement: From 2010 PASCAL VOC computed average precision from every point on the precision–recall curve instead of 11 recall levels, because coarse interpolation blurred differences between low-scoring methods.
+false_statement: From 2010 PASCAL VOC computed average precision at 11 evenly spaced recall levels instead of every curve point, because full curves exaggerated differences between top-scoring methods.
+explanation: Sampling precision at only 11 recall points can hide real gaps when curves are low and close together. The change is one reason VOC 2007 and VOC 2010+ AP numbers are not strictly comparable.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/pascal-voc.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 4f8b6c9b41f26ad6e3055b028fae94d75eb76a36
+concepts:
+- kt:pascal-voc
+- kt:ai-evaluation
+difficulty: 3
+created: '2026-11-30'
+status: active

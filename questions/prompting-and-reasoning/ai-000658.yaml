@@ -1,0 +1,21 @@
+id: ai-000658
+area: prompting-and-reasoning
+kind: figure
+topic: Zero-shot prompting
+topic_type: Technique
+maturity: established
+true_statement: In 2022 Kojima and colleagues raised InstructGPT's MultiArith accuracy from 17.7% to 78.7% just by adding "Let's think step by step" before the answer, with no demonstrations.
+false_statement: In 2022 Kojima and colleagues raised InstructGPT's MultiArith accuracy from 17.7% to 78.7% by adding eight hand-written worked examples before the question.
+explanation: Zero-shot chain-of-thought showed a single trigger phrase can elicit multi-step reasoning without exemplars. The authors offered it as a strong baseline to try before building few-shot chains or fine-tuning data.
+as_of: '2022'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/zero-shot-prompting.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 29f17b917cdb3e24a267e84bd8e7a25bece159a4
+concepts:
+- kt:zero-shot-prompting
+- kt:chain-of-thought
+difficulty: 2
+created: '2026-11-30'
+status: active

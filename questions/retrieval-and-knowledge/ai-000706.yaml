@@ -1,0 +1,20 @@
+id: ai-000706
+area: retrieval-and-knowledge
+kind: origin
+topic: Knowledge representation
+topic_type: Field
+maturity: established
+true_statement: 'Marvin Minsky''s 1974 MIT memo proposed frames: stored templates for stereotyped situations that carry expectations about what should happen next.'
+false_statement: 'John McCarthy''s 1974 Stanford memo proposed frames: stored templates for stereotyped situations that carry expectations about what should happen next.'
+explanation: A reasoner retrieves a frame and adapts it, with defaults filling in what it has not yet observed and fallbacks for when expectations fail. Frames fed into inheritance hierarchies and the structured descriptions that became description logics.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-representation.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6af74c1bdcae089d3d15248f1ecdb1cbfda97641
+concepts:
+- kt:knowledge-representation
+- kt:description-logic
+difficulty: 1
+created: '2026-11-30'
+status: active

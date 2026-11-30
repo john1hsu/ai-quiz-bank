@@ -1,0 +1,20 @@
+id: ai-000668
+area: ai-infrastructure-and-mlops
+kind: origin
+topic: Google DeepMind
+topic_type: Organization
+maturity: established
+true_statement: DeepMind was started in London by Demis Hassabis, Shane Legg and Mustafa Suleyman, and Google bought it in January 2014 with Hassabis staying on as chief executive.
+false_statement: DeepMind was started in London by Demis Hassabis, Shane Legg and Mustafa Suleyman, and Google bought it in March 2016, just after AlphaGo's match against Lee Sedol.
+explanation: Google acquired DeepMind as a small, secretive startup of about 50 people, before its famous results; the DQN Atari paper and AlphaGo both came after the purchase. Sources differ on whether the company launched in 2010 or 2011.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/google-deepmind.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: c3c20de7b96176d4813ad4f6ea747c37a38386bd
+concepts:
+- kt:google-deepmind
+- kt:google
+difficulty: 1
+created: '2026-11-30'
+status: active

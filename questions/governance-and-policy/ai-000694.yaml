@@ -1,0 +1,22 @@
+id: ai-000694
+area: governance-and-policy
+kind: origin
+topic: AI risk management
+topic_type: Concept
+maturity: emerging
+true_statement: ISO/IEC 23894, published in February 2023, gives AI risk-management guidance meant to be read together with ISO 31000:2018, the general risk-management guideline.
+false_statement: ISO/IEC 23894, published in February 2023, gives AI risk-management guidance meant to be read together with ISO/IEC 42001, the general risk-management guideline.
+explanation: AI risk management adapts enterprise risk management rather than inventing a new discipline, so 23894 builds on ISO 31000 and adds AI-specific risk sources such as opacity and automation level. ISO/IEC 42001 is a separate, certifiable AI management-system standard.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/ai-risk-management.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 31ec43a8c772cb6fcfb9cb5b9fbe5f04b1d5697e
+concepts:
+- kt:ai-risk-management
+- kt:iso-iec-23894
+- kt:iso-31000
+- kt:iso-iec-42001
+difficulty: 2
+created: '2026-11-30'
+status: active

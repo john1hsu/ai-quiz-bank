@@ -1,0 +1,20 @@
+id: ai-000651
+area: inference-and-optimization
+kind: application
+topic: Triton Inference Server
+topic_type: Tool
+maturity: established
+true_statement: Triton ensembles chain models into a fixed pipeline or directed acyclic graph, and Business Logic Scripting was added so Python code could add loops, conditionals and data-dependent calls.
+false_statement: Triton's Business Logic Scripting chains models into a fixed pipeline or directed acyclic graph, and ensembles were added so Python code could add loops, conditionals and data-dependent calls.
+explanation: An ensemble suits a static preprocess, model, postprocess flow. When the next step depends on an intermediate result, a Python-backend model using BLS calls other served models itself, though circular calls can deadlock.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/triton-inference-server.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2f774032932203ddbff65837b8af47355dd789dd
+concepts:
+- kt:triton-inference-server
+- kt:model-serving
+difficulty: 2
+created: '2026-11-30'
+status: active

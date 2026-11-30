@@ -1,0 +1,21 @@
+id: ai-000686
+area: ai-history
+kind: mechanism
+topic: General Problem Solver
+topic_type: Model
+maturity: historical
+true_statement: In GPS's means-ends analysis, when the operator chosen to reduce a difference cannot yet be applied, satisfying its preconditions becomes a new subgoal.
+false_statement: In GPS's means-ends analysis, when the operator chosen to reduce a difference cannot yet be applied, GPS discards it and tries the operator for the next-largest difference.
+explanation: GPS compares the current state with the goal, picks an operator that shrinks a difference, and recurses on whatever blocks that operator. If the car must be fixed before driving to school, fixing it becomes the subgoal; this goal–subgoal recursion is GPS's lasting idea.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/general-problem-solver.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 3f85f2b0b31f47c0e1da3a0307169b080ff9fdc5
+concepts:
+- kt:general-problem-solver
+- kt:heuristic-search
+- kt:automated-planning
+difficulty: 2
+created: '2026-11-30'
+status: active

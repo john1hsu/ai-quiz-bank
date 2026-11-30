@@ -1,0 +1,20 @@
+id: ai-000719
+area: computer-vision-and-multimodal
+kind: evidence
+topic: PASCAL VOC
+topic_type: Benchmark
+maturity: historical
+true_statement: PASCAL VOC's organisers found many classifiers leaned on scene context rather than the object itself, for example mistaking birds perched on branches for bicycles.
+false_statement: PASCAL VOC's organisers found many classifiers leaned on the object's outline rather than scene context, for example mistaking bicycles for motorbikes.
+explanation: A classifier only has to say whether a class is present, so background cues that correlate with a class can inflate scores without real recognition. The same self-audit found seasonal bias from Flickr and signs of dataset-specific overfitting.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/pascal-voc.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 4f8b6c9b41f26ad6e3055b028fae94d75eb76a36
+concepts:
+- kt:pascal-voc
+- kt:computer-vision
+difficulty: 2
+created: '2026-11-30'
+status: active

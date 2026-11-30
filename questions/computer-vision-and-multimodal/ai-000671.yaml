@@ -1,0 +1,22 @@
+id: ai-000671
+area: computer-vision-and-multimodal
+kind: figure
+topic: MS COCO
+topic_type: Benchmark
+maturity: established
+true_statement: Because it collected non-iconic scenes, the 2014 MS COCO dataset averaged 7.7 object instances per image, against roughly 3.0 for ImageNet and 2.3 for PASCAL VOC.
+false_statement: Because it collected iconic single-object shots, the 2014 MS COCO dataset averaged 2.3 object instances per image, against roughly 3.0 for ImageNet and 7.7 for PASCAL VOC.
+explanation: The team searched Flickr for pairs of categories and object-scene combinations and filtered out centred, iconic photos. More objects per image means more small, occluded and cluttered instances, which is what made COCO harder than earlier benchmarks.
+as_of: '2014'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/ms-coco.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 53c148bd8f870142e21770dd03e81eabbb10a869
+concepts:
+- kt:ms-coco
+- kt:imagenet-and-alexnet
+- kt:pascal-voc
+difficulty: 2
+created: '2026-11-30'
+status: active

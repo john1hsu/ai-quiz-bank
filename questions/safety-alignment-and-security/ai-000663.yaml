@@ -1,0 +1,21 @@
+id: ai-000663
+area: safety-alignment-and-security
+kind: evidence
+topic: Data poisoning
+topic_type: Risk
+maturity: established
+true_statement: A 2025 Anthropic-led study found about 250 poisoned documents planted a simple backdoor in models from 600 million to 13 billion parameters, so the absolute number of poisons mattered, not their share.
+false_statement: A 2025 Anthropic-led study found about 250 poisoned documents planted a simple backdoor only in the smallest models tested, so the poisons' share of the corpus mattered, not their absolute number.
+explanation: Bigger models train on far more data, yet the same small count of poisons worked at every size, which means defenses cannot rely on dilution. The authors stressed the backdoor only produced gibberish and that larger models and harmful behaviors remain untested.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/data-poisoning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6e3c87721978a6a72720ddfe9a818635658190b3
+concepts:
+- kt:data-poisoning
+- kt:backdoor-attack
+- kt:pretraining
+difficulty: 3
+created: '2026-11-30'
+status: active

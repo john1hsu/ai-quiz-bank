@@ -1,0 +1,21 @@
+id: ai-000659
+area: retrieval-and-knowledge
+kind: figure
+topic: Knowledge graph
+topic_type: Concept
+maturity: established
+true_statement: Google's Knowledge Graph, announced in May 2012 as "things, not strings", launched with more than 500 million objects and over 3.5 billion facts and relationships.
+false_statement: Google's Knowledge Graph, announced in May 2012 as "things, not strings", launched with more than 3.5 billion objects and over 500 million facts and relationships.
+explanation: Facts outnumber entities because each entity links to many others. Google's announcement is what made the term mainstream, though it appears in the literature as early as 1972, and other firms soon described graphs of their own.
+as_of: '2012'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-graph.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 738e5e63a73b6e2fa6258ec6055d38a948f89545
+concepts:
+- kt:knowledge-graph
+- kt:semantic-search
+difficulty: 2
+created: '2026-11-30'
+status: active

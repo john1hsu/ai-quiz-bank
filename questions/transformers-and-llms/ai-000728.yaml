@@ -1,0 +1,21 @@
+id: ai-000728
+area: transformers-and-llms
+kind: figure
+topic: Foundation model
+topic_type: Paradigm
+maturity: established
+true_statement: In its December 2025 edition, Stanford's Foundation Model Transparency Index gave 13 developers a mean score of 41 out of 100, down 17 points from 2024.
+false_statement: In its December 2025 edition, Stanford's Foundation Model Transparency Index gave 13 developers a mean score of 41 out of 100, up 17 points from 2024.
+explanation: The index scores 100 disclosure indicators, and training-data acquisition and properties were the least disclosed areas. Open-weight developers scored higher on average than closed ones, though openness alone did not guarantee a high score.
+as_of: '2025'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/foundation-model.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: c24d9f215ad6819612e24d4d4c9b31c9903aeb7f
+concepts:
+- kt:foundation-model
+- kt:stanford-crfm
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000699
+area: ml-foundations
+kind: mechanism
+topic: AdaGrad
+topic_type: Algorithm
+maturity: established
+true_statement: AdaGrad sums every past squared gradient, so each coordinate's effective learning rate keeps shrinking, roughly as t^−1/2, which is often too aggressive for deep networks.
+false_statement: AdaGrad keeps an exponential moving average of squared gradients, so each coordinate's effective learning rate levels off rather than shrinking, which suits deep networks well.
+explanation: The ever-growing accumulator is fine for convex problems but can stall deep-network training while steps still need to be large. RMSProp and Adam swap the sum for exponential moving averages so old gradients fade out.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/adagrad.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 336a97ebec6e1b0a8722e0d82699a732f7c3e5ee
+concepts:
+- kt:adagrad
+- kt:rmsprop
+- kt:adam-optimizer
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,22 @@
+id: ai-000704
+area: prompting-and-reasoning
+kind: figure
+topic: Program-aided language models
+topic_type: Technique
+maturity: established
+true_statement: On GSM-HARD, a 2022 GSM8K variant with much larger numbers, PAL with Codex reached 61.2% while Codex chain-of-thought fell to 23.1%.
+false_statement: On GSM-HARD, a 2022 GSM8K variant with much larger numbers, Codex chain-of-thought reached 61.2% while PAL with Codex fell to 23.1%.
+explanation: Bigger numbers do not change the reasoning steps, only the arithmetic, so the collapse of text-only reasoning points to calculation as its weak spot. An interpreter handles large numbers as easily as small ones.
+as_of: '2022'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/program-aided-language-models.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2882257c42fb88dd641242b2f95457e84cd3c093
+concepts:
+- kt:program-aided-language-models
+- kt:chain-of-thought
+- kt:gsm8k
+difficulty: 2
+created: '2026-11-30'
+status: active

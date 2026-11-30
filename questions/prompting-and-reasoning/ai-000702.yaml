@@ -1,0 +1,21 @@
+id: ai-000702
+area: prompting-and-reasoning
+kind: definition
+topic: Program-aided language models
+topic_type: Technique
+maturity: established
+true_statement: In program-aided language models (PAL), the model writes a commented Python program mirroring its reasoning, and an ordinary interpreter runs it to compute the answer.
+false_statement: In program-aided language models (PAL), the model writes a commented Python program mirroring its reasoning, then reads it back and computes the answer itself without running it.
+explanation: 'PAL splits the work: the model handles decomposition, which it is good at, and the runtime handles arithmetic and logic, where models slip. Exemplars pair questions with code and comments but leave the final answer out.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/program-aided-language-models.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2882257c42fb88dd641242b2f95457e84cd3c093
+concepts:
+- kt:program-aided-language-models
+- kt:pal-program-aided-language-models
+- kt:tool-use
+difficulty: 1
+created: '2026-11-30'
+status: active

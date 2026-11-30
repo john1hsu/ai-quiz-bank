@@ -1,0 +1,21 @@
+id: ai-000721
+area: evaluation-and-benchmarks
+kind: evidence
+topic: MT-Bench
+topic_type: Benchmark
+maturity: established
+true_statement: Fine-tuning LLaMA-7B on about 3,000 selected conversations lifted its MT-Bench score from 2.74 to 5.95 while its MMLU score barely moved, from 35.2 to 37.3.
+false_statement: Fine-tuning LLaMA-7B on about 3,000 selected conversations lifted its MMLU score from 35.2 to 59.5 while its MT-Bench score barely moved, from 2.74 to 2.95.
+explanation: Light instruction tuning mostly changes conversational style and helpfulness, not the knowledge a multiple-choice test probes. That is why the authors urged reporting a capability benchmark and a preference benchmark together.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/mt-bench.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 43a3a6e7e45bf17df3000517de9d3004a902a3f1
+concepts:
+- kt:mt-bench
+- kt:instruction-tuning
+- kt:mmlu
+difficulty: 3
+created: '2026-11-30'
+status: active

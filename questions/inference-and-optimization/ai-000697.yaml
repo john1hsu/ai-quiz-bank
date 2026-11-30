@@ -1,0 +1,21 @@
+id: ai-000697
+area: inference-and-optimization
+kind: mechanism
+topic: Prefix caching
+topic_type: Technique
+maturity: established
+true_statement: vLLM hashes each full KV block together with its parent block's hash, so a cached block can match only when every earlier token in the prompt matches too.
+false_statement: vLLM hashes each full KV block from its own token ids alone, so a cached block can match wherever the same tokens recur, even after a different earlier prompt.
+explanation: Keys and values at a position depend on all preceding tokens, so reuse is only safe for an identical prefix. Chaining the parent hash encodes that rule; extra keys such as LoRA adapter ids and an optional cache salt are mixed in as well.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/prefix-caching.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: edbc212235890eded95e166d9632923a2b118425
+concepts:
+- kt:prefix-caching
+- kt:vllm
+- kt:kv-cache
+difficulty: 3
+created: '2026-11-30'
+status: active

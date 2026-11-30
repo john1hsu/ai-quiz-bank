@@ -1,0 +1,21 @@
+id: ai-000684
+area: agents-and-tool-use
+kind: evidence
+topic: ALFWorld
+topic_type: Benchmark
+maturity: established
+true_statement: ALFWorld's BUTLER agent trained about seven times faster in text than in the embodied simulator, and text pretraining also transferred better to unseen embodied tasks.
+false_statement: ALFWorld's BUTLER agent trained about seven times faster in text than in the embodied simulator, but text pretraining transferred worse to unseen embodied tasks.
+explanation: Text episodes ran at 6.1 per second against 0.9, and text-trained policies reached 34.3% success on unseen embodied tasks versus 23.1% for embodied-only training. Abstract high-level policies seemed to generalise across rooms better than ones tangled with perception.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/alfworld.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 8390658e49af5ae0ecd9697e1d8acf53c8700019
+concepts:
+- kt:alfworld
+- kt:textworld
+- kt:embodied-ai
+difficulty: 3
+created: '2026-11-30'
+status: active

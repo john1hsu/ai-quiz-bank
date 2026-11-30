@@ -1,0 +1,21 @@
+id: ai-000683
+area: agents-and-tool-use
+kind: definition
+topic: ALFWorld
+topic_type: Benchmark
+maturity: established
+true_statement: ALFWorld keeps the ALFRED benchmark's goal descriptions but drops its step-by-step instructions, so an agent must work out the sequence of steps itself.
+false_statement: ALFWorld keeps the ALFRED benchmark's step-by-step instructions but drops its goal descriptions, so an agent must infer the overall task from the steps.
+explanation: 'Removing the instructions turns instruction following into planning: given a goal like heating an object and placing it, the agent must find, take, heat and place it on its own. Each scene has an aligned text game generated from a PDDL description.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/alfworld.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 8390658e49af5ae0ecd9697e1d8acf53c8700019
+concepts:
+- kt:alfworld
+- kt:alfred-benchmark
+- kt:planning-in-llms
+difficulty: 2
+created: '2026-11-30'
+status: active

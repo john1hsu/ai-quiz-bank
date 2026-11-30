@@ -1,0 +1,21 @@
+id: ai-000688
+area: ai-history
+kind: evidence
+topic: General Problem Solver
+topic_type: Model
+maturity: historical
+true_statement: Norvig judged GPS mostly a failure as a solver partly because its representation could not express variables, time, costs or uncertain outcomes.
+false_statement: Norvig judged GPS mostly a failure as a solver partly because its operators could not express preconditions or which conditions an action adds and deletes.
+explanation: GPS-style operators did carry preconditions plus add- and delete-lists, the format later used by STRIPS. What they lacked was richer structure, and many problems are computationally hard anyway, so search time explodes with size.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/general-problem-solver.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 3f85f2b0b31f47c0e1da3a0307169b080ff9fdc5
+concepts:
+- kt:general-problem-solver
+- kt:symbolic-ai
+- kt:automated-planning
+difficulty: 3
+created: '2026-11-30'
+status: active

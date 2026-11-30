@@ -1,0 +1,21 @@
+id: ai-000707
+area: retrieval-and-knowledge
+kind: mechanism
+topic: Knowledge representation
+topic_type: Field
+maturity: established
+true_statement: OWL 2's EL, QL and RL profiles each give up some of the full language's expressive power in exchange for more tractable reasoning, such as polynomial-time inference.
+false_statement: OWL 2's EL, QL and RL profiles each add expressive power beyond the full language in exchange for less tractable reasoning, such as undecidable inference.
+explanation: 'More expressive languages make reasoning harder, the trade-off at the heart of knowledge representation. The profiles pick useful corners: polynomial-time reasoning, query answering over relational databases, or rules run directly on RDF triples.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-representation.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6af74c1bdcae089d3d15248f1ecdb1cbfda97641
+concepts:
+- kt:knowledge-representation
+- kt:description-logic
+- kt:knowledge-graph
+difficulty: 3
+created: '2026-11-30'
+status: active

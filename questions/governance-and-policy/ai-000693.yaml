@@ -1,0 +1,20 @@
+id: ai-000693
+area: governance-and-policy
+kind: mechanism
+topic: AI risk management
+topic_type: Concept
+maturity: emerging
+true_statement: 'The EU AI Act sets a preference order for treating high-risk system risks: design them out where feasible, then mitigate and control what remains, then inform and train deployers.'
+false_statement: 'The EU AI Act sets a preference order for treating high-risk system risks: inform and train deployers first, then mitigate and control what remains, and design risks out only as a last resort.'
+explanation: Removing a hazard at the design stage is more reliable than relying on people downstream to handle it, so information and training come last. Whatever residual risk remains must still be judged acceptable, and testing against predefined metrics happens before market release.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/ai-risk-management.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 31ec43a8c772cb6fcfb9cb5b9fbe5f04b1d5697e
+concepts:
+- kt:ai-risk-management
+- kt:eu-ai-act
+difficulty: 2
+created: '2026-11-30'
+status: active

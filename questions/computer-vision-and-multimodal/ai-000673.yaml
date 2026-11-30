@@ -1,0 +1,20 @@
+id: ai-000673
+area: computer-vision-and-multimodal
+kind: application
+topic: MS COCO
+topic_type: Benchmark
+maturity: established
+true_statement: In the widely used COCO 2017 split, test-dev labels are withheld, so researchers submit detections to an evaluation server rather than scoring them locally.
+false_statement: In the widely used COCO 2017 split, validation labels are withheld, so researchers submit detections to an evaluation server rather than scoring them locally.
+explanation: Hiding test annotations limits overfitting to the test set, a concern the original paper already raised. The 5,000 validation images do come with labels, which is why papers often report val results during development.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/ms-coco.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 53c148bd8f870142e21770dd03e81eabbb10a869
+concepts:
+- kt:ms-coco
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-11-30'
+status: active

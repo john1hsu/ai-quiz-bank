@@ -1,0 +1,22 @@
+id: ai-000685
+area: agents-and-tool-use
+kind: figure
+topic: ALFWorld
+topic_type: Benchmark
+maturity: established
+true_statement: In the 2023 ReAct paper, few-shot ReAct prompting of PaLM-540B succeeded on 71% of ALFWorld's 134 unseen text games, against 45% for action-only prompting.
+false_statement: In the 2023 ReAct paper, few-shot ReAct prompting of PaLM-540B succeeded on 45% of ALFWorld's 134 unseen text games, against 71% for action-only prompting.
+explanation: Interleaving reasoning with actions helped the model track subgoals over long household tasks. Both prompts beat BUTLER at 37%, even though BUTLER had imitated about 100,000 expert trajectories per task type.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/alfworld.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 8390658e49af5ae0ecd9697e1d8acf53c8700019
+concepts:
+- kt:alfworld
+- kt:react-prompting
+- kt:ai-agent
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000665
+area: training-and-adaptation
+kind: origin
+topic: Self-supervised learning
+topic_type: Paradigm
+maturity: established
+true_statement: Doersch, Gupta and Efros (ICCV 2015) trained a convolutional network to predict where one image patch sat relative to another, a self-supervised pretext task needing no labels.
+false_statement: Doersch, Gupta and Efros (ICCV 2015) trained a convolutional network to predict how far an image had been rotated, a self-supervised pretext task needing no labels.
+explanation: The label comes free from the image's own layout, and solving it pushes the network to recognise objects and their parts. Rotation prediction (RotNet) was a different pretext task of the same pre-2020 era, alongside colorization, inpainting and jigsaw puzzles.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/self-supervised-learning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2187fc6655b605848d2d585855323e2db5118fdc
+concepts:
+- kt:self-supervised-learning
+- kt:representation-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

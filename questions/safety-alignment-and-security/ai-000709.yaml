@@ -1,0 +1,21 @@
+id: ai-000709
+area: safety-alignment-and-security
+kind: evidence
+topic: Adversarial training
+topic_type: Technique
+maturity: established
+true_statement: Tsipras and colleagues proved a robustness–accuracy trade-off is unavoidable in a simple setting, arguing robust classifiers learn different features that align better with human perception.
+false_statement: Tsipras and colleagues proved a robustness–accuracy trade-off is avoidable in a simple setting, arguing robust classifiers learn the same features as standard ones, only with smaller weights.
+explanation: 'The drop in clean accuracy is not just an optimisation failure: robust and standard models rely on different features. That is why adversarial training acts as a regulariser that changes what the model uses, and why TRADES makes the trade-off explicit.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/adversarial-training.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: d872df9ff78902da4e85a9dba5329a4e12da04f9
+concepts:
+- kt:adversarial-training
+- kt:adversarial-example
+- kt:regularization
+difficulty: 3
+created: '2026-11-30'
+status: active

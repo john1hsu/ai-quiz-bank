@@ -1,0 +1,21 @@
+id: ai-000678
+area: reinforcement-learning
+kind: origin
+topic: Upper confidence bound
+topic_type: Algorithm
+maturity: foundational
+true_statement: Lai and Robbins (1985) proved that bandit regret must grow at least logarithmically, and Auer, Cesa-Bianchi and Fischer (2002) showed UCB1 achieves logarithmic regret uniformly over time.
+false_statement: Auer, Cesa-Bianchi and Fischer (2002) proved that bandit regret must grow at least logarithmically, and Lai and Robbins (1985) showed UCB1 achieves logarithmic regret uniformly over time.
+explanation: The 1985 result is a lower bound and an asymptotic analysis; the 2002 paper's contribution was a simple index policy with a finite-time guarantee for rewards in [0, 1]. Together they frame UCB1 as near-optimal, though its constant is worse than the Lai–Robbins optimum.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/upper-confidence-bound.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: fb379dc5f54c4cf73e430b0bde121de1162de227
+concepts:
+- kt:upper-confidence-bound
+- kt:asymptotically-efficient-adaptive-allocation-rules
+- kt:finite-time-analysis-of-the-multiarmed-bandit-problem
+difficulty: 2
+created: '2026-11-30'
+status: active

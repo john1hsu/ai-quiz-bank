@@ -1,0 +1,20 @@
+id: ai-000720
+area: evaluation-and-benchmarks
+kind: mechanism
+topic: MT-Bench
+topic_type: Benchmark
+maturity: established
+true_statement: MT-Bench asks 80 hand-written questions, each with a scripted follow-up turn, and a model's score is GPT-4's mean 1–10 grade across all 160 turns.
+false_statement: MT-Bench asks 80 hand-written questions, each with a scripted follow-up turn, and a model's score is its pairwise win rate against GPT-3.5 across all 160 turns.
+explanation: Single-answer grading on a 1–10 scale keeps the benchmark cheap to rerun on new models. The second turn tests whether a model keeps context, and for math, reasoning and coding the judge also sees a reference solution so plausible wrong answers do not fool it.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/mt-bench.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 43a3a6e7e45bf17df3000517de9d3004a902a3f1
+concepts:
+- kt:mt-bench
+- kt:llm-as-a-judge
+difficulty: 2
+created: '2026-11-30'
+status: active

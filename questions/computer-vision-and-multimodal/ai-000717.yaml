@@ -1,0 +1,20 @@
+id: ai-000717
+area: computer-vision-and-multimodal
+kind: mechanism
+topic: PASCAL VOC
+topic_type: Benchmark
+maturity: historical
+true_statement: In PASCAL VOC detection scoring, a second box on an object that is already matched counts as a false positive, while objects marked difficult are left out of scoring.
+false_statement: In PASCAL VOC detection scoring, a second box on an object that is already matched counts as a true positive, while objects marked difficult are scored twice.
+explanation: Penalising duplicates forces detectors to suppress redundant boxes rather than spray many guesses at each object. Difficult objects, such as heavily truncated ones, are excluded so detecting them is neither required nor punished.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/pascal-voc.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 4f8b6c9b41f26ad6e3055b028fae94d75eb76a36
+concepts:
+- kt:pascal-voc
+- kt:object-detection
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000666
+area: training-and-adaptation
+kind: mechanism
+topic: Self-supervised learning
+topic_type: Paradigm
+maturity: established
+true_statement: SimCLR avoids representation collapse by pushing apart negative pairs from other samples, while BYOL and DINO drop negatives and train a student to match a momentum teacher's targets.
+false_statement: BYOL and DINO avoid representation collapse by pushing apart negative pairs from other samples, while SimCLR drops negatives and trains a student to match a momentum teacher's targets.
+explanation: Pulling two views of one input together has a trivial solution where every input maps to the same vector. Contrastive methods block it with explicit negatives; self-distillation methods block it with an asymmetric student–teacher setup instead.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/self-supervised-learning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2187fc6655b605848d2d585855323e2db5118fdc
+concepts:
+- kt:self-supervised-learning
+- kt:contrastive-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

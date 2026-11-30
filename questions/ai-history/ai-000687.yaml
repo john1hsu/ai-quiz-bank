@@ -1,0 +1,21 @@
+id: ai-000687
+area: ai-history
+kind: origin
+topic: General Problem Solver
+topic_type: Model
+maturity: historical
+true_statement: Newell and Simon said many of the General Problem Solver's mechanisms came from analysing transcripts of people thinking aloud while they solved problems.
+false_statement: Newell and Simon said many of the General Problem Solver's mechanisms came from analysing the proofs that the Logic Theorist had found in Principia Mathematica.
+explanation: GPS was meant as a theory of human cognition as well as a program, which is why the work led to their 1972 theory of human problem solving. The Logic Theorist was its predecessor, but the method was modelled on human protocols.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/general-problem-solver.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 3f85f2b0b31f47c0e1da3a0307169b080ff9fdc5
+concepts:
+- kt:general-problem-solver
+- kt:allen-newell
+- kt:herbert-a-simon
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000672
+area: computer-vision-and-multimodal
+kind: definition
+topic: MS COCO
+topic_type: Benchmark
+maturity: established
+true_statement: MS COCO deliberately labels only countable things such as people, cars and chairs, leaving amorphous stuff such as sky or grass unannotated.
+false_statement: MS COCO deliberately labels only amorphous stuff such as sky or grass, leaving countable things such as people, cars and chairs unannotated.
+explanation: COCO's goal was instance-level recognition, so every labelled object gets its own segmentation mask. Regions like sky have no countable instances, so the authors left them for future work.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/ms-coco.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 53c148bd8f870142e21770dd03e81eabbb10a869
+concepts:
+- kt:ms-coco
+- kt:object-detection
+- kt:semantic-segmentation
+difficulty: 1
+created: '2026-11-30'
+status: active

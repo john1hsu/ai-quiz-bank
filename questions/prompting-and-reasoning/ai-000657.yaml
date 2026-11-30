@@ -1,0 +1,21 @@
+id: ai-000657
+area: prompting-and-reasoning
+kind: evidence
+topic: Zero-shot prompting
+topic_type: Technique
+maturity: established
+true_statement: In the 2020 GPT-3 experiments, zero-shot accuracy rose steadily with model size but few-shot accuracy rose faster, so the gap between the settings tended to widen as models grew.
+false_statement: In the 2020 GPT-3 experiments, few-shot accuracy rose steadily with model size but zero-shot accuracy rose faster, so the gap between the settings tended to shrink as models grew.
+explanation: Larger models were better at exploiting demonstrations in context, which is why the paper's title stresses few-shot learning. Brown et al. still called zero-shot the most convenient setting, though at times unfairly hard because an instruction can leave the format ambiguous.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/zero-shot-prompting.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 29f17b917cdb3e24a267e84bd8e7a25bece159a4
+concepts:
+- kt:zero-shot-prompting
+- kt:few-shot-prompting
+- kt:language-models-are-few-shot-learners
+difficulty: 2
+created: '2026-11-30'
+status: active

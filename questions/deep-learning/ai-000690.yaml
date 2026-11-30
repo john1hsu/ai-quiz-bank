@@ -1,0 +1,21 @@
+id: ai-000690
+area: deep-learning
+kind: mechanism
+topic: Autoencoder
+topic_type: Architecture
+maturity: foundational
+true_statement: A denoising autoencoder is trained to recover the clean input from a corrupted copy, so it learns useful features even with an overcomplete layer wider than the input.
+false_statement: A denoising autoencoder is trained to reproduce its corrupted input exactly, so it learns useful features only with a bottleneck layer narrower than the input.
+explanation: Plain autoencoders need a narrow bottleneck because a wide one could just copy the input. Corruption makes copying useless, since the identity map no longer solves the task, so Vincent and colleagues' best models often had overcomplete first layers.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/autoencoder.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 0e61a0e056e7034c3609059e6e6f5722658f144f
+concepts:
+- kt:autoencoder
+- kt:representation-learning
+- kt:self-supervised-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

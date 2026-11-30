@@ -1,0 +1,20 @@
+id: ai-000705
+area: retrieval-and-knowledge
+kind: definition
+topic: Knowledge representation
+topic_type: Field
+maturity: established
+true_statement: Davis, Shrobe and Szolovits argued that because every representation is a simplifying surrogate, broad reasoning about the world will eventually err even when each inference step is sound.
+false_statement: Davis, Shrobe and Szolovits argued that because every representation is a faithful surrogate, broad reasoning about the world can never err as long as each inference step is sound.
+explanation: A surrogate stands in for the world so a system can reason instead of acting things out, but it always omits something. Soundness only guarantees the reasoning step is not the source of error; the representation itself still can be.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-representation.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6af74c1bdcae089d3d15248f1ecdb1cbfda97641
+concepts:
+- kt:knowledge-representation
+- kt:symbolic-ai
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000664
+area: safety-alignment-and-security
+kind: mechanism
+topic: Data poisoning
+topic_type: Risk
+maturity: established
+true_statement: Split-view poisoning exploits web content changing between when a dataset is indexed and when it is downloaded, while frontrunning poisoning targets datasets that snapshot crowd-sourced sites.
+false_statement: Frontrunning poisoning exploits web content changing between when a dataset is indexed and when it is downloaded, while split-view poisoning targets datasets that snapshot crowd-sourced sites.
+explanation: A URL list is only a pointer, so whoever controls a domain later decides what users fetch; integrity checks on the content close that gap. Frontrunning instead needs only a brief window of malicious edits timed just before a snapshot is taken.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/data-poisoning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 6e3c87721978a6a72720ddfe9a818635658190b3
+concepts:
+- kt:data-poisoning
+- kt:pretraining
+difficulty: 3
+created: '2026-11-30'
+status: active

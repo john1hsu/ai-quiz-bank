@@ -1,0 +1,20 @@
+id: ai-000667
+area: training-and-adaptation
+kind: evidence
+topic: Self-supervised learning
+topic_type: Paradigm
+maturity: established
+true_statement: LeCun and Misra argue self-supervised learning advanced faster in text than images because a finite vocabulary lets a softmax express uncertainty over every candidate missing word.
+false_statement: LeCun and Misra argue self-supervised learning advanced faster in images than text because continuous pixel values let a softmax express uncertainty over every candidate missing patch.
+explanation: Predicting a masked word means scoring a fixed list of tokens, so the model can spread probability over plausible options. A missing image patch has effectively infinite high-dimensional completions, which is much harder to represent.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/self-supervised-learning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2187fc6655b605848d2d585855323e2db5118fdc
+concepts:
+- kt:self-supervised-learning
+- kt:masked-language-modeling
+difficulty: 3
+created: '2026-11-30'
+status: active

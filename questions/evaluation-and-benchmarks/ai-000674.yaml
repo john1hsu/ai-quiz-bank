@@ -1,0 +1,20 @@
+id: ai-000674
+area: evaluation-and-benchmarks
+kind: mechanism
+topic: HumanEval
+topic_type: Benchmark
+maturity: established
+true_statement: HumanEval estimates pass@k by drawing n ≥ k samples per problem and counting the c that pass, because the simpler plug-in formula 1 − (1 − c/n)^k underestimates pass@k.
+false_statement: HumanEval estimates pass@k by drawing n ≥ k samples per problem and counting the c that pass, because the simpler plug-in formula 1 − (1 − c/n)^k overestimates pass@k.
+explanation: Generating exactly k samples gives a noisy estimate, so the Codex paper drew 200 and used a combinatorial formula, 1 − C(n−c, k)/C(n, k), that is unbiased. The plug-in version treats samples as drawn with replacement and comes out too low.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/humaneval.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 18c9e67cd40693eab4bb0a0dcc7d11a8416eb365
+concepts:
+- kt:humaneval
+- kt:evaluating-large-language-models-trained-on-code
+difficulty: 3
+created: '2026-11-30'
+status: active

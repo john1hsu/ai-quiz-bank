@@ -1,0 +1,20 @@
+id: ai-000725
+area: reinforcement-learning
+kind: origin
+topic: Contextual bandit
+topic_type: Concept
+maturity: established
+true_statement: Langford and Zhang's 2007 Epoch-Greedy alternates single uniformly random exploration rounds with growing exploitation runs, needs no known horizon, and has worst-case regret of order T^(2/3).
+false_statement: Langford and Zhang's 2007 Epoch-Greedy alternates single uniformly random exploration rounds with growing exploitation runs, needs a known horizon, and has worst-case regret of order T^(1/3).
+explanation: Exploration rounds produce unbiased data, while exploitation uses the best hypothesis found so far. The paper also set out the policy-class formulation later work built on; methods such as ILOVETOCONBANDITS later reached the optimal regret rate with few calls to a classification oracle.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/contextual-bandit.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: b350ffd18a0d4ec041adb238792e9099402adf38
+concepts:
+- kt:contextual-bandit
+- kt:the-epoch-greedy-algorithm-for-contextual-multi-armed-bandits
+difficulty: 3
+created: '2026-11-30'
+status: active

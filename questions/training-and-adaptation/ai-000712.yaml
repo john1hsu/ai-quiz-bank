@@ -1,0 +1,20 @@
+id: ai-000712
+area: training-and-adaptation
+kind: mechanism
+topic: Contrastive learning
+topic_type: Technique
+maturity: established
+true_statement: Contrastive Predictive Coding's InfoNCE loss picks one true sample out of N candidates, and minimising it maximises a mutual-information lower bound that tightens as N grows.
+false_statement: Contrastive Predictive Coding's InfoNCE loss picks one true sample out of N candidates, and minimising it maximises a mutual-information lower bound that loosens as N grows.
+explanation: InfoNCE is a cross-entropy over N classes, and the bound I ≥ log N − L can never exceed log N. More negatives therefore allow a stronger learning signal, one reason contrastive methods chase very large batches or queues.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/contrastive-learning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 7b8932f112b8d4da08bc9f54b46eae26ec19b28b
+concepts:
+- kt:contrastive-learning
+- kt:self-supervised-learning
+difficulty: 3
+created: '2026-11-30'
+status: active

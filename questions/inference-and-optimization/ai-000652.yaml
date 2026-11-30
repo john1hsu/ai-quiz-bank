@@ -1,0 +1,21 @@
+id: ai-000652
+area: inference-and-optimization
+kind: evidence
+topic: Triton Inference Server
+topic_type: Tool
+maturity: established
+true_statement: Orca's authors argued that Triton's request-level batching suits text generation poorly, since requests that finish early wait for the whole batch and new arrivals cannot join a running batch.
+false_statement: Orca's authors argued that Triton's request-level batching suits image classification poorly, since requests that finish early wait for the whole batch and new arrivals cannot join a running batch.
+explanation: Generated outputs vary in length, so a batch is only as fast as its longest request. That critique led to iteration-level scheduling, which now lives mostly inside LLM engines like vLLM and TensorRT-LLM that Triton hosts as backends.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/triton-inference-server.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2f774032932203ddbff65837b8af47355dd789dd
+concepts:
+- kt:triton-inference-server
+- kt:orca-serving-system
+- kt:batching-and-paged-attention
+difficulty: 3
+created: '2026-11-30'
+status: active

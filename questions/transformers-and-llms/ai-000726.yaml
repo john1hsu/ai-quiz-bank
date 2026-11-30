@@ -1,0 +1,21 @@
+id: ai-000726
+area: transformers-and-llms
+kind: origin
+topic: Foundation model
+topic_type: Paradigm
+maturity: established
+true_statement: Stanford CRFM researchers coined "foundation model" in 2021, choosing the word to stress that such models are central yet incomplete, meant to be built upon rather than used as finished products.
+false_statement: Stanford CRFM researchers coined "foundation model" in 2021, choosing the word to stress that such models are complete, finished products meant to be used directly rather than built upon.
+explanation: 'A foundation is necessary but not the building: the base model only becomes useful once adapted by fine-tuning, prompting or integration into a system. The report, led by Rishi Bommasani, used BERT, GPT-3 and CLIP as its examples.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/foundation-model.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: c24d9f215ad6819612e24d4d4c9b31c9903aeb7f
+concepts:
+- kt:foundation-model
+- kt:stanford-crfm
+- kt:on-the-opportunities-and-risks-of-foundation-models
+difficulty: 1
+created: '2026-11-30'
+status: active

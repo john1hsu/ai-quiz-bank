@@ -1,0 +1,21 @@
+id: ai-000710
+area: safety-alignment-and-security
+kind: figure
+topic: Adversarial training
+topic_type: Technique
+maturity: established
+true_statement: In 2020 Wong, Rice and Kolter reported that single-step FGSM adversarial training with random initialization reached 45% robust accuracy on CIFAR-10 at ε = 8/255 in 6 minutes.
+false_statement: In 2020 Wong, Rice and Kolter reported that single-step FGSM adversarial training with random initialization reached 45% robust accuracy on CIFAR-10 at ε = 8/255 in 6 hours.
+explanation: Adversarial training was long considered expensive because each PGD step needs several extra forward and backward passes. A random start kept the cheap one-step attack from overfitting, matching PGD training, whereas the earlier free method took about 10 hours.
+as_of: '2020'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/adversarial-training.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: d872df9ff78902da4e85a9dba5329a4e12da04f9
+concepts:
+- kt:adversarial-training
+- kt:cifar-10
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000661
+area: retrieval-and-knowledge
+kind: mechanism
+topic: Knowledge graph
+topic_type: Concept
+maturity: established
+true_statement: The TransE knowledge graph embedding model represents each relation as a translation vector, so a true fact's head embedding plus the relation should land near its tail embedding.
+false_statement: The TransE knowledge graph embedding model represents each relation as a full matrix, so a true fact's head embedding multiplied by the relation should land near its tail embedding.
+explanation: A translation needs only one vector per relation, which kept TransE low-parameter yet strong at link prediction and able to scale to about a million entities in 2013. Embeddings like this let a graph predict missing links its schema never stated.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-graph.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 738e5e63a73b6e2fa6258ec6055d38a948f89545
+concepts:
+- kt:knowledge-graph
+- kt:knowledge-graph-embedding
+- kt:embeddings
+difficulty: 2
+created: '2026-11-30'
+status: active

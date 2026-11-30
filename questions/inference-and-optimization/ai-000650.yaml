@@ -1,0 +1,20 @@
+id: ai-000650
+area: inference-and-optimization
+kind: mechanism
+topic: Triton Inference Server
+topic_type: Tool
+maturity: established
+true_statement: In Triton Inference Server, stateless models use the dynamic batcher, while stateful models whose requests must reach the same model instance in order use the sequence batcher.
+false_statement: In Triton Inference Server, stateful models use the dynamic batcher, while stateless models whose requests can go to any model instance in any order use the sequence batcher.
+explanation: The dynamic batcher can freely merge independent requests into one batch, optionally waiting a bounded queue delay for more. A stateful model needs every request of a sequence routed to the instance holding its state, which is what the sequence batcher guarantees.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/triton-inference-server.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 2f774032932203ddbff65837b8af47355dd789dd
+concepts:
+- kt:triton-inference-server
+- kt:model-serving
+difficulty: 2
+created: '2026-11-30'
+status: active

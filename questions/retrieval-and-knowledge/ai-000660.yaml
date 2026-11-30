@@ -1,0 +1,20 @@
+id: ai-000660
+area: retrieval-and-knowledge
+kind: definition
+topic: Knowledge graph
+topic_type: Concept
+maturity: established
+true_statement: In RDF every fact is a subject–predicate–object triple, where the predicate must be an IRI while the object may be a literal such as a string or a date.
+false_statement: In RDF every fact is a subject–predicate–object triple, where the object must be an IRI while the predicate may be a literal such as a string or a date.
+explanation: Predicates name relations, so they need globally identifiable IRIs; values like names and dates sit in the object position as literals. An RDF graph is simply a set of such triples, and named graphs let one store hold several.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/knowledge-graph.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 738e5e63a73b6e2fa6258ec6055d38a948f89545
+concepts:
+- kt:knowledge-graph
+- kt:resource-description-framework
+difficulty: 2
+created: '2026-11-30'
+status: active

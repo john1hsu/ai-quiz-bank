@@ -10,8 +10,8 @@ explanation: S stretches the integer grid to the real range, while Z is the inte
 source:
   repo: john1hsu/ai-knowledge-graph
   path: articles/inference-and-optimization/quantization.md
-  commit: f9935dfcf1d9a7dab4c0fdf36aef0ce0b7d95a26
-  blob: 186c08e58635c2733ebc0dc818b2a4f448abe843
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 9487ed4328fd24d9914522367fb19f92227babc1
 concepts:
 - kt:quantization
 difficulty: 2

@@ -1,0 +1,21 @@
+id: ai-000733
+area: ai-history
+kind: definition
+topic: Lighthill report
+topic_type: Work
+maturity: historical
+true_statement: The Lighthill report split AI into advanced automation (A), studies of the central nervous system (C) and a robot-building bridge (B), and found the bridge category most disappointing.
+false_statement: The Lighthill report split AI into advanced automation (A), studies of the central nervous system (C) and a robot-building bridge (B), and found advanced automation most disappointing.
+explanation: Lighthill credited some category A successes such as DENDRAL and automatic aircraft landing, while hand–eye robots, scene analysis and general problem solving had proved far harder than promised. After the report, the SRC funded A and C separately and left B without a home.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/lighthill-report.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: ce03107183b867c1bf60321854555cbdd1b0bd89
+concepts:
+- kt:lighthill-report
+- kt:dendral
+- kt:symbolic-ai
+difficulty: 2
+created: '2026-11-30'
+status: active

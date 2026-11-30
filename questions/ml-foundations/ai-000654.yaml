@@ -1,0 +1,20 @@
+id: ai-000654
+area: ml-foundations
+kind: evidence
+topic: Gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: Minimising f(x) = x² by gradient descent, a learning rate of 1.1 overshoots so much that the iterate diverges, while a rate of 0.2 gets close to the minimum within 10 steps.
+false_statement: Minimising f(x) = x² by gradient descent, a learning rate of 0.2 overshoots so much that the iterate diverges, while a rate of 1.1 gets close to the minimum within 10 steps.
+explanation: 'Each step multiplies x by (1 − 2η), so once η passes 1 the factor exceeds 1 in magnitude and x grows with alternating sign. Too small a rate is also bad: 0.05 is still far away after 10 steps.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/gradient-descent.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 07fa0e60e81c95a3eb2a22d53a2bb7a0a9aedd98
+concepts:
+- kt:gradient-descent
+- kt:loss-function
+difficulty: 2
+created: '2026-11-30'
+status: active

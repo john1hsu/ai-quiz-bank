@@ -1,0 +1,19 @@
+id: ai-000648
+area: governance-and-policy
+kind: mechanism
+topic: Datasheets for datasets
+topic_type: Technique
+maturity: established
+true_statement: A datasheet's questions are open-ended and explicitly not a checklist, and filling one in is meant to stay manual because the creators' reflection is part of the purpose.
+false_statement: A datasheet's questions are yes/no items forming a compliance checklist, and filling one in is meant to be automated so documentation adds no work for creators.
+explanation: The authors wanted creators to think about motivation, consent, sampling and misuse while building the data, ideally answering each section at the matching lifecycle stage. Automating it would skip the reflection that surfaces problems.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/datasheets-for-datasets.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 431d24b5bfb0744a28e52eed918dbd5e3281257d
+concepts:
+- kt:datasheets-for-datasets
+difficulty: 2
+created: '2026-11-30'
+status: active

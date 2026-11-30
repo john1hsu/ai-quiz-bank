@@ -1,0 +1,21 @@
+id: ai-000723
+area: reinforcement-learning
+kind: definition
+topic: Contextual bandit
+topic_type: Concept
+maturity: established
+true_statement: In a contextual bandit, the learner sees a context, picks one of k actions and observes the reward only for the action it chose, unlike supervised learning where every label is seen.
+false_statement: In a contextual bandit, the learner sees a context, picks one of k actions and observes the rewards for all k actions, just as supervised learning sees every label.
+explanation: 'Partial feedback is the defining difficulty: the learner chooses which label it gets to see, so poor exploration produces biased data that later training cannot repair. Unlike full reinforcement learning, the chosen action does not change future contexts.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/contextual-bandit.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: b350ffd18a0d4ec041adb238792e9099402adf38
+concepts:
+- kt:contextual-bandit
+- kt:supervised-learning
+- kt:multi-armed-bandit
+difficulty: 1
+created: '2026-11-30'
+status: active

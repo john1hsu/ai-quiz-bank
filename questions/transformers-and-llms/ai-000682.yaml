@@ -1,0 +1,21 @@
+id: ai-000682
+area: transformers-and-llms
+kind: evidence
+topic: Machine translation
+topic_type: Application
+maturity: established
+true_statement: Koehn, Och and Marcu (2003) found phrase-based translation beat word-based IBM Model 4, with phrases up to three words giving most of the gain, while restricting phrases to syntactic constituents hurt.
+false_statement: Koehn, Och and Marcu (2003) found phrase-based translation beat word-based IBM Model 4, with phrases up to three words giving most of the gain, while restricting phrases to syntactic constituents helped.
+explanation: Useful translation chunks are often not linguistic constituents, so forcing phrases to match syntax threw away good pairs. Phrase-based systems stayed the production baseline until neural translation such as Google's GNMT in 2016.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/machine-translation.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 4c799101331c3a79d2340bc26e0d92079e7f40f4
+concepts:
+- kt:machine-translation
+- kt:statistical-machine-translation
+- kt:neural-machine-translation
+difficulty: 3
+created: '2026-11-30'
+status: active

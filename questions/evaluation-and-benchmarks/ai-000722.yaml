@@ -1,0 +1,22 @@
+id: ai-000722
+area: evaluation-and-benchmarks
+kind: figure
+topic: MT-Bench
+topic_type: Benchmark
+maturity: established
+true_statement: In 2024 the Arena-Hard authors found MT-Bench's model ranking had an 89.9% Spearman correlation with Chatbot Arena, yet it confidently separated only 22.6% of model pairs.
+false_statement: In 2024 the Arena-Hard authors found MT-Bench's model ranking had a 22.6% Spearman correlation with Chatbot Arena, yet it confidently separated 89.9% of model pairs.
+explanation: Rank correlation ignores the variance of rankings, so a small benchmark can order models roughly right while being too noisy to tell close competitors apart. The 500-prompt Arena-Hard-Auto separated 87.4% of pairs.
+as_of: '2024'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/mt-bench.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 43a3a6e7e45bf17df3000517de9d3004a902a3f1
+concepts:
+- kt:mt-bench
+- kt:arena-hard
+- kt:chatbot-arena
+difficulty: 3
+created: '2026-11-30'
+status: active

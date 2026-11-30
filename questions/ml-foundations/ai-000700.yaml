@@ -1,0 +1,22 @@
+id: ai-000700
+area: ml-foundations
+kind: origin
+topic: AdaGrad
+topic_type: Algorithm
+maturity: established
+true_statement: Duchi, Hazan and Singer introduced AdaGrad at COLT 2010, adapting step sizes to the data's geometry so that rare but highly predictive features get relatively large steps.
+false_statement: Duchi, Hazan and Singer introduced AdaGrad at COLT 2010, adapting step sizes to the data's geometry so that frequent, high-gradient features get relatively large steps.
+explanation: Coordinates that see large or frequent gradients accumulate big sums and get small steps, while rarely touched ones keep large steps. For sparse data the paper's regret bound scales like log d · √T instead of √(dT) for plain online gradient descent.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/adagrad.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 336a97ebec6e1b0a8722e0d82699a732f7c3e5ee
+concepts:
+- kt:adagrad
+- kt:john-duchi
+- kt:adaptive-subgradient-methods-for-online-learning-and-stochastic-optimization
+- kt:online-learning
+difficulty: 2
+created: '2026-11-30'
+status: active

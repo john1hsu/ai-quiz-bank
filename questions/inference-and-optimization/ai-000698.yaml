@@ -1,0 +1,20 @@
+id: ai-000698
+area: inference-and-optimization
+kind: evidence
+topic: Prefix caching
+topic_type: Technique
+maturity: established
+true_statement: Gu and colleagues (ICML 2025) used the faster response of cache hits as a timing side channel and detected prompt caches shared globally across users at seven API providers.
+false_statement: Gu and colleagues (ICML 2025) used the faster response of cache hits as a timing side channel and found every API provider they audited isolated prompt caches per user.
+explanation: If one user's prompt warms a cache another user can hit, response time reveals what others have sent. Mitigations include per-organization or per-workspace isolation and vLLM's per-request cache salt.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/prefix-caching.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: edbc212235890eded95e166d9632923a2b118425
+concepts:
+- kt:prefix-caching
+- kt:timing-side-channel
+difficulty: 3
+created: '2026-11-30'
+status: active

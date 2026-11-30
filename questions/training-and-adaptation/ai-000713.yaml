@@ -1,0 +1,21 @@
+id: ai-000713
+area: training-and-adaptation
+kind: evidence
+topic: Contrastive learning
+topic_type: Technique
+maturity: established
+true_statement: SimCLR's authors found random cropping alone let the network match two views by their colour histograms, so composing crops with colour distortion was critical.
+false_statement: SimCLR's authors found colour distortion alone let the network match two views by their spatial layout, so composing it with random cropping was critical.
+explanation: If two crops share the same colour distribution, the encoder can solve the task with a shortcut that teaches nothing about objects. Distorting colour removes that shortcut, showing that learned invariances are only as good as the chosen augmentations.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/contrastive-learning.md
+  commit: 97aa618673edeb0756c01ccab075a309cf31da70
+  blob: 7b8932f112b8d4da08bc9f54b46eae26ec19b28b
+concepts:
+- kt:contrastive-learning
+- kt:image-classification
+- kt:geoffrey-hinton
+difficulty: 3
+created: '2026-11-30'
+status: active
