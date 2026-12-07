@@ -1,0 +1,21 @@
+id: ai-000800
+area: training-and-adaptation
+kind: origin
+topic: Zero-shot learning
+topic_type: Paradigm
+maturity: established
+true_statement: Lampert, Nickisch and Harmeling (CVPR 2009) proposed attribute-based classification, recognising an unseen animal class from a description of attributes such as shape, colour or habitat.
+false_statement: Palatucci, Pomerleau, Hinton and Mitchell (CVPR 2009) proposed attribute-based classification, recognising an unseen animal class from a description of attributes such as shape, colour or habitat.
+explanation: Both groups founded zero-shot learning in 2009, but Palatucci and colleagues' NIPS paper introduced the semantic output code classifier instead. Lampert's team built the Animals with Attributes dataset to test the attribute idea.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/zero-shot-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 62372d67f4dabee7ed25b492a8526e44add01635
+concepts:
+- kt:zero-shot-learning
+- kt:attribute-based-classification
+- kt:animals-with-attributes
+difficulty: 2
+created: '2026-12-07'
+status: active

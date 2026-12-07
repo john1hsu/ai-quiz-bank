@@ -1,0 +1,20 @@
+id: ai-000759
+area: ai-infrastructure-and-mlops
+kind: origin
+topic: AI hardware
+topic_type: Hardware
+maturity: established
+true_statement: In their 2018 Turing Lecture, Hennessy and Patterson framed domain-specific hardware and software co-design as central to a new golden age of computer architecture.
+false_statement: In their 2018 Turing Lecture, Hennessy and Patterson framed faster general-purpose CPUs as central to a new golden age of computer architecture.
+explanation: As general-purpose processors stopped improving quickly, they argued, gains would come from chips built for particular workloads. AI accelerators such as Google's TPU are a leading example of that shift.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/ai-hardware.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 54c0dcc0c4f5b3bc2cf28263ea8fc91de9a8403a
+concepts:
+- kt:ai-hardware
+- kt:computer-architecture
+difficulty: 1
+created: '2026-12-07'
+status: active

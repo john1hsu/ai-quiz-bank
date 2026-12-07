@@ -1,0 +1,20 @@
+id: ai-000776
+area: agents-and-tool-use
+kind: evidence
+topic: OSWorld
+topic_type: Benchmark
+maturity: emerging
+true_statement: OSWorld's authors found inaccurate mouse clicks in over three-quarters of failed GPT-4V episodes, often after the agent had made a sensible plan.
+false_statement: OSWorld's authors found faulty high-level plans in over three-quarters of failed GPT-4V episodes, even when the agent's mouse clicks were accurate.
+explanation: 'The main bottleneck was grounding: turning a correct intention into a click at the right pixel. That is why vision-language grounding, not only reasoning, drives progress for computer-use agents.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/osworld.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a384e03732bc4c445228a514dfec9e22084a73a4
+concepts:
+- kt:osworld
+- kt:vision-language-model
+difficulty: 3
+created: '2026-12-07'
+status: active

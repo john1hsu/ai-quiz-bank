@@ -1,0 +1,21 @@
+id: ai-000795
+area: retrieval-and-knowledge
+kind: application
+topic: Recommender system
+topic_type: Application
+maturity: established
+true_statement: In multi-stage recommenders, cheap candidate generation narrows billions of items to hundreds before a more expensive scoring model ranks them.
+false_statement: In multi-stage recommenders, an expensive scoring model ranks billions of items before cheap candidate generation narrows them to a few hundred.
+explanation: Running a costly model over every item for every user would be far too slow, so a fast first stage, often an embedding nearest-neighbour lookup, filters first. A final re-ranking stage then adds constraints such as freshness, diversity and fairness.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/recommender-system.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 63e63cce3929ab93b58b46f9f976b6acded65694
+concepts:
+- kt:recommender-system
+- kt:approximate-nearest-neighbor-search
+- kt:reranking
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000784
+area: inference-and-optimization
+kind: origin
+topic: Multi-query attention
+topic_type: Architecture
+maturity: established
+true_statement: Noam Shazeer proposed multi-query attention in 2019 to speed up incremental decoding, where reloading cached keys and values dominates, rather than batched training.
+false_statement: Noam Shazeer proposed multi-query attention in 2019 to speed up batched training, where reloading cached keys and values dominates, rather than incremental decoding.
+explanation: In batched training, arithmetic outweighs memory access, so multi-head attention already runs efficiently. Token-by-token generation must reread the whole cache at every step, and sharing one key-value head cuts that traffic.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/multi-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 12c8a26eb019490bc6517a02fe463469dcc69569
+concepts:
+- kt:multi-query-attention
+- kt:noam-shazeer
+- kt:fast-transformer-decoding-one-write-head-is-all-you-need
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000748
+area: retrieval-and-knowledge
+kind: definition
+topic: Apache Lucene
+topic_type: Tool
+maturity: established
+true_statement: 'Apache Lucene is a Java search library, not a server: products such as Solr and Elasticsearch wrap it with networking, distribution and administration.'
+false_statement: 'Apache Lucene is a Java search server, not a library: it wraps libraries such as Solr and Elasticsearch with networking, distribution and administration.'
+explanation: Lucene supplies the indexing and ranking core, while Solr and Elasticsearch add the service layer around it. That split is why Lucene sits underneath so much production keyword search without most users ever calling it directly.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/apache-lucene.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: ceb46d604eec0dd71793629af03ff3fdc267a901
+concepts:
+- kt:apache-lucene
+- kt:information-retrieval
+difficulty: 1
+created: '2026-12-07'
+status: active

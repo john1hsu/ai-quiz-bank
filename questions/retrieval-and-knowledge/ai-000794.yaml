@@ -1,0 +1,20 @@
+id: ai-000794
+area: retrieval-and-knowledge
+kind: mechanism
+topic: Recommender system
+topic_type: Application
+maturity: established
+true_statement: Alternating least squares fits a recommender's matrix factorization by fixing the item vectors, solving for user vectors in closed form, then swapping, which parallelises well.
+false_statement: Stochastic gradient descent fits a recommender's matrix factorization by fixing the item vectors, solving for user vectors in closed form, then swapping, which parallelises well.
+explanation: With one side fixed, the problem becomes ordinary least squares, solvable exactly and independently per user or item. SGD instead nudges both vectors after each observed rating; both fit only the observed entries, since most of the matrix is empty.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/recommender-system.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 63e63cce3929ab93b58b46f9f976b6acded65694
+concepts:
+- kt:recommender-system
+- kt:collaborative-filtering
+difficulty: 2
+created: '2026-12-07'
+status: active

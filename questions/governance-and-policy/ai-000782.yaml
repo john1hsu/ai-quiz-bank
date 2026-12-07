@@ -1,0 +1,19 @@
+id: ai-000782
+area: governance-and-policy
+kind: origin
+topic: Fairness, accountability and transparency (FAccT)
+topic_type: Field
+maturity: established
+true_statement: The ACM conference on fairness, accountability and transparency first met as FAT* in 2018 and adopted the name FAccT after its 2020 edition.
+false_statement: The ACM conference on fairness, accountability and transparency first met as FAccT in 2018 and adopted the name FAT* after its 2020 edition.
+explanation: FAT* grew out of the FAT/ML workshops and held its first stand-alone meeting at NYU School of Law. The later rename followed a year-long community consultation and was described as a move to promote inclusion.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/fairness-accountability-and-transparency.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: e765065fba0d83640357fc73d61682947559b6a0
+concepts:
+- kt:fairness-accountability-and-transparency
+difficulty: 1
+created: '2026-12-07'
+status: active

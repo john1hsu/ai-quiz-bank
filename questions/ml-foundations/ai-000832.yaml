@@ -1,0 +1,21 @@
+id: ai-000832
+area: ml-foundations
+kind: mechanism
+topic: Mathematical optimization
+topic_type: Field
+maturity: foundational
+true_statement: In high-dimensional nonconvex objectives like deep-network losses, saddle points, where the gradient vanishes but curvature has mixed signs, become more common than local minima.
+false_statement: In high-dimensional nonconvex objectives like deep-network losses, local minima, where the gradient vanishes and curvature is positive in every direction, become more common than saddle points.
+explanation: A local minimum needs the Hessian to curve upward in every one of many directions at once, which grows unlikely as dimensions multiply; mixed signs are far easier to get. Minibatch noise helps gradient methods slide off such flat saddle regions.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/mathematical-optimization.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: e7eef991273cc5d78a87e5affb919962a9cab427
+concepts:
+- kt:mathematical-optimization
+- kt:gradient-descent
+- kt:stochastic-gradient-descent
+difficulty: 2
+created: '2026-12-07'
+status: active

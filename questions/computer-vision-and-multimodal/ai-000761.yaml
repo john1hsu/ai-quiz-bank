@@ -1,0 +1,21 @@
+id: ai-000761
+area: computer-vision-and-multimodal
+kind: definition
+topic: Image captioning
+topic_type: Application
+maturity: established
+true_statement: CIDEr scores a generated caption by how well it agrees with the consensus of many human descriptions of the same image.
+false_statement: CIDEr scores a generated caption by how well it matches the single highest-rated human description of the same image.
+explanation: Its authors argued that n-gram metrics borrowed from translation reward surface overlap, so they measured agreement with what most people say about an image. They built datasets with 50 sentences per image to estimate that consensus.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/image-captioning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5287db1b77fb6df7c466d5a68b5f9886c517911f
+concepts:
+- kt:image-captioning
+- kt:cider
+- kt:bleu
+difficulty: 2
+created: '2026-12-07'
+status: active

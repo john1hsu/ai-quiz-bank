@@ -1,0 +1,22 @@
+id: ai-000796
+area: safety-alignment-and-security
+kind: origin
+topic: Responsible scaling policy
+topic_type: Policy
+maturity: emerging
+true_statement: Anthropic's first responsible scaling policy, adopted in September 2023, set out AI Safety Levels loosely modelled on the biosafety levels for handling dangerous pathogens.
+false_statement: Anthropic's first responsible scaling policy, adopted in September 2023, set out AI Safety Levels loosely modelled on the levels used to grade self-driving car autonomy.
+explanation: Like biosafety levels, each ASL pairs a level of hazard with the containment it demands, here deployment safeguards and model-weight security. In 2023 Anthropic judged its Claude models to be ASL-2.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/responsible-scaling-policy.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 349eddd3494e88cf4c0e326f7a439b0a0a183661
+concepts:
+- kt:responsible-scaling-policy
+- kt:anthropic
+- kt:ai-safety-level
+- kt:biosafety-level
+difficulty: 1
+created: '2026-12-07'
+status: active

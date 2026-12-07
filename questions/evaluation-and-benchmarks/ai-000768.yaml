@@ -1,0 +1,20 @@
+id: ai-000768
+area: evaluation-and-benchmarks
+kind: evidence
+topic: HotpotQA
+topic_type: Benchmark
+maturity: established
+true_statement: Min and colleagues (ACL 2019) found a single-hop reader scored comparably to multi-hop models on HotpotQA, because many questions can be answered from one paragraph.
+false_statement: Min and colleagues (ACL 2019) found multi-hop models scored far above any single-hop reader on HotpotQA, because most questions need both paragraphs.
+explanation: Questions often single out an entity type or contain redundant evidence, giving shortcuts around the second hop. A high HotpotQA score therefore shows a system can answer the questions, not that it chains reasoning steps.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/hotpotqa.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 72f93d1d11b2ce0051716a9cabc4434945ef5bf3
+concepts:
+- kt:hotpotqa
+- kt:compositional-questions-do-not-necessitate-multi-hop-reasoning
+difficulty: 3
+created: '2026-12-07'
+status: active

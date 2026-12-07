@@ -1,0 +1,21 @@
+id: ai-000764
+area: deep-learning
+kind: mechanism
+topic: Weight initialization
+topic_type: Technique
+maturity: foundational
+true_statement: Xavier initialization sets weight variance to 2/(n_in + n_out), a compromise between preserving activation variance forward and gradient variance backward.
+false_statement: Xavier initialization sets weight variance to 2/n_in, a compromise between preserving activation variance forward and gradient variance backward.
+explanation: Forward stability needs variance 1/n_in and backward stability needs 1/n_out; both hold only for square layers, so Glorot and Bengio averaged the fan-in and fan-out. A 2/n_in rule is He initialization, which adds a factor of 2 for ReLU.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/weight-initialization.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 793a76484531647a5afd23e7506679a1308d6b2e
+concepts:
+- kt:weight-initialization
+- kt:understanding-the-difficulty-of-training-deep-feedforward-neural-networks
+- kt:vanishing-gradient-problem
+difficulty: 2
+created: '2026-12-07'
+status: active

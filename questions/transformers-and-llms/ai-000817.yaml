@@ -1,0 +1,21 @@
+id: ai-000817
+area: transformers-and-llms
+kind: mechanism
+topic: Language model
+topic_type: Concept
+maturity: foundational
+true_statement: A bigram language model estimates the probability of a word given the previous word as the count of that word pair divided by the count of the previous word.
+false_statement: A bigram language model estimates the probability of a word given the previous word as the count of that word pair divided by the count of the word being predicted.
+explanation: This is the maximum-likelihood estimate under the Markov assumption that only the last word matters. Because most possible pairs never appear in training, raw counts give many zeros, which is why practical n-gram models need smoothing.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 9f2d09a5bbb7d00b1fc47d78b554aeafada0d373
+concepts:
+- kt:language-model
+- kt:n-gram-language-model
+- kt:markov-chain
+difficulty: 1
+created: '2026-12-07'
+status: active

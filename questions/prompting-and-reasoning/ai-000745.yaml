@@ -1,0 +1,21 @@
+id: ai-000745
+area: prompting-and-reasoning
+kind: definition
+topic: Contextual calibration
+topic_type: Technique
+maturity: established
+true_statement: Zhao et al. called a prompted model's tendency to favour answers appearing near the end of the prompt recency bias, as distinct from majority label bias.
+false_statement: Zhao et al. called a prompted model's tendency to favour answers appearing near the end of the prompt majority label bias, as distinct from recency bias.
+explanation: Majority label bias is the pull toward answers that occur most often among the demonstrations; recency bias is about position. Together with common token bias they shift the output distribution, which is what contextual calibration tries to undo.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/contextual-calibration.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5922f66014c626f74d2ad4ae5615710fcca31533
+concepts:
+- kt:contextual-calibration
+- kt:prompt-sensitivity
+- kt:few-shot-prompting
+difficulty: 2
+created: '2026-12-07'
+status: active

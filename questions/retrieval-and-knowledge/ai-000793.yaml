@@ -1,0 +1,20 @@
+id: ai-000793
+area: retrieval-and-knowledge
+kind: definition
+topic: Recommender system
+topic_type: Application
+maturity: established
+true_statement: Collaborative filtering learns only from past behaviour across many users, so it struggles with cold start, where content-based filtering does better.
+false_statement: Content-based filtering learns only from past behaviour across many users, so it struggles with cold start, where collaborative filtering does better.
+explanation: A new user or item has no interaction history for collaborative filtering to use, but its attributes, such as a film's genre and cast, are known from day one. Collaborative filtering is usually more accurate once history exists, so systems often combine both.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/recommender-system.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 63e63cce3929ab93b58b46f9f976b6acded65694
+concepts:
+- kt:recommender-system
+- kt:collaborative-filtering
+difficulty: 1
+created: '2026-12-07'
+status: active

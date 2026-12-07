@@ -1,0 +1,20 @@
+id: ai-000809
+area: deep-learning
+kind: mechanism
+topic: RMSprop
+topic_type: Algorithm
+maturity: established
+true_statement: RMSprop's leaky average of squared gradients reflects roughly the last 1/(1 − γ) steps, so its per-weight scaling can adapt in either direction over training.
+false_statement: RMSprop's running sum of squared gradients reflects every step since training began, so its per-weight scaling can only shrink over training.
+explanation: With γ = 0.9 the average covers about the last ten steps, so old gradients fade out. An ever-growing sum is AdaGrad's design, whose shrinking step sizes RMSprop was meant to avoid.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/rmsprop.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 3198e9dc02b8399f8de6409eff6836984e5a0090
+concepts:
+- kt:rmsprop
+- kt:adagrad
+difficulty: 2
+created: '2026-12-07'
+status: active

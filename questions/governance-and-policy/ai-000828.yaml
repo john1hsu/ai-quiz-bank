@@ -1,0 +1,20 @@
+id: ai-000828
+area: governance-and-policy
+kind: application
+topic: AI ethics
+topic_type: Field
+maturity: established
+true_statement: UNESCO's Recommendation on the Ethics of AI was adopted by all 193 UNESCO member states in November 2021, billed as the first global agreement on AI ethics.
+false_statement: UNESCO's Recommendation on the Ethics of AI was adopted by the G7 countries in November 2021, billed as the first global agreement on AI ethics.
+explanation: It marked a move from voluntary corporate and national principles to an intergovernmental instrument. It rules out AI for social scoring or mass surveillance and asks member states to report on implementation.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/ai-ethics.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a421d67c3984692d4e1a83169971516d85466504
+concepts:
+- kt:ai-ethics
+- kt:unesco-recommendation-on-the-ethics-of-ai
+difficulty: 1
+created: '2026-12-07'
+status: active

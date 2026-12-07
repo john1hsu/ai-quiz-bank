@@ -1,0 +1,21 @@
+id: ai-000760
+area: computer-vision-and-multimodal
+kind: mechanism
+topic: Image captioning
+topic_type: Application
+maturity: established
+true_statement: In Anderson et al.'s bottom-up and top-down captioner, a Faster R-CNN detector proposes salient object regions and the caption LSTM decides how much to attend to each.
+false_statement: In Anderson et al.'s bottom-up and top-down captioner, the caption LSTM proposes salient object regions and a Faster R-CNN detector decides how much to attend to each.
+explanation: Bottom-up means the image itself suggests object regions; top-down means the language decoder chooses among them as it writes. Attending over whole objects instead of grid cells gave strong COCO results in 2018.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/image-captioning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5287db1b77fb6df7c466d5a68b5f9886c517911f
+concepts:
+- kt:image-captioning
+- kt:attention-mechanism
+- kt:ms-coco
+difficulty: 2
+created: '2026-12-07'
+status: active

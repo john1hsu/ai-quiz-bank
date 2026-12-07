@@ -1,0 +1,20 @@
+id: ai-000787
+area: ml-foundations
+kind: definition
+topic: Loss function
+topic_type: Concept
+maturity: foundational
+true_statement: Minimising squared loss estimates the conditional mean of the target, while minimising absolute loss estimates the conditional median.
+false_statement: Minimising squared loss estimates the conditional median of the target, while minimising absolute loss estimates the conditional mean.
+explanation: Squaring makes large residuals dominate, so outliers pull the fit like they pull a mean. Absolute loss treats every unit of error alike and is more robust to noise, at the cost of not being differentiable at zero; Huber loss blends the two.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/loss-function.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d434dc7621832cd08a41d012ff4b714910d07a9c
+concepts:
+- kt:loss-function
+- kt:supervised-learning
+difficulty: 2
+created: '2026-12-07'
+status: active

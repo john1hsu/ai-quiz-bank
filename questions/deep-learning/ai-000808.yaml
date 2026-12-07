@@ -1,0 +1,22 @@
+id: ai-000808
+area: deep-learning
+kind: origin
+topic: RMSprop
+topic_type: Algorithm
+maturity: established
+true_statement: 'RMSprop was never formally published: Geoffrey Hinton presented it in his 2012 Coursera lectures, crediting the idea to Tijmen Tieleman.'
+false_statement: RMSprop was formally published by Tijmen Tieleman in a 2012 conference paper, which Geoffrey Hinton then taught in his Coursera lectures.
+explanation: Researchers still cite a lecture slide for one of deep learning's standard optimizers. Hinton introduced it as a mini-batch-friendly version of rprop, which uses only the sign of each gradient.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/rmsprop.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 3198e9dc02b8399f8de6409eff6836984e5a0090
+concepts:
+- kt:rmsprop
+- kt:geoffrey-hinton
+- kt:tijmen-tieleman
+- kt:rprop
+difficulty: 1
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000814
+area: reinforcement-learning
+kind: definition
+topic: Double Q-learning
+topic_type: Algorithm
+maturity: foundational
+true_statement: Double Q-learning uses one action-value estimate to select the greedy next action and a second, independent estimate to value that action.
+false_statement: Double Q-learning averages two action-value estimates for every next action and then takes the maximum of those averages as the target.
+explanation: Q-learning's upward bias comes from using the same noisy numbers both to pick the best action and to score it. Splitting the two jobs gives an unbiased value for the chosen action, at the cost of sometimes underestimating.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/double-q-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c0a09787ac833732d14da37eb31368776d51940a
+concepts:
+- kt:double-q-learning
+- kt:q-learning
+- kt:maximization-bias
+difficulty: 2
+created: '2026-12-07'
+status: active

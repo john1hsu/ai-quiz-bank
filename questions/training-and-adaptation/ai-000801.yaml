@@ -1,0 +1,21 @@
+id: ai-000801
+area: training-and-adaptation
+kind: evidence
+topic: Zero-shot learning
+topic_type: Paradigm
+maturity: established
+true_statement: Xian and colleagues found some published zero-shot results were flawed because the image feature extractor had been pretrained on the classes meant to be unseen.
+false_statement: Xian and colleagues found some published zero-shot results were flawed because the class attribute descriptions had been written using the unseen test images.
+explanation: If the backbone already learned the 'unseen' classes during pretraining, the test no longer measures zero-shot transfer. Their unified benchmark splits fixed this, and the same caution applies to web-scale models like CLIP.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/zero-shot-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 62372d67f4dabee7ed25b492a8526e44add01635
+concepts:
+- kt:zero-shot-learning
+- kt:representation-learning
+- kt:clip
+difficulty: 3
+created: '2026-12-07'
+status: active

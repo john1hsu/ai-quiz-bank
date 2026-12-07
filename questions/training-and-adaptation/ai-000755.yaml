@@ -1,0 +1,21 @@
+id: ai-000755
+area: training-and-adaptation
+kind: evidence
+topic: Catastrophic forgetting
+topic_type: Risk
+maturity: foundational
+true_statement: Van de Ven and colleagues found EWC-style regularisation did well in task-incremental learning but about as badly as naive sequential training in class-incremental learning.
+false_statement: Van de Ven and colleagues found EWC-style regularisation did well in class-incremental learning but about as badly as naive sequential training in task-incremental learning.
+explanation: Class-incremental learning is hardest because the model must tell apart classes it never saw together, and no task label is given at test time. Replay was the only family that ranked near the top in all three scenarios.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/catastrophic-forgetting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a4f353e956099805bf6b3fd17bca1f979ccd5811
+concepts:
+- kt:catastrophic-forgetting
+- kt:continual-learning
+- kt:experience-replay
+difficulty: 3
+created: '2026-12-07'
+status: active

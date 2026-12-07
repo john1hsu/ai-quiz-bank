@@ -1,0 +1,21 @@
+id: ai-000824
+area: ai-history
+kind: origin
+topic: Heuristic search
+topic_type: Technique
+maturity: foundational
+true_statement: A* was published in 1968 by Peter Hart, Nils Nilsson and Bertram Raphael of the Stanford Research Institute.
+false_statement: A* was published in 1968 by Allen Newell, Herbert Simon and Cliff Shaw of the RAND Corporation.
+explanation: Newell and Simon's earlier programs used heuristics informally, without guarantees. Hart, Nilsson and Raphael put domain knowledge inside a formal framework that kept the promise of finding a minimum-cost path.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/heuristic-search.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: b8d13f59a57ceb6dd940ddd306114f5d964d18d0
+concepts:
+- kt:heuristic-search
+- kt:a-star-search
+- kt:a-formal-basis-for-the-heuristic-determination-of-minimum-cost-paths
+difficulty: 1
+created: '2026-12-07'
+status: active

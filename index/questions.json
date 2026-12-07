@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 733,
- "active": 733,
+ "count": 830,
+ "active": 830,
  "questions": [
   {
    "id": "ai-000001",
@@ -12152,6 +12152,1619 @@
    "difficulty": 3,
    "status": "active",
    "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/variational-autoencoder.html"
+  },
+  {
+   "id": "ai-000736",
+   "area": "governance-and-policy",
+   "kind": "definition",
+   "topic": "NIST Generative AI Profile",
+   "t": "NIST's Generative AI Profile uses the term confabulation for false content stated with confidence, the failure usually called hallucination.",
+   "f": "NIST's Generative AI Profile uses the term information integrity for false content stated with confidence, the failure usually called hallucination.",
+   "x": "Confabulation is one of the profile's twelve generative AI risks. Information integrity is a separate risk on the list: content that blurs fact and fiction and helps disinformation spread at scale, whether or not the model believes it.",
+   "concepts": [
+    "kt:nist-generative-ai-profile",
+    "kt:hallucination"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/nist-generative-ai-profile.html"
+  },
+  {
+   "id": "ai-000737",
+   "area": "governance-and-policy",
+   "kind": "mechanism",
+   "topic": "NIST Generative AI Profile",
+   "t": "Each suggested action in NIST AI 600-1 has an ID built from function, subcategory and sequence number, so GV-1.1-001 is the first action under Govern 1.1.",
+   "f": "Each suggested action in NIST AI 600-1 has an ID built from function, subcategory and sequence number, so GV-1.1-001 is the first action under Map 1.1.",
+   "x": "The profile maps its actions onto the AI RMF's four functions, abbreviated GV (Govern), MP (Map), MS (Measure) and MG (Manage). The IDs let a team show which actions it covers when it uses the profile as a checklist.",
+   "concepts": [
+    "kt:nist-generative-ai-profile",
+    "kt:nist-ai-risk-management-framework"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/nist-generative-ai-profile.html"
+  },
+  {
+   "id": "ai-000738",
+   "area": "governance-and-policy",
+   "kind": "origin",
+   "topic": "NIST Generative AI Profile",
+   "t": "NIST published its Generative AI Profile, NIST AI 600-1, in July 2024 under the direction of Executive Order 14110 on safe, secure and trustworthy AI.",
+   "f": "NIST published its Generative AI Profile, NIST AI 600-1, in July 2024 under the direction of Executive Order 13859 on the American AI Initiative.",
+   "x": "EO 14110 (2023) both asked for the profile and supplied its definition of generative AI. EO 13859 is the 2019 order that launched the American AI Initiative, years before generative AI guidance was on the agenda.",
+   "concepts": [
+    "kt:nist-generative-ai-profile",
+    "kt:executive-orders-on-ai",
+    "kt:nist"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/nist-generative-ai-profile.html"
+  },
+  {
+   "id": "ai-000739",
+   "area": "ml-foundations",
+   "kind": "definition",
+   "topic": "Stochastic gradient descent",
+   "t": "Stochastic gradient descent steps along the gradient of one randomly drawn example's loss, an unbiased estimate of the full gradient that costs O(1) per step instead of O(n).",
+   "f": "Stochastic gradient descent steps along the gradient of one randomly drawn example's loss, a biased estimate of the full gradient that costs O(n) per step instead of O(1).",
+   "x": "Averaged over a uniformly random example, the per-example gradient equals the full-dataset gradient, so each step is right on average. The payoff is that step cost no longer grows with dataset size, which is why SGD scales to huge datasets.",
+   "concepts": [
+    "kt:stochastic-gradient-descent",
+    "kt:gradient-descent",
+    "kt:loss-function"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/stochastic-gradient-descent.html"
+  },
+  {
+   "id": "ai-000740",
+   "area": "ml-foundations",
+   "kind": "mechanism",
+   "topic": "Stochastic gradient descent",
+   "t": "Averaging the gradient over a minibatch of b examples leaves its expectation unchanged and divides its standard deviation by the square root of b.",
+   "f": "Averaging the gradient over a minibatch of b examples leaves its expectation unchanged and divides its standard deviation by b itself.",
+   "x": "Noise falls only with the square root of batch size, so quadrupling the batch merely halves it. That is why returns diminish as batches grow and batch size is usually set by memory and hardware efficiency rather than noise.",
+   "concepts": [
+    "kt:stochastic-gradient-descent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/stochastic-gradient-descent.html"
+  },
+  {
+   "id": "ai-000741",
+   "area": "ml-foundations",
+   "kind": "evidence",
+   "topic": "Stochastic gradient descent",
+   "t": "Keskar et al. found large-batch training tends to converge to sharp minimizers that generalize worse, while batches of about 32 to 512 reach flatter ones.",
+   "f": "Keskar et al. found large-batch training tends to converge to flat minimizers that generalize better, while batches of about 32 to 512 reach sharper ones.",
+   "x": "They attribute the difference to the gradient noise of small batches, which helps the optimizer escape sharp basins. It means SGD's noise acts partly as a regularizer, not only as a cost to be averaged away.",
+   "concepts": [
+    "kt:stochastic-gradient-descent",
+    "kt:overfitting"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/stochastic-gradient-descent.html"
+  },
+  {
+   "id": "ai-000742",
+   "area": "inference-and-optimization",
+   "kind": "mechanism",
+   "topic": "Grouped-query attention",
+   "t": "To uptrain a multi-head checkpoint into grouped-query attention, Ainslie et al. mean-pooled each group's key and value projections, which beat keeping a single head's projections.",
+   "f": "To uptrain a multi-head checkpoint into grouped-query attention, Ainslie et al. kept a single head's key and value projections per group, which beat mean-pooling them.",
+   "x": "Mean pooling keeps some information from every original head, so the converted model starts closer to the original and needs only a little extra pre-training. Keeping one head or initialising randomly both threw more away.",
+   "concepts": [
+    "kt:grouped-query-attention",
+    "kt:gqa-training-generalized-multi-query-transformer-models-from-multi-head-checkpoints"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/grouped-query-attention.html"
+  },
+  {
+   "id": "ai-000743",
+   "area": "inference-and-optimization",
+   "kind": "application",
+   "topic": "Grouped-query attention",
+   "t": "Llama 2 used grouped-query attention in its 34B and 70B models but kept standard multi-head attention in its 7B and 13B models.",
+   "f": "Llama 2 used grouped-query attention in its 7B and 13B models but kept standard multi-head attention in its 34B and 70B models.",
+   "x": "The KV-cache savings matter most for big models, which are the costly ones to serve and have more heads to collapse. Meta also preferred GQA over multi-query attention because it shards across GPUs more easily.",
+   "concepts": [
+    "kt:grouped-query-attention",
+    "kt:llama-2"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/grouped-query-attention.html"
+  },
+  {
+   "id": "ai-000744",
+   "area": "inference-and-optimization",
+   "kind": "figure",
+   "topic": "Grouped-query attention",
+   "t": "Mistral 7B, released in 2023, has 32 query heads sharing 8 key-value heads, so its per-token KV cache is a quarter of the multi-head size.",
+   "f": "Mistral 7B, released in 2023, has 32 query heads sharing 8 key-value heads, so its per-token KV cache is an eighth of the multi-head size.",
+   "x": "With H query heads and G key-value heads, the cache shrinks by H/G, here 32/8 = 4, since each key-value head serves four query heads. The number of groups, not the number of query heads, sets the cache size.",
+   "concepts": [
+    "kt:grouped-query-attention",
+    "kt:mistral-7b",
+    "kt:kv-cache"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/grouped-query-attention.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000745",
+   "area": "prompting-and-reasoning",
+   "kind": "definition",
+   "topic": "Contextual calibration",
+   "t": "Zhao et al. called a prompted model's tendency to favour answers appearing near the end of the prompt recency bias, as distinct from majority label bias.",
+   "f": "Zhao et al. called a prompted model's tendency to favour answers appearing near the end of the prompt majority label bias, as distinct from recency bias.",
+   "x": "Majority label bias is the pull toward answers that occur most often among the demonstrations; recency bias is about position. Together with common token bias they shift the output distribution, which is what contextual calibration tries to undo.",
+   "concepts": [
+    "kt:contextual-calibration",
+    "kt:prompt-sensitivity",
+    "kt:few-shot-prompting"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-calibration.html"
+  },
+  {
+   "id": "ai-000746",
+   "area": "prompting-and-reasoning",
+   "kind": "evidence",
+   "topic": "Contextual calibration",
+   "t": "Zhou et al. found an 'N/A' probe is not neutral in natural language inference: the model sees the N/A premise matching the N/A hypothesis and leans toward entailment.",
+   "f": "Zhou et al. found an 'N/A' probe is not neutral in natural language inference: the model sees the N/A premise clashing with the N/A hypothesis and leans toward contradiction.",
+   "x": "Contextual calibration assumes the content-free input carries no signal. In two-sentence tasks identical placeholders look like agreement, so the estimated bias is wrong, which is why the method failed more often on NLI and paraphrase tasks.",
+   "concepts": [
+    "kt:contextual-calibration"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-calibration.html"
+  },
+  {
+   "id": "ai-000747",
+   "area": "prompting-and-reasoning",
+   "kind": "mechanism",
+   "topic": "Contextual calibration",
+   "t": "Batch calibration estimates a prompt's label bias from the mean label probabilities over a batch of unlabelled test inputs instead of a content-free probe.",
+   "f": "Batch calibration estimates a prompt's label bias from the mean label probabilities over a batch of labelled training examples instead of a content-free probe.",
+   "x": "Using real inputs avoids the assumption that a placeholder like 'N/A' is neutral, and still needs no labels or gradient updates. Google reported it beat contextual calibration by about 3% on average on PaLM 2-L in 2023.",
+   "concepts": [
+    "kt:contextual-calibration",
+    "kt:batch-calibration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/contextual-calibration.html"
+  },
+  {
+   "id": "ai-000748",
+   "area": "retrieval-and-knowledge",
+   "kind": "definition",
+   "topic": "Apache Lucene",
+   "t": "Apache Lucene is a Java search library, not a server: products such as Solr and Elasticsearch wrap it with networking, distribution and administration.",
+   "f": "Apache Lucene is a Java search server, not a library: it wraps libraries such as Solr and Elasticsearch with networking, distribution and administration.",
+   "x": "Lucene supplies the indexing and ranking core, while Solr and Elasticsearch add the service layer around it. That split is why Lucene sits underneath so much production keyword search without most users ever calling it directly.",
+   "concepts": [
+    "kt:apache-lucene",
+    "kt:information-retrieval"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/apache-lucene.html"
+  },
+  {
+   "id": "ai-000749",
+   "area": "retrieval-and-knowledge",
+   "kind": "origin",
+   "topic": "Apache Lucene",
+   "t": "Doug Cutting released the Lucene search library as open source in 2000, a decade before Elasticsearch was built on top of it.",
+   "f": "Doug Cutting released the Lucene search library as open source in 2010, the same year Elasticsearch was built on top of it.",
+   "x": "Cutting wrote Lucene while learning Java, and it joined Apache in 2001. Elasticsearch arrived in 2010 as one of several products wrapping the by-then mature library.",
+   "concepts": [
+    "kt:apache-lucene",
+    "kt:doug-cutting"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/apache-lucene.html"
+  },
+  {
+   "id": "ai-000750",
+   "area": "retrieval-and-knowledge",
+   "kind": "figure",
+   "topic": "Apache Lucene",
+   "t": "Lin and colleagues reported in 2023 that Lucene's HNSW vector search ran at roughly half the query throughput of Faiss under comparable settings.",
+   "f": "Lin and colleagues reported in 2023 that Lucene's HNSW vector search ran at roughly twice the query throughput of Faiss under comparable settings.",
+   "x": "They still argued a separate vector store is optional if you already run Lucene, since one index can then serve both keyword and embedding search. The throughput gap is part of that trade-off against dedicated vector libraries.",
+   "concepts": [
+    "kt:apache-lucene",
+    "kt:faiss",
+    "kt:hnsw"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/apache-lucene.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000751",
+   "area": "safety-alignment-and-security",
+   "kind": "definition",
+   "topic": "Model extraction",
+   "t": "In model extraction, fidelity is how closely the stolen copy matches the victim's predictions on every input, while accuracy is how well it performs on the task.",
+   "f": "In model extraction, accuracy is how closely the stolen copy matches the victim's predictions on every input, while fidelity is how well it performs on the task.",
+   "x": "Jagielski et al. separated the two goals because a copy can do the task well while disagreeing with the victim on many inputs. High fidelity matters when the copy is meant to stage further attacks, such as transferring adversarial examples.",
+   "concepts": [
+    "kt:model-extraction"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/model-extraction.html"
+  },
+  {
+   "id": "ai-000752",
+   "area": "safety-alignment-and-security",
+   "kind": "application",
+   "topic": "Model extraction",
+   "t": "Differential privacy does not defend against model extraction, because it protects individual training records rather than the model itself.",
+   "f": "Differential privacy is a strong defence against model extraction, because it protects the model itself rather than individual training records.",
+   "x": "Extraction targets the model's parameters and behaviour, not who was in the training set. NIST instead points to query limits, detecting suspicious query patterns and side-channel hardening, while warning that a determined attacker can get around each.",
+   "concepts": [
+    "kt:model-extraction",
+    "kt:membership-inference-attack"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/model-extraction.html"
+  },
+  {
+   "id": "ai-000753",
+   "area": "safety-alignment-and-security",
+   "kind": "figure",
+   "topic": "Model extraction",
+   "t": "In 2024 Carlini and colleagues used ordinary API queries to recover the full final projection matrices of OpenAI's Ada and Babbage models for under $20.",
+   "f": "In 2024 Carlini and colleagues used ordinary API queries to recover the full final projection matrices of OpenAI's Ada and Babbage models for under $2,000.",
+   "x": "The attack confirmed hidden dimensions of 1,024 and 2,048 and was billed as the first to pull precise parameters from black-box production LLMs. The roughly $2,000 figure was their estimate for gpt-3.5-turbo's full matrix, whose hidden size they did recover.",
+   "concepts": [
+    "kt:model-extraction",
+    "kt:large-language-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/model-extraction.html",
+   "asOf": "2024"
+  },
+  {
+   "id": "ai-000754",
+   "area": "training-and-adaptation",
+   "kind": "mechanism",
+   "topic": "Catastrophic forgetting",
+   "t": "Elastic weight consolidation penalises moving each weight in proportion to its Fisher information for the old task, whereas plain L2 regularisation constrains every weight equally.",
+   "f": "Elastic weight consolidation constrains every weight equally toward its old-task value, whereas plain L2 regularisation penalises each weight in proportion to its Fisher information.",
+   "x": "EWC acts like springs whose stiffness reflects how much the old task relied on each weight, leaving unimportant weights free to learn the new task. Uniform L2 pulled on everything and left too little capacity on permuted-MNIST.",
+   "concepts": [
+    "kt:catastrophic-forgetting",
+    "kt:elastic-weight-consolidation",
+    "kt:regularization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/catastrophic-forgetting.html"
+  },
+  {
+   "id": "ai-000755",
+   "area": "training-and-adaptation",
+   "kind": "evidence",
+   "topic": "Catastrophic forgetting",
+   "t": "Van de Ven and colleagues found EWC-style regularisation did well in task-incremental learning but about as badly as naive sequential training in class-incremental learning.",
+   "f": "Van de Ven and colleagues found EWC-style regularisation did well in class-incremental learning but about as badly as naive sequential training in task-incremental learning.",
+   "x": "Class-incremental learning is hardest because the model must tell apart classes it never saw together, and no task label is given at test time. Replay was the only family that ranked near the top in all three scenarios.",
+   "concepts": [
+    "kt:catastrophic-forgetting",
+    "kt:continual-learning",
+    "kt:experience-replay"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/catastrophic-forgetting.html"
+  },
+  {
+   "id": "ai-000756",
+   "area": "training-and-adaptation",
+   "kind": "application",
+   "topic": "Catastrophic forgetting",
+   "t": "Biderman et al. (2024) found LoRA usually learned the target domain less well than full fine-tuning but preserved the base model's other abilities better.",
+   "f": "Biderman et al. (2024) found LoRA usually learned the target domain better than full fine-tuning but preserved the base model's other abilities less well.",
+   "x": "LoRA's low-rank update can only nudge the model, while full fine-tuning made weight changes of far higher rank. That limits both new learning and forgetting, a trade-off to weigh when adapting an LLM.",
+   "concepts": [
+    "kt:catastrophic-forgetting",
+    "kt:parameter-efficient-fine-tuning",
+    "kt:fine-tuning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/catastrophic-forgetting.html"
+  },
+  {
+   "id": "ai-000757",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "figure",
+   "topic": "AI hardware",
+   "t": "Epoch AI's 2023 study of 47 ML accelerators found FP32 peak performance doubled about every 2.3 years, while memory capacity and bandwidth doubled only about every 4.",
+   "f": "Epoch AI's 2023 study of 47 ML accelerators found memory capacity and bandwidth doubled about every 2.3 years, while FP32 peak performance doubled only about every 4.",
+   "x": "Arithmetic keeps outgrowing the memory that feeds it, so chips increasingly sit waiting for data. That is why headline FLOP/s overstate real throughput and why memory and interconnect now shape AI hardware design.",
+   "concepts": [
+    "kt:ai-hardware",
+    "kt:ai-accelerator",
+    "kt:high-bandwidth-memory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-hardware.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000758",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "mechanism",
+   "topic": "AI hardware",
+   "t": "Google's TPU v4 supercomputer links its chips through optical circuit switches that can reconfigure the network topology.",
+   "f": "Google's TPU v4 supercomputer links its chips through electrical packet switches that keep a fixed network topology.",
+   "x": "Reconfigurable optics let a pod be rewired for different jobs instead of being locked into one layout. Google reports the switches add under 5% of system cost and under 3% of power, a small price for that flexibility.",
+   "concepts": [
+    "kt:ai-hardware",
+    "kt:tpu",
+    "kt:distributed-training"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-hardware.html"
+  },
+  {
+   "id": "ai-000759",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "origin",
+   "topic": "AI hardware",
+   "t": "In their 2018 Turing Lecture, Hennessy and Patterson framed domain-specific hardware and software co-design as central to a new golden age of computer architecture.",
+   "f": "In their 2018 Turing Lecture, Hennessy and Patterson framed faster general-purpose CPUs as central to a new golden age of computer architecture.",
+   "x": "As general-purpose processors stopped improving quickly, they argued, gains would come from chips built for particular workloads. AI accelerators such as Google's TPU are a leading example of that shift.",
+   "concepts": [
+    "kt:ai-hardware",
+    "kt:computer-architecture"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-hardware.html"
+  },
+  {
+   "id": "ai-000760",
+   "area": "computer-vision-and-multimodal",
+   "kind": "mechanism",
+   "topic": "Image captioning",
+   "t": "In Anderson et al.'s bottom-up and top-down captioner, a Faster R-CNN detector proposes salient object regions and the caption LSTM decides how much to attend to each.",
+   "f": "In Anderson et al.'s bottom-up and top-down captioner, the caption LSTM proposes salient object regions and a Faster R-CNN detector decides how much to attend to each.",
+   "x": "Bottom-up means the image itself suggests object regions; top-down means the language decoder chooses among them as it writes. Attending over whole objects instead of grid cells gave strong COCO results in 2018.",
+   "concepts": [
+    "kt:image-captioning",
+    "kt:attention-mechanism",
+    "kt:ms-coco"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/image-captioning.html"
+  },
+  {
+   "id": "ai-000761",
+   "area": "computer-vision-and-multimodal",
+   "kind": "definition",
+   "topic": "Image captioning",
+   "t": "CIDEr scores a generated caption by how well it agrees with the consensus of many human descriptions of the same image.",
+   "f": "CIDEr scores a generated caption by how well it matches the single highest-rated human description of the same image.",
+   "x": "Its authors argued that n-gram metrics borrowed from translation reward surface overlap, so they measured agreement with what most people say about an image. They built datasets with 50 sentences per image to estimate that consensus.",
+   "concepts": [
+    "kt:image-captioning",
+    "kt:cider",
+    "kt:bleu"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/image-captioning.html"
+  },
+  {
+   "id": "ai-000762",
+   "area": "computer-vision-and-multimodal",
+   "kind": "application",
+   "topic": "Image captioning",
+   "t": "BLIP cleans noisy web image-text data by having a captioner write synthetic captions for web images and a learned filter discard the poor ones.",
+   "f": "BLIP cleans noisy web image-text data by having a captioner write synthetic captions for web images and human annotators discard the poor ones.",
+   "x": "Web pairs are plentiful but noisy, and curated caption sets are small. Bootstrapping with a model-based filter scales the clean-up, and the cleaned data improved captioning while one model served both understanding and generation tasks.",
+   "concepts": [
+    "kt:image-captioning",
+    "kt:vision-language-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/image-captioning.html"
+  },
+  {
+   "id": "ai-000763",
+   "area": "deep-learning",
+   "kind": "definition",
+   "topic": "Weight initialization",
+   "t": "Hidden-layer weights must start random because units given identical starting weights receive identical gradients and stay identical, acting like a single unit.",
+   "f": "Hidden-layer weights must start random because units given identical starting weights receive zero gradients and never update, acting like a frozen layer.",
+   "x": "The problem with constant initialization is symmetry, not a lack of gradient: every unit computes the same thing, so gradient descent can never tell them apart. Random draws break that symmetry, while biases can safely start at zero.",
+   "concepts": [
+    "kt:weight-initialization",
+    "kt:backpropagation"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/weight-initialization.html"
+  },
+  {
+   "id": "ai-000764",
+   "area": "deep-learning",
+   "kind": "mechanism",
+   "topic": "Weight initialization",
+   "t": "Xavier initialization sets weight variance to 2/(n_in + n_out), a compromise between preserving activation variance forward and gradient variance backward.",
+   "f": "Xavier initialization sets weight variance to 2/n_in, a compromise between preserving activation variance forward and gradient variance backward.",
+   "x": "Forward stability needs variance 1/n_in and backward stability needs 1/n_out; both hold only for square layers, so Glorot and Bengio averaged the fan-in and fan-out. A 2/n_in rule is He initialization, which adds a factor of 2 for ReLU.",
+   "concepts": [
+    "kt:weight-initialization",
+    "kt:understanding-the-difficulty-of-training-deep-feedforward-neural-networks",
+    "kt:vanishing-gradient-problem"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/weight-initialization.html"
+  },
+  {
+   "id": "ai-000765",
+   "area": "deep-learning",
+   "kind": "evidence",
+   "topic": "Weight initialization",
+   "t": "He and colleagues reported that their rectifier-aware initialization let a 30-layer ReLU network converge where Xavier initialization stalled.",
+   "f": "He and colleagues reported that Xavier initialization let a 30-layer ReLU network converge where their rectifier-aware initialization stalled.",
+   "x": "Xavier's derivation assumes roughly linear, zero-mean units, but ReLU zeroes about half its inputs, so signals shrink layer after layer. Doubling the variance to 2/n compensates, which made very deep ReLU nets trainable from scratch.",
+   "concepts": [
+    "kt:weight-initialization",
+    "kt:delving-deep-into-rectifiers",
+    "kt:activation-function"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/weight-initialization.html"
+  },
+  {
+   "id": "ai-000766",
+   "area": "evaluation-and-benchmarks",
+   "kind": "mechanism",
+   "topic": "HotpotQA",
+   "t": "HotpotQA's distractor setting gives each question its two gold paragraphs mixed with eight distractor paragraphs retrieved by bigram tf-idf.",
+   "f": "HotpotQA's distractor setting gives each question its two gold paragraphs mixed with eight distractor paragraphs sampled at random from Wikipedia.",
+   "x": "Retrieved distractors look relevant to the question, so a system cannot simply pick the on-topic paragraphs. The harder fullwiki setting removes the hand-picked set and makes systems search over five million paragraphs themselves.",
+   "concepts": [
+    "kt:hotpotqa",
+    "kt:tf-idf",
+    "kt:information-retrieval"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/hotpotqa.html"
+  },
+  {
+   "id": "ai-000767",
+   "area": "evaluation-and-benchmarks",
+   "kind": "definition",
+   "topic": "HotpotQA",
+   "t": "HotpotQA's joint exact-match and F1 scores credit a system only when both its answer and its sentence-level supporting facts are right.",
+   "f": "HotpotQA's joint exact-match and F1 scores credit a system whenever either its answer or its sentence-level supporting facts are right.",
+   "x": "The benchmark was built to reward explainable answers, so a lucky guess without the right evidence should not count. Joint scores were far below answer-only scores for the 2018 baseline, showing how often answers lacked correct support.",
+   "concepts": [
+    "kt:hotpotqa",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/hotpotqa.html"
+  },
+  {
+   "id": "ai-000768",
+   "area": "evaluation-and-benchmarks",
+   "kind": "evidence",
+   "topic": "HotpotQA",
+   "t": "Min and colleagues (ACL 2019) found a single-hop reader scored comparably to multi-hop models on HotpotQA, because many questions can be answered from one paragraph.",
+   "f": "Min and colleagues (ACL 2019) found multi-hop models scored far above any single-hop reader on HotpotQA, because most questions need both paragraphs.",
+   "x": "Questions often single out an entity type or contain redundant evidence, giving shortcuts around the second hop. A high HotpotQA score therefore shows a system can answer the questions, not that it chains reasoning steps.",
+   "concepts": [
+    "kt:hotpotqa",
+    "kt:compositional-questions-do-not-necessitate-multi-hop-reasoning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/hotpotqa.html"
+  },
+  {
+   "id": "ai-000769",
+   "area": "reinforcement-learning",
+   "kind": "mechanism",
+   "topic": "Thompson sampling",
+   "t": "In Beta-Bernoulli Thompson sampling, a success adds 1 to the played arm's α and a failure adds 1 to its β, leaving every other arm's posterior unchanged.",
+   "f": "In Beta-Bernoulli Thompson sampling, a success adds 1 to every arm's α and a failure adds 1 to every arm's β, keeping all the posteriors in step.",
+   "x": "Only the played arm produced evidence, so only its Beta posterior moves. Arms tried rarely keep wide posteriors, which occasionally yield high samples and get them explored without any explicit exploration bonus.",
+   "concepts": [
+    "kt:thompson-sampling",
+    "kt:multi-armed-bandit",
+    "kt:bayesian-inference"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/thompson-sampling.html"
+  },
+  {
+   "id": "ai-000770",
+   "area": "reinforcement-learning",
+   "kind": "origin",
+   "topic": "Thompson sampling",
+   "t": "William R. Thompson proposed Thompson sampling in a 1933 Biometrika paper motivated by deciding which of two treatments to give patients.",
+   "f": "William R. Thompson proposed Thompson sampling in a 1933 Biometrika paper motivated by deciding which of two slot machines a gambler should play.",
+   "x": "The question was how likely one unknown success rate is to exceed another, judged from small samples. The method then sat largely ignored for decades until it was shown around 2011 to be highly competitive in practice.",
+   "concepts": [
+    "kt:thompson-sampling",
+    "kt:william-r-thompson",
+    "kt:on-the-likelihood-that-one-unknown-probability-exceeds-another"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/thompson-sampling.html"
+  },
+  {
+   "id": "ai-000771",
+   "area": "reinforcement-learning",
+   "kind": "evidence",
+   "topic": "Thompson sampling",
+   "t": "Thompson sampling can underperform at pure best-arm identification because it shifts to exploiting the apparently best arm too early.",
+   "f": "Thompson sampling can underperform at pure best-arm identification because it keeps exploring clearly inferior arms for too long.",
+   "x": "It is tuned to collect reward while learning, so once an arm looks best it is played most of the time. When the goal is only to identify the best arm with confidence, spreading pulls more evenly among close contenders is more efficient.",
+   "concepts": [
+    "kt:thompson-sampling",
+    "kt:exploration-exploitation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/thompson-sampling.html"
+  },
+  {
+   "id": "ai-000772",
+   "area": "transformers-and-llms",
+   "kind": "origin",
+   "topic": "A Neural Probabilistic Language Model",
+   "t": "Bengio, Ducharme and Vincent's neural probabilistic language model first appeared at NIPS 2000, three years before its extended JMLR version.",
+   "f": "Bengio, Ducharme and Vincent's neural probabilistic language model first appeared in JMLR in 2003, three years before an extended NIPS version.",
+   "x": "The conference paper came first and the 2003 journal version, which added Christian Jauvin as an author, gave the full experiments. ACM later cited this work when Bengio shared the 2018 Turing Award.",
+   "concepts": [
+    "kt:a-neural-probabilistic-language-model",
+    "kt:yoshua-bengio"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/a-neural-probabilistic-language-model.html"
+  },
+  {
+   "id": "ai-000773",
+   "area": "transformers-and-llms",
+   "kind": "mechanism",
+   "topic": "A Neural Probabilistic Language Model",
+   "t": "Bengio et al.'s neural language model learns its word vectors jointly with the next-word predictor, using one lookup matrix shared across every context position.",
+   "f": "Bengio et al.'s neural language model learns its word vectors jointly with the next-word predictor, using a separate lookup matrix for each context position.",
+   "x": "Sharing one matrix means a word gets the same vector wherever it appears, so what is learned about 'cat' in one slot helps everywhere. Similar words end up near each other, letting the model generalise to unseen word sequences.",
+   "concepts": [
+    "kt:a-neural-probabilistic-language-model",
+    "kt:embeddings"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/a-neural-probabilistic-language-model.html"
+  },
+  {
+   "id": "ai-000774",
+   "area": "transformers-and-llms",
+   "kind": "figure",
+   "topic": "A Neural Probabilistic Language Model",
+   "t": "In Bengio et al.'s 2003 neural language model, about 99.7% of the computation on AP News went into the vocabulary-sized softmax output layer.",
+   "f": "In Bengio et al.'s 2003 neural language model, about 99.7% of the computation on AP News went into the tanh hidden layer.",
+   "x": "Scoring every word in a vocabulary of about 18,000 at every step dwarfs the rest of the network. The authors suggested hierarchical output layers and sampling subsets of words, ideas later used to make neural language models practical.",
+   "concepts": [
+    "kt:a-neural-probabilistic-language-model",
+    "kt:language-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/a-neural-probabilistic-language-model.html",
+   "asOf": "2003"
+  },
+  {
+   "id": "ai-000775",
+   "area": "agents-and-tool-use",
+   "kind": "mechanism",
+   "topic": "OSWorld",
+   "t": "OSWorld scores each task with a script that inspects the files, settings and app state the agent leaves behind, so any route to the correct end state counts.",
+   "f": "OSWorld scores each task by comparing the agent's actions with a recorded reference action sequence, so only the recorded route to the end state counts.",
+   "x": "Outcome-based checking fits open-ended desktop work, where there are many valid ways to finish a job. Its weak spot is the checker itself: the 2025 Verified revision mostly fixed evaluators that rejected correct alternatives.",
+   "concepts": [
+    "kt:osworld",
+    "kt:computer-use-agents",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/osworld.html"
+  },
+  {
+   "id": "ai-000776",
+   "area": "agents-and-tool-use",
+   "kind": "evidence",
+   "topic": "OSWorld",
+   "t": "OSWorld's authors found inaccurate mouse clicks in over three-quarters of failed GPT-4V episodes, often after the agent had made a sensible plan.",
+   "f": "OSWorld's authors found faulty high-level plans in over three-quarters of failed GPT-4V episodes, even when the agent's mouse clicks were accurate.",
+   "x": "The main bottleneck was grounding: turning a correct intention into a click at the right pixel. That is why vision-language grounding, not only reasoning, drives progress for computer-use agents.",
+   "concepts": [
+    "kt:osworld",
+    "kt:vision-language-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/osworld.html"
+  },
+  {
+   "id": "ai-000777",
+   "area": "agents-and-tool-use",
+   "kind": "figure",
+   "topic": "OSWorld",
+   "t": "OSWorld-Verified's maintainers noted in 2025 that one model scored anywhere from 9.1% to 23.0% depending on the step budget it was given.",
+   "f": "OSWorld-Verified's maintainers noted in 2025 that one model scored anywhere from 9.1% to 23.0% depending on the virtual machine host it ran on.",
+   "x": "More allowed steps give an agent more chances to recover from mistakes, so the budget changes the score a lot. Results are only comparable when run under the same protocol, a caution worth applying to every reported number.",
+   "concepts": [
+    "kt:osworld",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/osworld.html",
+   "asOf": "2025"
+  },
+  {
+   "id": "ai-000778",
+   "area": "ai-history",
+   "kind": "definition",
+   "topic": "Allen Newell",
+   "t": "Newell and Simon's physical symbol system hypothesis holds that a physical symbol system has the necessary and sufficient means for general intelligent action.",
+   "f": "Newell and Simon's physical symbol system hypothesis holds that a physical symbol system has necessary but not sufficient means for general intelligent action.",
+   "x": "The claim is two-sided: any general intelligence must be a symbol system, and a symbol system of the right kind is enough. They framed it as an empirical hypothesis to test by building programs, the core bet of symbolic AI.",
+   "concepts": [
+    "kt:allen-newell",
+    "kt:physical-symbol-system-hypothesis",
+    "kt:symbolic-ai"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/allen-newell.html"
+  },
+  {
+   "id": "ai-000779",
+   "area": "ai-history",
+   "kind": "origin",
+   "topic": "Allen Newell",
+   "t": "Newell, Shaw and Simon created the Information Processing Language (IPL), the first list-processing language, whose ideas LISP later built on.",
+   "f": "Newell, Shaw and Simon programmed their early AI work in LISP, the first list-processing language, whose ideas IPL later built on.",
+   "x": "IPL was written to program the Logic Theorist and introduced lists, dynamic memory allocation, recursion and functions as arguments. LISP came afterwards and inherited these ideas, which is part of why list processing was cited in Newell's Turing Award.",
+   "concepts": [
+    "kt:allen-newell",
+    "kt:logic-theorist"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/allen-newell.html"
+  },
+  {
+   "id": "ai-000780",
+   "area": "ai-history",
+   "kind": "mechanism",
+   "topic": "Allen Newell",
+   "t": "In Soar, an impasse spawns a subgoal, and once it is resolved chunking stores a new production so similar problems are later solved by recognition instead of search.",
+   "f": "In Soar, an impasse spawns a subgoal, and once it is resolved chunking stores the full search trace so similar problems are later solved by replaying that search.",
+   "x": "Chunking compiles the outcome of problem solving into a single rule that fires directly next time, which is how Soar learns from experience. It turned Newell's view of thinking as search in problem spaces into a learning architecture.",
+   "concepts": [
+    "kt:allen-newell",
+    "kt:soar"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/allen-newell.html"
+  },
+  {
+   "id": "ai-000781",
+   "area": "governance-and-policy",
+   "kind": "definition",
+   "topic": "Fairness, accountability and transparency (FAccT)",
+   "t": "Selbst and colleagues' portability trap is assuming a fairness solution designed for one social context will transfer unchanged to another.",
+   "f": "Selbst and colleagues' formalism trap is assuming a fairness solution designed for one social context will transfer unchanged to another.",
+   "x": "The formalism trap is a different error: reducing fairness, which is procedural and contested, to a single mathematical definition. All five traps share one root, treating fairness as a property of a model rather than of the sociotechnical system around it.",
+   "concepts": [
+    "kt:fairness-accountability-and-transparency",
+    "kt:algorithmic-bias-and-fairness",
+    "kt:science-and-technology-studies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/fairness-accountability-and-transparency.html"
+  },
+  {
+   "id": "ai-000782",
+   "area": "governance-and-policy",
+   "kind": "origin",
+   "topic": "Fairness, accountability and transparency (FAccT)",
+   "t": "The ACM conference on fairness, accountability and transparency first met as FAT* in 2018 and adopted the name FAccT after its 2020 edition.",
+   "f": "The ACM conference on fairness, accountability and transparency first met as FAccT in 2018 and adopted the name FAT* after its 2020 edition.",
+   "x": "FAT* grew out of the FAT/ML workshops and held its first stand-alone meeting at NYU School of Law. The later rename followed a year-long community consultation and was described as a move to promote inclusion.",
+   "concepts": [
+    "kt:fairness-accountability-and-transparency"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/fairness-accountability-and-transparency.html"
+  },
+  {
+   "id": "ai-000783",
+   "area": "governance-and-policy",
+   "kind": "figure",
+   "topic": "Fairness, accountability and transparency (FAccT)",
+   "t": "A 2022 study of FAccT's first 224 papers found fairness discussed in 69% of them, against 26% each for transparency and accountability.",
+   "f": "A 2022 study of FAccT's first 224 papers found transparency discussed in 69% of them, against 26% each for fairness and accountability.",
+   "x": "Despite the three-part name, the field's early work leaned heavily on fairness, often tested on a few datasets like Adult Income and COMPAS. Respondents also noted accountability work centred on audits and self-governance rather than regulation.",
+   "concepts": [
+    "kt:fairness-accountability-and-transparency",
+    "kt:explainable-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/fairness-accountability-and-transparency.html",
+   "asOf": "2022"
+  },
+  {
+   "id": "ai-000784",
+   "area": "inference-and-optimization",
+   "kind": "origin",
+   "topic": "Multi-query attention",
+   "t": "Noam Shazeer proposed multi-query attention in 2019 to speed up incremental decoding, where reloading cached keys and values dominates, rather than batched training.",
+   "f": "Noam Shazeer proposed multi-query attention in 2019 to speed up batched training, where reloading cached keys and values dominates, rather than incremental decoding.",
+   "x": "In batched training, arithmetic outweighs memory access, so multi-head attention already runs efficiently. Token-by-token generation must reread the whole cache at every step, and sharing one key-value head cuts that traffic.",
+   "concepts": [
+    "kt:multi-query-attention",
+    "kt:noam-shazeer",
+    "kt:fast-transformer-decoding-one-write-head-is-all-you-need"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/multi-query-attention.html"
+  },
+  {
+   "id": "ai-000785",
+   "area": "inference-and-optimization",
+   "kind": "mechanism",
+   "topic": "Multi-query attention",
+   "t": "Multi-query attention saves memory only when a KV cache is used; a single uncached forward pass still forms a separate query-key product for every query head.",
+   "f": "Multi-query attention saves memory even without a KV cache, because a single uncached forward pass forms one query-key product shared by every query head.",
+   "x": "Each query head still has its own queries, so the attention scores are computed per head whatever happens to keys and values. The win is a cache that holds one key and value vector per token instead of one per head.",
+   "concepts": [
+    "kt:multi-query-attention",
+    "kt:kv-cache"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/multi-query-attention.html"
+  },
+  {
+   "id": "ai-000786",
+   "area": "inference-and-optimization",
+   "kind": "application",
+   "topic": "Multi-query attention",
+   "t": "Google's 540B-parameter PaLM used multi-query attention, reporting a neutral effect on quality and training speed and significant savings in decoding.",
+   "f": "Google's 540B-parameter PaLM used grouped-query attention, reporting a neutral effect on quality and training speed and significant savings in decoding.",
+   "x": "PaLM predates grouped-query attention, which arrived in 2023 as a middle ground. Its serving work credited multi-query attention, with suitable partitioning over TPU v4 chips, for supporting contexts up to 32 times longer.",
+   "concepts": [
+    "kt:multi-query-attention",
+    "kt:palm",
+    "kt:context-window"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/multi-query-attention.html"
+  },
+  {
+   "id": "ai-000787",
+   "area": "ml-foundations",
+   "kind": "definition",
+   "topic": "Loss function",
+   "t": "Minimising squared loss estimates the conditional mean of the target, while minimising absolute loss estimates the conditional median.",
+   "f": "Minimising squared loss estimates the conditional median of the target, while minimising absolute loss estimates the conditional mean.",
+   "x": "Squaring makes large residuals dominate, so outliers pull the fit like they pull a mean. Absolute loss treats every unit of error alike and is more robust to noise, at the cost of not being differentiable at zero; Huber loss blends the two.",
+   "concepts": [
+    "kt:loss-function",
+    "kt:supervised-learning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/loss-function.html"
+  },
+  {
+   "id": "ai-000788",
+   "area": "ml-foundations",
+   "kind": "mechanism",
+   "topic": "Loss function",
+   "t": "For a softmax classifier trained with cross-entropy, the gradient of the loss with respect to each logit is simply the predicted probability minus the label.",
+   "f": "For a softmax classifier trained with cross-entropy, the gradient of the loss with respect to each logit is simply the label divided by the predicted probability.",
+   "x": "The log in cross-entropy cancels the exponential in softmax, leaving a clean difference between prediction and target. That makes the combination cheap and numerically stable to backpropagate, one reason it is the default for classification.",
+   "concepts": [
+    "kt:loss-function",
+    "kt:cross-entropy",
+    "kt:backpropagation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/loss-function.html"
+  },
+  {
+   "id": "ai-000789",
+   "area": "ml-foundations",
+   "kind": "evidence",
+   "topic": "Loss function",
+   "t": "Rosasco and colleagues found hinge and logistic losses give nearly identical convergence rates for classification, both much better than square loss.",
+   "f": "Rosasco and colleagues found hinge and square losses give nearly identical convergence rates for classification, both much better than logistic loss.",
+   "x": "All three are convex surrogates for the zero-one loss, which is too discontinuous to optimise directly. The comparison shows that the choice of surrogate still matters: square loss penalises confidently correct predictions, which hurts classification.",
+   "concepts": [
+    "kt:loss-function",
+    "kt:support-vector-machine",
+    "kt:logistic-regression"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/loss-function.html"
+  },
+  {
+   "id": "ai-000790",
+   "area": "prompting-and-reasoning",
+   "kind": "mechanism",
+   "topic": "Decomposed prompting",
+   "t": "In decomposed prompting, a few-shot decomposer prompt writes the sub-task steps, and a symbolic controller routes each step to its handler and feeds the answer back.",
+   "f": "In decomposed prompting, a symbolic controller writes the sub-task steps, and a few-shot decomposer prompt routes each step to its handler and feeds the answer back.",
+   "x": "The language model does the planning; plain code does the dispatching and loops until the decomposer emits an end marker. Handlers can be other prompts, trained models, calculators or retrievers, much like functions in a software library.",
+   "concepts": [
+    "kt:decomposed-prompting",
+    "kt:few-shot-prompting",
+    "kt:tool-use"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/decomposed-prompting.html"
+  },
+  {
+   "id": "ai-000791",
+   "area": "prompting-and-reasoning",
+   "kind": "definition",
+   "topic": "Decomposed prompting",
+   "t": "Decomposed prompting can call its decomposer recursively, for example reversing a long list by halving it, whereas least-to-most prompting follows a linear easy-to-hard chain.",
+   "f": "Least-to-most prompting can call its decomposer recursively, for example reversing a long list by halving it, whereas decomposed prompting follows a linear easy-to-hard chain.",
+   "x": "Both methods break problems into sub-questions, but DecomP's program-like structure allows hierarchy and recursion. That let it generalise to longer lists than its exemplars showed, where chain-of-thought did not.",
+   "concepts": [
+    "kt:decomposed-prompting",
+    "kt:least-to-most-prompting",
+    "kt:chain-of-thought"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/decomposed-prompting.html"
+  },
+  {
+   "id": "ai-000792",
+   "area": "prompting-and-reasoning",
+   "kind": "origin",
+   "topic": "Decomposed prompting",
+   "t": "Decomposed prompting was introduced by Tushar Khot and colleagues, mostly at the Allen Institute for AI, and presented at ICLR 2023.",
+   "f": "Decomposed prompting was introduced by Tushar Khot and colleagues, mostly at Google Research, and presented at ICLR 2023.",
+   "x": "The AI2 team argued that a single few-shot prompt struggles as tasks get more complex, and that modular sub-tasks can each be tuned or swapped. They released code, data and prompts under the Apache-2.0 license.",
+   "concepts": [
+    "kt:decomposed-prompting",
+    "kt:allen-institute-for-ai",
+    "kt:decomposed-prompting-a-modular-approach-for-solving-complex-tasks"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/decomposed-prompting.html"
+  },
+  {
+   "id": "ai-000793",
+   "area": "retrieval-and-knowledge",
+   "kind": "definition",
+   "topic": "Recommender system",
+   "t": "Collaborative filtering learns only from past behaviour across many users, so it struggles with cold start, where content-based filtering does better.",
+   "f": "Content-based filtering learns only from past behaviour across many users, so it struggles with cold start, where collaborative filtering does better.",
+   "x": "A new user or item has no interaction history for collaborative filtering to use, but its attributes, such as a film's genre and cast, are known from day one. Collaborative filtering is usually more accurate once history exists, so systems often combine both.",
+   "concepts": [
+    "kt:recommender-system",
+    "kt:collaborative-filtering"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/recommender-system.html"
+  },
+  {
+   "id": "ai-000794",
+   "area": "retrieval-and-knowledge",
+   "kind": "mechanism",
+   "topic": "Recommender system",
+   "t": "Alternating least squares fits a recommender's matrix factorization by fixing the item vectors, solving for user vectors in closed form, then swapping, which parallelises well.",
+   "f": "Stochastic gradient descent fits a recommender's matrix factorization by fixing the item vectors, solving for user vectors in closed form, then swapping, which parallelises well.",
+   "x": "With one side fixed, the problem becomes ordinary least squares, solvable exactly and independently per user or item. SGD instead nudges both vectors after each observed rating; both fit only the observed entries, since most of the matrix is empty.",
+   "concepts": [
+    "kt:recommender-system",
+    "kt:collaborative-filtering"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/recommender-system.html"
+  },
+  {
+   "id": "ai-000795",
+   "area": "retrieval-and-knowledge",
+   "kind": "application",
+   "topic": "Recommender system",
+   "t": "In multi-stage recommenders, cheap candidate generation narrows billions of items to hundreds before a more expensive scoring model ranks them.",
+   "f": "In multi-stage recommenders, an expensive scoring model ranks billions of items before cheap candidate generation narrows them to a few hundred.",
+   "x": "Running a costly model over every item for every user would be far too slow, so a fast first stage, often an embedding nearest-neighbour lookup, filters first. A final re-ranking stage then adds constraints such as freshness, diversity and fairness.",
+   "concepts": [
+    "kt:recommender-system",
+    "kt:approximate-nearest-neighbor-search",
+    "kt:reranking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/recommender-system.html"
+  },
+  {
+   "id": "ai-000796",
+   "area": "safety-alignment-and-security",
+   "kind": "origin",
+   "topic": "Responsible scaling policy",
+   "t": "Anthropic's first responsible scaling policy, adopted in September 2023, set out AI Safety Levels loosely modelled on the biosafety levels for handling dangerous pathogens.",
+   "f": "Anthropic's first responsible scaling policy, adopted in September 2023, set out AI Safety Levels loosely modelled on the levels used to grade self-driving car autonomy.",
+   "x": "Like biosafety levels, each ASL pairs a level of hazard with the containment it demands, here deployment safeguards and model-weight security. In 2023 Anthropic judged its Claude models to be ASL-2.",
+   "concepts": [
+    "kt:responsible-scaling-policy",
+    "kt:anthropic",
+    "kt:ai-safety-level",
+    "kt:biosafety-level"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/responsible-scaling-policy.html"
+  },
+  {
+   "id": "ai-000797",
+   "area": "safety-alignment-and-security",
+   "kind": "mechanism",
+   "topic": "Responsible scaling policy",
+   "t": "In METR's outline of a responsible scaling policy, 'limits' are capability observations that would make scaling unsafe, while 'response' is the commitment to pause if protections lag.",
+   "f": "In METR's outline of a responsible scaling policy, 'response' names capability observations that would make scaling unsafe, while 'limits' is the commitment to pause if protections lag.",
+   "x": "METR's five elements are limits, protections, evaluation, response and accountability. Evaluations watch for the limits, and the response says what happens when they are reached, which makes the policy conditional rather than a fixed plan.",
+   "concepts": [
+    "kt:responsible-scaling-policy",
+    "kt:metr",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/responsible-scaling-policy.html"
+  },
+  {
+   "id": "ai-000798",
+   "area": "safety-alignment-and-security",
+   "kind": "application",
+   "topic": "Responsible scaling policy",
+   "t": "Anthropic launched Claude Opus 4 under ASL-3 safeguards in May 2025 as a precaution, because it could no longer clearly rule out crossing the CBRN threshold.",
+   "f": "Anthropic launched Claude Opus 4 under ASL-3 safeguards in May 2025 because its evaluations had confirmed the model crossed the CBRN threshold.",
+   "x": "The policy lets a developer apply stronger safeguards when a threshold cannot be ruled out, without waiting for proof it was crossed. The ASL-3 measures included input and output classifiers for weapons-related content and tighter controls on access to model weights.",
+   "concepts": [
+    "kt:responsible-scaling-policy",
+    "kt:anthropic",
+    "kt:jailbreak"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/responsible-scaling-policy.html"
+  },
+  {
+   "id": "ai-000799",
+   "area": "training-and-adaptation",
+   "kind": "definition",
+   "topic": "Zero-shot learning",
+   "t": "Generalized zero-shot learning tests a model on seen and unseen classes mixed together, whereas the classic zero-shot protocol tests only on unseen classes.",
+   "f": "Classic zero-shot learning tests a model on seen and unseen classes mixed together, whereas the generalized protocol tests only on unseen classes.",
+   "x": "Deployed systems meet familiar and novel classes at once, so the generalized setting is the more realistic test. It is also harder, because the model must decide whether an input is novel before it can classify it.",
+   "concepts": [
+    "kt:zero-shot-learning",
+    "kt:image-classification"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-learning.html"
+  },
+  {
+   "id": "ai-000800",
+   "area": "training-and-adaptation",
+   "kind": "origin",
+   "topic": "Zero-shot learning",
+   "t": "Lampert, Nickisch and Harmeling (CVPR 2009) proposed attribute-based classification, recognising an unseen animal class from a description of attributes such as shape, colour or habitat.",
+   "f": "Palatucci, Pomerleau, Hinton and Mitchell (CVPR 2009) proposed attribute-based classification, recognising an unseen animal class from a description of attributes such as shape, colour or habitat.",
+   "x": "Both groups founded zero-shot learning in 2009, but Palatucci and colleagues' NIPS paper introduced the semantic output code classifier instead. Lampert's team built the Animals with Attributes dataset to test the attribute idea.",
+   "concepts": [
+    "kt:zero-shot-learning",
+    "kt:attribute-based-classification",
+    "kt:animals-with-attributes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-learning.html"
+  },
+  {
+   "id": "ai-000801",
+   "area": "training-and-adaptation",
+   "kind": "evidence",
+   "topic": "Zero-shot learning",
+   "t": "Xian and colleagues found some published zero-shot results were flawed because the image feature extractor had been pretrained on the classes meant to be unseen.",
+   "f": "Xian and colleagues found some published zero-shot results were flawed because the class attribute descriptions had been written using the unseen test images.",
+   "x": "If the backbone already learned the 'unseen' classes during pretraining, the test no longer measures zero-shot transfer. Their unified benchmark splits fixed this, and the same caution applies to web-scale models like CLIP.",
+   "concepts": [
+    "kt:zero-shot-learning",
+    "kt:representation-learning",
+    "kt:clip"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/zero-shot-learning.html"
+  },
+  {
+   "id": "ai-000802",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "mechanism",
+   "topic": "Tensor parallelism",
+   "t": "Megatron-LM fuses its vocabulary-split output layer with the cross-entropy loss, so GPUs exchange per-token scalar losses instead of full vocabulary-sized logits.",
+   "f": "Megatron-LM fuses its vocabulary-split output layer with the cross-entropy loss, so GPUs exchange full vocabulary-sized logits instead of per-token scalar losses.",
+   "x": "Gathering logits for a vocabulary of tens of thousands of words at every position would swamp the links between GPUs. Computing the loss on each shard first shrinks the exchange to a handful of numbers per token.",
+   "concepts": [
+    "kt:tensor-parallelism",
+    "kt:megatron-lm-training-multi-billion-parameter-language-models-using-model-parallelism"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/tensor-parallelism.html"
+  },
+  {
+   "id": "ai-000803",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "definition",
+   "topic": "Tensor parallelism",
+   "t": "Sequence parallelism shards the layer-norm and dropout regions that tensor parallelism leaves replicated, splitting their activations along the sequence dimension.",
+   "f": "Sequence parallelism shards the attention and MLP weight matrices that tensor parallelism leaves replicated, splitting them along the sequence dimension.",
+   "x": "Tensor parallelism splits the big matrix multiplications, but every rank still stores full copies of layer-norm and dropout activations. Korthikanti et al. sharded those too, cutting activation memory together with selective recomputation.",
+   "concepts": [
+    "kt:tensor-parallelism",
+    "kt:sequence-parallelism",
+    "kt:activation-checkpointing"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/tensor-parallelism.html"
+  },
+  {
+   "id": "ai-000804",
+   "area": "ai-infrastructure-and-mlops",
+   "kind": "figure",
+   "topic": "Tensor parallelism",
+   "t": "In 2019 Megatron-LM trained an 8.3-billion-parameter GPT-2-style model on 512 V100 GPUs, sustaining 15.1 petaFLOP/s at about 76% scaling efficiency.",
+   "f": "In 2019 Megatron-LM trained an 8.3-billion-parameter GPT-2-style model on 512 V100 GPUs, sustaining 15.1 petaFLOP/s at about 96% scaling efficiency.",
+   "x": "It combined 8-way tensor parallelism inside each server with data parallelism across servers. Losing about a quarter of ideal scaling reflects the all-reduces every layer must wait on, the main cost of splitting matrices.",
+   "concepts": [
+    "kt:tensor-parallelism",
+    "kt:nvidia",
+    "kt:large-language-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/tensor-parallelism.html",
+   "asOf": "2019"
+  },
+  {
+   "id": "ai-000805",
+   "area": "computer-vision-and-multimodal",
+   "kind": "evidence",
+   "topic": "Instance segmentation",
+   "t": "Mask R-CNN's authors found separate per-class sigmoid masks clearly beat a per-pixel softmax over classes, which makes classes compete for each pixel.",
+   "f": "Mask R-CNN's authors found a per-pixel softmax over classes clearly beat separate per-class sigmoid masks, which make classes compete for each pixel.",
+   "x": "Decoupling lets the mask head focus only on which pixels belong to the object, while the box head decides what the object is. Coupling the two through a softmax made masks noticeably worse in their COCO ablation.",
+   "concepts": [
+    "kt:instance-segmentation",
+    "kt:mask-r-cnn",
+    "kt:ms-coco"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/instance-segmentation.html"
+  },
+  {
+   "id": "ai-000806",
+   "area": "computer-vision-and-multimodal",
+   "kind": "mechanism",
+   "topic": "Instance segmentation",
+   "t": "RoIAlign samples region features by bilinear interpolation instead of rounding region coordinates to the feature grid as RoIPool did, which sharpened Mask R-CNN's masks.",
+   "f": "RoIPool samples region features by bilinear interpolation instead of rounding region coordinates to the feature grid as RoIAlign did, which sharpened Mask R-CNN's masks.",
+   "x": "Rounding shifts features slightly away from the pixels they describe, which hardly matters for a box but hurts a pixel-accurate mask. The gain from RoIAlign was largest on coarse, high-stride backbones, where rounding errors are biggest.",
+   "concepts": [
+    "kt:instance-segmentation",
+    "kt:mask-r-cnn",
+    "kt:faster-r-cnn"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/instance-segmentation.html"
+  },
+  {
+   "id": "ai-000807",
+   "area": "computer-vision-and-multimodal",
+   "kind": "application",
+   "topic": "Instance segmentation",
+   "t": "The Segment Anything Model outputs masks without class labels, so its authors produced instance segmentations by prompting it with boxes from an object detector.",
+   "f": "The Segment Anything Model outputs a class label with every mask, so its authors produced instance segmentations without needing an object detector.",
+   "x": "SAM answers 'which pixels' for a point, box or mask prompt but not 'what is it'. Pairing it with a detector echoes Mask R-CNN's split between finding and naming objects and outlining their pixels.",
+   "concepts": [
+    "kt:instance-segmentation",
+    "kt:segment-anything-model",
+    "kt:object-detection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/instance-segmentation.html"
+  },
+  {
+   "id": "ai-000808",
+   "area": "deep-learning",
+   "kind": "origin",
+   "topic": "RMSprop",
+   "t": "RMSprop was never formally published: Geoffrey Hinton presented it in his 2012 Coursera lectures, crediting the idea to Tijmen Tieleman.",
+   "f": "RMSprop was formally published by Tijmen Tieleman in a 2012 conference paper, which Geoffrey Hinton then taught in his Coursera lectures.",
+   "x": "Researchers still cite a lecture slide for one of deep learning's standard optimizers. Hinton introduced it as a mini-batch-friendly version of rprop, which uses only the sign of each gradient.",
+   "concepts": [
+    "kt:rmsprop",
+    "kt:geoffrey-hinton",
+    "kt:tijmen-tieleman",
+    "kt:rprop"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/rmsprop.html"
+  },
+  {
+   "id": "ai-000809",
+   "area": "deep-learning",
+   "kind": "mechanism",
+   "topic": "RMSprop",
+   "t": "RMSprop's leaky average of squared gradients reflects roughly the last 1/(1 − γ) steps, so its per-weight scaling can adapt in either direction over training.",
+   "f": "RMSprop's running sum of squared gradients reflects every step since training began, so its per-weight scaling can only shrink over training.",
+   "x": "With γ = 0.9 the average covers about the last ten steps, so old gradients fade out. An ever-growing sum is AdaGrad's design, whose shrinking step sizes RMSprop was meant to avoid.",
+   "concepts": [
+    "kt:rmsprop",
+    "kt:adagrad"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/rmsprop.html"
+  },
+  {
+   "id": "ai-000810",
+   "area": "deep-learning",
+   "kind": "application",
+   "topic": "RMSprop",
+   "t": "PyTorch's RMSprop adds epsilon after taking the square root of the averaged squared gradient, while TensorFlow adds it before, so hyperparameters do not transfer exactly.",
+   "f": "PyTorch's RMSprop adds epsilon before taking the square root of the averaged squared gradient, while TensorFlow adds it after, so hyperparameters do not transfer exactly.",
+   "x": "Epsilon only guards against division by zero, but where it sits changes its effective size, especially when gradients are tiny. Defaults also differ between libraries, so porting a training recipe needs care.",
+   "concepts": [
+    "kt:rmsprop",
+    "kt:pytorch"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/rmsprop.html"
+  },
+  {
+   "id": "ai-000811",
+   "area": "evaluation-and-benchmarks",
+   "kind": "definition",
+   "topic": "BIG-bench",
+   "t": "About 80% of BIG-bench tasks are JSON files of inputs and targets, while the rest are programmatic Python tasks that can query a model over several rounds.",
+   "f": "About 80% of BIG-bench tasks are programmatic Python tasks that can query a model over several rounds, while the rest are JSON files of inputs and targets.",
+   "x": "JSON tasks are easy to contribute and score with standard metrics like exact match. Programmatic tasks cost more to write but can adapt later questions to a model's earlier answers, enabling interactive tests.",
+   "concepts": [
+    "kt:big-bench",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/big-bench.html"
+  },
+  {
+   "id": "ai-000812",
+   "area": "evaluation-and-benchmarks",
+   "kind": "application",
+   "topic": "BIG-bench",
+   "t": "Every BIG-bench task file carries a fixed canary string so developers can detect the benchmark and filter it out of web-scraped training data.",
+   "f": "Every BIG-bench task file carries a fixed canary string so evaluators can spot copied answers in model outputs at test time.",
+   "x": "Public test sets end up in web crawls, and a model trained on them can score well by memory. The canary only helps if developers actually search for it and drop matching documents before training.",
+   "concepts": [
+    "kt:big-bench",
+    "kt:benchmark-contamination"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/big-bench.html"
+  },
+  {
+   "id": "ai-000813",
+   "area": "evaluation-and-benchmarks",
+   "kind": "evidence",
+   "topic": "BIG-bench",
+   "t": "BIG-bench's authors found tasks that improve smoothly with scale tend to rely on knowledge or memorisation, while sudden breakthrough tasks tend to need multi-step reasoning.",
+   "f": "BIG-bench's authors found tasks that improve smoothly with scale tend to need multi-step reasoning, while sudden breakthrough tasks tend to rely on knowledge or memorisation.",
+   "x": "Knowledge accumulates gradually as models grow, while a multi-step task fails until every step works. They also noted that the choice of metric affects whether a curve looks gradual or sudden, a point later critics built on.",
+   "concepts": [
+    "kt:big-bench",
+    "kt:emergent-abilities",
+    "kt:scaling-laws"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/big-bench.html"
+  },
+  {
+   "id": "ai-000814",
+   "area": "reinforcement-learning",
+   "kind": "definition",
+   "topic": "Double Q-learning",
+   "t": "Double Q-learning uses one action-value estimate to select the greedy next action and a second, independent estimate to value that action.",
+   "f": "Double Q-learning averages two action-value estimates for every next action and then takes the maximum of those averages as the target.",
+   "x": "Q-learning's upward bias comes from using the same noisy numbers both to pick the best action and to score it. Splitting the two jobs gives an unbiased value for the chosen action, at the cost of sometimes underestimating.",
+   "concepts": [
+    "kt:double-q-learning",
+    "kt:q-learning",
+    "kt:maximization-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/double-q-learning.html"
+  },
+  {
+   "id": "ai-000815",
+   "area": "reinforcement-learning",
+   "kind": "application",
+   "topic": "Double Q-learning",
+   "t": "Double DQN lets the online network select the next action and DQN's existing target network evaluate it, so it adds no extra networks.",
+   "f": "Double DQN lets DQN's existing target network select the next action and the online network evaluate it, so it adds no extra networks.",
+   "x": "Reusing the target network as the second estimator made the fix almost free. Van Hasselt and colleagues found it reduced the overestimation seen across Atari games and raised DQN's median human-normalised scores.",
+   "concepts": [
+    "kt:double-q-learning",
+    "kt:deep-q-network"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/double-q-learning.html"
+  },
+  {
+   "id": "ai-000816",
+   "area": "reinforcement-learning",
+   "kind": "mechanism",
+   "topic": "Double Q-learning",
+   "t": "TD3's clipped double Q-learning uses the minimum of two critics in its target, accepting some underestimation because undervalued actions are avoided rather than propagated.",
+   "f": "TD3's clipped double Q-learning uses the maximum of two critics in its target, accepting some overestimation because overvalued actions are avoided rather than propagated.",
+   "x": "In actor-critic methods the online and target critics stay too similar for Double DQN's trick to work. Taking the minimum is a deliberate pessimistic bias: the policy steers away from undervalued actions, so the error does not compound.",
+   "concepts": [
+    "kt:double-q-learning",
+    "kt:twin-delayed-ddpg",
+    "kt:actor-critic"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/double-q-learning.html"
+  },
+  {
+   "id": "ai-000817",
+   "area": "transformers-and-llms",
+   "kind": "mechanism",
+   "topic": "Language model",
+   "t": "A bigram language model estimates the probability of a word given the previous word as the count of that word pair divided by the count of the previous word.",
+   "f": "A bigram language model estimates the probability of a word given the previous word as the count of that word pair divided by the count of the word being predicted.",
+   "x": "This is the maximum-likelihood estimate under the Markov assumption that only the last word matters. Because most possible pairs never appear in training, raw counts give many zeros, which is why practical n-gram models need smoothing.",
+   "concepts": [
+    "kt:language-model",
+    "kt:n-gram-language-model",
+    "kt:markov-chain"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/language-model.html"
+  },
+  {
+   "id": "ai-000818",
+   "area": "transformers-and-llms",
+   "kind": "origin",
+   "topic": "Language model",
+   "t": "Claude Shannon's 1948 paper built ever-closer approximations to English as a Markov process, producing the higher-order samples by hand from randomly opened books.",
+   "f": "Claude Shannon's 1948 paper built ever-closer approximations to English as a Markov process, producing the higher-order samples by computer from tables of counted text.",
+   "x": "He would open a book at random, find the chosen letter or word, and record what followed it, then repeat. Each extra step of context made the output look more like English, the core intuition behind n-gram language models.",
+   "concepts": [
+    "kt:language-model",
+    "kt:markov-chain"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/language-model.html"
+  },
+  {
+   "id": "ai-000819",
+   "area": "transformers-and-llms",
+   "kind": "figure",
+   "topic": "Language model",
+   "t": "Mikolov et al. reported in 2010 that a mixture of recurrent neural network language models cut perplexity by about 50% compared with a state-of-the-art backoff n-gram model.",
+   "f": "Mikolov et al. reported in 2010 that a mixture of recurrent neural network language models cut perplexity by about 18% compared with a state-of-the-art backoff n-gram model.",
+   "x": "About 18% was the reduction in speech-recognition word error rate on a Wall Street Journal task, not in perplexity. Replacing a fixed context window with recurrence let the model use longer histories, though training was costly.",
+   "concepts": [
+    "kt:language-model",
+    "kt:recurrent-neural-network",
+    "kt:perplexity",
+    "kt:automatic-speech-recognition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/language-model.html",
+   "asOf": "2010"
+  },
+  {
+   "id": "ai-000820",
+   "area": "agents-and-tool-use",
+   "kind": "definition",
+   "topic": "WebArena",
+   "t": "WebArena runs self-hosted copies of open-source web apps, such as GitLab and a Magento store, in containers so their state can be reset for reproducible runs.",
+   "f": "WebArena runs agents on the live public websites of GitLab and Magento, recording page snapshots so that runs can be replayed reproducibly.",
+   "x": "Live sites change over time and cached pages cannot react to actions, so neither supports fair, repeatable tests of agents that click and type. Self-hosted apps filled with realistic data give both realism and a clean reset.",
+   "concepts": [
+    "kt:webarena",
+    "kt:ai-agent",
+    "kt:carnegie-mellon-university"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/webarena.html"
+  },
+  {
+   "id": "ai-000821",
+   "area": "agents-and-tool-use",
+   "kind": "figure",
+   "topic": "WebArena",
+   "t": "When WebArena was released in 2023, human testers completed 78.24% of its tasks, while the best GPT-4 agent with chain-of-thought reached 14.41%.",
+   "f": "When WebArena was released in 2023, human testers completed 78.24% of its tasks, while the best GPT-4 agent with chain-of-thought reached 44.41%.",
+   "x": "The gap showed that strong language models were still poor at long-horizon web work. Failures included settling on the first plausible answer and repeating actions until the step limit ran out.",
+   "concepts": [
+    "kt:webarena",
+    "kt:large-language-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/webarena.html",
+   "asOf": "2023"
+  },
+  {
+   "id": "ai-000822",
+   "area": "agents-and-tool-use",
+   "kind": "evidence",
+   "topic": "WebArena",
+   "t": "Telling WebArena's GPT-4 agent that some tasks might be impossible made it worse, because it then declared over half of the feasible tasks unachievable.",
+   "f": "Telling WebArena's GPT-4 agent that some tasks might be impossible made it better, because it then stopped wasting steps on the truly impossible tasks.",
+   "x": "The hint pushed the agent to give up too readily. It shows how a single prompt line can shift an agent's behaviour, and why benchmarks include impossible tasks to test whether agents refuse only when they should.",
+   "concepts": [
+    "kt:webarena",
+    "kt:ai-evaluation"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/webarena.html"
+  },
+  {
+   "id": "ai-000823",
+   "area": "ai-history",
+   "kind": "definition",
+   "topic": "Heuristic search",
+   "t": "A heuristic is admissible if it never overestimates the remaining cost to a goal, which guarantees that A* returns an optimal path.",
+   "f": "A heuristic is admissible if it never underestimates the remaining cost to a goal, which guarantees that A* returns an optimal path.",
+   "x": "An optimistic estimate means A* never dismisses a node that could lie on a cheaper path. Relaxing a problem, as Manhattan distance does for the 8-puzzle, is a common way to get admissible heuristics.",
+   "concepts": [
+    "kt:heuristic-search",
+    "kt:a-star-search"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/heuristic-search.html"
+  },
+  {
+   "id": "ai-000824",
+   "area": "ai-history",
+   "kind": "origin",
+   "topic": "Heuristic search",
+   "t": "A* was published in 1968 by Peter Hart, Nils Nilsson and Bertram Raphael of the Stanford Research Institute.",
+   "f": "A* was published in 1968 by Allen Newell, Herbert Simon and Cliff Shaw of the RAND Corporation.",
+   "x": "Newell and Simon's earlier programs used heuristics informally, without guarantees. Hart, Nilsson and Raphael put domain knowledge inside a formal framework that kept the promise of finding a minimum-cost path.",
+   "concepts": [
+    "kt:heuristic-search",
+    "kt:a-star-search",
+    "kt:a-formal-basis-for-the-heuristic-determination-of-minimum-cost-paths"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/heuristic-search.html"
+  },
+  {
+   "id": "ai-000825",
+   "area": "ai-history",
+   "kind": "mechanism",
+   "topic": "Heuristic search",
+   "t": "Korf's IDA* (1985) cut A*'s memory to linear space by running repeated depth-first searches with a rising cutoff on f.",
+   "f": "Korf's IDA* (1985) cut A*'s memory to linear space by keeping only the few best nodes of the frontier at each depth, like beam search.",
+   "x": "A* must store its whole frontier, so memory usually runs out before time. IDA* stays optimal with an admissible heuristic, but because it remembers no visited states it struggles in spaces with many cycles.",
+   "concepts": [
+    "kt:heuristic-search",
+    "kt:iterative-deepening-a-star",
+    "kt:beam-search"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/heuristic-search.html"
+  },
+  {
+   "id": "ai-000826",
+   "area": "governance-and-policy",
+   "kind": "definition",
+   "topic": "AI ethics",
+   "t": "Floridi and Cowls added explicability to bioethics' four principles, combining intelligibility (how the system works) with accountability (who is responsible for it).",
+   "f": "Floridi and Cowls added explicability to bioethics' four principles, combining intelligibility (how the system works) with fairness (whether it treats groups equally).",
+   "x": "They found most of 47 principles across six major AI guidelines fit beneficence, non-maleficence, autonomy and justice. What AI needed in addition was a way to understand systems and to know who answers for them.",
+   "concepts": [
+    "kt:ai-ethics",
+    "kt:bioethics",
+    "kt:explainable-ai"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-ethics.html"
+  },
+  {
+   "id": "ai-000827",
+   "area": "governance-and-policy",
+   "kind": "evidence",
+   "topic": "AI ethics",
+   "t": "Mittelstadt argued that principles borrowed from medical ethics work poorly for AI, because AI development lacks medicine's shared goal, fiduciary duties and professional accountability.",
+   "f": "Mittelstadt argued that principles borrowed from medical ethics suit AI well, because AI development shares medicine's common goal, fiduciary duties and professional accountability.",
+   "x": "In medicine, review boards, licensing and malpractice law turn principles into decisions. Without such machinery, he warned, broad agreement on AI principles can hide deep disagreement, so he called for auditing, licensing and binding accountability.",
+   "concepts": [
+    "kt:ai-ethics",
+    "kt:bioethics",
+    "kt:ai-governance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-ethics.html"
+  },
+  {
+   "id": "ai-000828",
+   "area": "governance-and-policy",
+   "kind": "application",
+   "topic": "AI ethics",
+   "t": "UNESCO's Recommendation on the Ethics of AI was adopted by all 193 UNESCO member states in November 2021, billed as the first global agreement on AI ethics.",
+   "f": "UNESCO's Recommendation on the Ethics of AI was adopted by the G7 countries in November 2021, billed as the first global agreement on AI ethics.",
+   "x": "It marked a move from voluntary corporate and national principles to an intergovernmental instrument. It rules out AI for social scoring or mass surveillance and asks member states to report on implementation.",
+   "concepts": [
+    "kt:ai-ethics",
+    "kt:unesco-recommendation-on-the-ethics-of-ai"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/ai-ethics.html"
+  },
+  {
+   "id": "ai-000829",
+   "area": "inference-and-optimization",
+   "kind": "evidence",
+   "topic": "Lottery ticket hypothesis",
+   "t": "Frankle and Carbin found one-shot pruning also uncovers winning tickets, but larger and weaker ones than iterative magnitude pruning over several rounds.",
+   "f": "Frankle and Carbin found one-shot pruning uncovers smaller and stronger winning tickets than iterative magnitude pruning over several rounds.",
+   "x": "Pruning a little at a time, retraining and resetting between rounds lets the mask adapt gradually. The catch is cost: iterative pruning trains the dense network repeatedly, which is why the original study skipped ImageNet.",
+   "concepts": [
+    "kt:lottery-ticket-hypothesis",
+    "kt:iterative-magnitude-pruning",
+    "kt:model-pruning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lottery-ticket-hypothesis.html"
+  },
+  {
+   "id": "ai-000830",
+   "area": "inference-and-optimization",
+   "kind": "mechanism",
+   "topic": "Lottery ticket hypothesis",
+   "t": "For large networks such as ResNet-50 on ImageNet, winning tickets were found by resetting surviving weights to values from early in training rather than to their initial values.",
+   "f": "For large networks such as ResNet-50 on ImageNet, winning tickets were found by resetting surviving weights to their initial values rather than to values from early in training.",
+   "x": "Frankle and colleagues linked tickets to stability against SGD noise, which large networks reach only after some training. Small MNIST networks are already stable at initialization, so resetting to the start works there.",
+   "concepts": [
+    "kt:lottery-ticket-hypothesis",
+    "kt:linear-mode-connectivity",
+    "kt:stochastic-gradient-descent"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lottery-ticket-hypothesis.html"
+  },
+  {
+   "id": "ai-000831",
+   "area": "inference-and-optimization",
+   "kind": "definition",
+   "topic": "Lottery ticket hypothesis",
+   "t": "Zhou and colleagues' supermasks are pruning masks that alone give an untrained, randomly initialized network accuracy far above chance.",
+   "f": "Zhou and colleagues' supermasks are pruning masks that let a fully trained network keep its accuracy with only a small fraction of its weights.",
+   "x": "Choosing which weights to keep can itself act like training, without changing any weight values. Their supermasks reached about 86% on MNIST from random weights, showing how much the mask alone encodes.",
+   "concepts": [
+    "kt:lottery-ticket-hypothesis",
+    "kt:weight-initialization"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/lottery-ticket-hypothesis.html"
+  },
+  {
+   "id": "ai-000832",
+   "area": "ml-foundations",
+   "kind": "mechanism",
+   "topic": "Mathematical optimization",
+   "t": "In high-dimensional nonconvex objectives like deep-network losses, saddle points, where the gradient vanishes but curvature has mixed signs, become more common than local minima.",
+   "f": "In high-dimensional nonconvex objectives like deep-network losses, local minima, where the gradient vanishes and curvature is positive in every direction, become more common than saddle points.",
+   "x": "A local minimum needs the Hessian to curve upward in every one of many directions at once, which grows unlikely as dimensions multiply; mixed signs are far easier to get. Minibatch noise helps gradient methods slide off such flat saddle regions.",
+   "concepts": [
+    "kt:mathematical-optimization",
+    "kt:gradient-descent",
+    "kt:stochastic-gradient-descent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/ai-knowledge-graph/articles/mathematical-optimization.html"
   }
  ]
 }

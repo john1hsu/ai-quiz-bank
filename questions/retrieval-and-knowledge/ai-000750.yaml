@@ -1,0 +1,22 @@
+id: ai-000750
+area: retrieval-and-knowledge
+kind: figure
+topic: Apache Lucene
+topic_type: Tool
+maturity: established
+true_statement: Lin and colleagues reported in 2023 that Lucene's HNSW vector search ran at roughly half the query throughput of Faiss under comparable settings.
+false_statement: Lin and colleagues reported in 2023 that Lucene's HNSW vector search ran at roughly twice the query throughput of Faiss under comparable settings.
+explanation: They still argued a separate vector store is optional if you already run Lucene, since one index can then serve both keyword and embedding search. The throughput gap is part of that trade-off against dedicated vector libraries.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/apache-lucene.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: ceb46d604eec0dd71793629af03ff3fdc267a901
+concepts:
+- kt:apache-lucene
+- kt:faiss
+- kt:hnsw
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000754
+area: training-and-adaptation
+kind: mechanism
+topic: Catastrophic forgetting
+topic_type: Risk
+maturity: foundational
+true_statement: Elastic weight consolidation penalises moving each weight in proportion to its Fisher information for the old task, whereas plain L2 regularisation constrains every weight equally.
+false_statement: Elastic weight consolidation constrains every weight equally toward its old-task value, whereas plain L2 regularisation penalises each weight in proportion to its Fisher information.
+explanation: EWC acts like springs whose stiffness reflects how much the old task relied on each weight, leaving unimportant weights free to learn the new task. Uniform L2 pulled on everything and left too little capacity on permuted-MNIST.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/catastrophic-forgetting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a4f353e956099805bf6b3fd17bca1f979ccd5811
+concepts:
+- kt:catastrophic-forgetting
+- kt:elastic-weight-consolidation
+- kt:regularization
+difficulty: 2
+created: '2026-12-07'
+status: active

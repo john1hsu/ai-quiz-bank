@@ -1,0 +1,21 @@
+id: ai-000770
+area: reinforcement-learning
+kind: origin
+topic: Thompson sampling
+topic_type: Algorithm
+maturity: foundational
+true_statement: William R. Thompson proposed Thompson sampling in a 1933 Biometrika paper motivated by deciding which of two treatments to give patients.
+false_statement: William R. Thompson proposed Thompson sampling in a 1933 Biometrika paper motivated by deciding which of two slot machines a gambler should play.
+explanation: The question was how likely one unknown success rate is to exceed another, judged from small samples. The method then sat largely ignored for decades until it was shown around 2011 to be highly competitive in practice.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/thompson-sampling.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5eeca9dd6c3d222398cd1953c30d11393564a533
+concepts:
+- kt:thompson-sampling
+- kt:william-r-thompson
+- kt:on-the-likelihood-that-one-unknown-probability-exceeds-another
+difficulty: 1
+created: '2026-12-07'
+status: active

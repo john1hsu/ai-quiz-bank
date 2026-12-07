@@ -1,0 +1,21 @@
+id: ai-000807
+area: computer-vision-and-multimodal
+kind: application
+topic: Instance segmentation
+topic_type: Application
+maturity: established
+true_statement: The Segment Anything Model outputs masks without class labels, so its authors produced instance segmentations by prompting it with boxes from an object detector.
+false_statement: The Segment Anything Model outputs a class label with every mask, so its authors produced instance segmentations without needing an object detector.
+explanation: SAM answers 'which pixels' for a point, box or mask prompt but not 'what is it'. Pairing it with a detector echoes Mask R-CNN's split between finding and naming objects and outlining their pixels.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/instance-segmentation.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 765f0c33b79879fb524ab503aae59e7f17e32559
+concepts:
+- kt:instance-segmentation
+- kt:segment-anything-model
+- kt:object-detection
+difficulty: 2
+created: '2026-12-07'
+status: active

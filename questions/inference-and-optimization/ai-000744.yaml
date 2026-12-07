@@ -1,0 +1,22 @@
+id: ai-000744
+area: inference-and-optimization
+kind: figure
+topic: Grouped-query attention
+topic_type: Architecture
+maturity: established
+true_statement: Mistral 7B, released in 2023, has 32 query heads sharing 8 key-value heads, so its per-token KV cache is a quarter of the multi-head size.
+false_statement: Mistral 7B, released in 2023, has 32 query heads sharing 8 key-value heads, so its per-token KV cache is an eighth of the multi-head size.
+explanation: With H query heads and G key-value heads, the cache shrinks by H/G, here 32/8 = 4, since each key-value head serves four query heads. The number of groups, not the number of query heads, sets the cache size.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/grouped-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 2ba997a9211b7851473b755a295c71ee372e40f9
+concepts:
+- kt:grouped-query-attention
+- kt:mistral-7b
+- kt:kv-cache
+difficulty: 2
+created: '2026-12-07'
+status: active

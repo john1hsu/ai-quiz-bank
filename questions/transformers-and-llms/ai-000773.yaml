@@ -1,0 +1,20 @@
+id: ai-000773
+area: transformers-and-llms
+kind: mechanism
+topic: A Neural Probabilistic Language Model
+topic_type: Work
+maturity: foundational
+true_statement: Bengio et al.'s neural language model learns its word vectors jointly with the next-word predictor, using one lookup matrix shared across every context position.
+false_statement: Bengio et al.'s neural language model learns its word vectors jointly with the next-word predictor, using a separate lookup matrix for each context position.
+explanation: Sharing one matrix means a word gets the same vector wherever it appears, so what is learned about 'cat' in one slot helps everywhere. Similar words end up near each other, letting the model generalise to unseen word sequences.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/a-neural-probabilistic-language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e114af907c3efa1ef9a3d41318b0112ab83ec8c
+concepts:
+- kt:a-neural-probabilistic-language-model
+- kt:embeddings
+difficulty: 2
+created: '2026-12-07'
+status: active

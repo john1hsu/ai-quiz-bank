@@ -1,0 +1,20 @@
+id: ai-000737
+area: governance-and-policy
+kind: mechanism
+topic: NIST Generative AI Profile
+topic_type: Policy
+maturity: established
+true_statement: Each suggested action in NIST AI 600-1 has an ID built from function, subcategory and sequence number, so GV-1.1-001 is the first action under Govern 1.1.
+false_statement: Each suggested action in NIST AI 600-1 has an ID built from function, subcategory and sequence number, so GV-1.1-001 is the first action under Map 1.1.
+explanation: The profile maps its actions onto the AI RMF's four functions, abbreviated GV (Govern), MP (Map), MS (Measure) and MG (Manage). The IDs let a team show which actions it covers when it uses the profile as a checklist.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/nist-generative-ai-profile.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 162310cb1132cd37aecd72ce48c306bdff78055e
+concepts:
+- kt:nist-generative-ai-profile
+- kt:nist-ai-risk-management-framework
+difficulty: 2
+created: '2026-12-07'
+status: active

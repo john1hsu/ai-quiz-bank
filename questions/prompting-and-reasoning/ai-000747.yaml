@@ -1,0 +1,20 @@
+id: ai-000747
+area: prompting-and-reasoning
+kind: mechanism
+topic: Contextual calibration
+topic_type: Technique
+maturity: established
+true_statement: Batch calibration estimates a prompt's label bias from the mean label probabilities over a batch of unlabelled test inputs instead of a content-free probe.
+false_statement: Batch calibration estimates a prompt's label bias from the mean label probabilities over a batch of labelled training examples instead of a content-free probe.
+explanation: Using real inputs avoids the assumption that a placeholder like 'N/A' is neutral, and still needs no labels or gradient updates. Google reported it beat contextual calibration by about 3% on average on PaLM 2-L in 2023.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/contextual-calibration.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5922f66014c626f74d2ad4ae5615710fcca31533
+concepts:
+- kt:contextual-calibration
+- kt:batch-calibration
+difficulty: 2
+created: '2026-12-07'
+status: active

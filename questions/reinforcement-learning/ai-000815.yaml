@@ -1,0 +1,20 @@
+id: ai-000815
+area: reinforcement-learning
+kind: application
+topic: Double Q-learning
+topic_type: Algorithm
+maturity: foundational
+true_statement: Double DQN lets the online network select the next action and DQN's existing target network evaluate it, so it adds no extra networks.
+false_statement: Double DQN lets DQN's existing target network select the next action and the online network evaluate it, so it adds no extra networks.
+explanation: Reusing the target network as the second estimator made the fix almost free. Van Hasselt and colleagues found it reduced the overestimation seen across Atari games and raised DQN's median human-normalised scores.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/double-q-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c0a09787ac833732d14da37eb31368776d51940a
+concepts:
+- kt:double-q-learning
+- kt:deep-q-network
+difficulty: 2
+created: '2026-12-07'
+status: active

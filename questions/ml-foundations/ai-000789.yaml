@@ -1,0 +1,21 @@
+id: ai-000789
+area: ml-foundations
+kind: evidence
+topic: Loss function
+topic_type: Concept
+maturity: foundational
+true_statement: Rosasco and colleagues found hinge and logistic losses give nearly identical convergence rates for classification, both much better than square loss.
+false_statement: Rosasco and colleagues found hinge and square losses give nearly identical convergence rates for classification, both much better than logistic loss.
+explanation: 'All three are convex surrogates for the zero-one loss, which is too discontinuous to optimise directly. The comparison shows that the choice of surrogate still matters: square loss penalises confidently correct predictions, which hurts classification.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/loss-function.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d434dc7621832cd08a41d012ff4b714910d07a9c
+concepts:
+- kt:loss-function
+- kt:support-vector-machine
+- kt:logistic-regression
+difficulty: 3
+created: '2026-12-07'
+status: active

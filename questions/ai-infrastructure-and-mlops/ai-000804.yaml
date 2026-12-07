@@ -1,0 +1,22 @@
+id: ai-000804
+area: ai-infrastructure-and-mlops
+kind: figure
+topic: Tensor parallelism
+topic_type: Technique
+maturity: established
+true_statement: In 2019 Megatron-LM trained an 8.3-billion-parameter GPT-2-style model on 512 V100 GPUs, sustaining 15.1 petaFLOP/s at about 76% scaling efficiency.
+false_statement: In 2019 Megatron-LM trained an 8.3-billion-parameter GPT-2-style model on 512 V100 GPUs, sustaining 15.1 petaFLOP/s at about 96% scaling efficiency.
+explanation: It combined 8-way tensor parallelism inside each server with data parallelism across servers. Losing about a quarter of ideal scaling reflects the all-reduces every layer must wait on, the main cost of splitting matrices.
+as_of: '2019'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/tensor-parallelism.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6ea0d4e5940934f89a396028273c9c91360569e2
+concepts:
+- kt:tensor-parallelism
+- kt:nvidia
+- kt:large-language-model
+difficulty: 2
+created: '2026-12-07'
+status: active

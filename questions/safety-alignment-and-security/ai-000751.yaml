@@ -1,0 +1,19 @@
+id: ai-000751
+area: safety-alignment-and-security
+kind: definition
+topic: Model extraction
+topic_type: Risk
+maturity: established
+true_statement: In model extraction, fidelity is how closely the stolen copy matches the victim's predictions on every input, while accuracy is how well it performs on the task.
+false_statement: In model extraction, accuracy is how closely the stolen copy matches the victim's predictions on every input, while fidelity is how well it performs on the task.
+explanation: Jagielski et al. separated the two goals because a copy can do the task well while disagreeing with the victim on many inputs. High fidelity matters when the copy is meant to stage further attacks, such as transferring adversarial examples.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/model-extraction.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d64107de3955fadeba379a9b3de155633e05b209
+concepts:
+- kt:model-extraction
+difficulty: 2
+created: '2026-12-07'
+status: active

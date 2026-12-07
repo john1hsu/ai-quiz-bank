@@ -1,0 +1,20 @@
+id: ai-000822
+area: agents-and-tool-use
+kind: evidence
+topic: WebArena
+topic_type: Benchmark
+maturity: established
+true_statement: Telling WebArena's GPT-4 agent that some tasks might be impossible made it worse, because it then declared over half of the feasible tasks unachievable.
+false_statement: Telling WebArena's GPT-4 agent that some tasks might be impossible made it better, because it then stopped wasting steps on the truly impossible tasks.
+explanation: The hint pushed the agent to give up too readily. It shows how a single prompt line can shift an agent's behaviour, and why benchmarks include impossible tasks to test whether agents refuse only when they should.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/webarena.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: da0fae1156eefe5d64ec50ce1ba398efe13b8f79
+concepts:
+- kt:webarena
+- kt:ai-evaluation
+difficulty: 3
+created: '2026-12-07'
+status: active

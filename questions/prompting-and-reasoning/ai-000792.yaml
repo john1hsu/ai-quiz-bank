@@ -1,0 +1,21 @@
+id: ai-000792
+area: prompting-and-reasoning
+kind: origin
+topic: Decomposed prompting
+topic_type: Technique
+maturity: established
+true_statement: Decomposed prompting was introduced by Tushar Khot and colleagues, mostly at the Allen Institute for AI, and presented at ICLR 2023.
+false_statement: Decomposed prompting was introduced by Tushar Khot and colleagues, mostly at Google Research, and presented at ICLR 2023.
+explanation: The AI2 team argued that a single few-shot prompt struggles as tasks get more complex, and that modular sub-tasks can each be tuned or swapped. They released code, data and prompts under the Apache-2.0 license.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/decomposed-prompting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6fc4a2d19483d3cf092cc5e81b5ea9da73ba1915
+concepts:
+- kt:decomposed-prompting
+- kt:allen-institute-for-ai
+- kt:decomposed-prompting-a-modular-approach-for-solving-complex-tasks
+difficulty: 1
+created: '2026-12-07'
+status: active

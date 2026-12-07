@@ -1,0 +1,21 @@
+id: ai-000805
+area: computer-vision-and-multimodal
+kind: evidence
+topic: Instance segmentation
+topic_type: Application
+maturity: established
+true_statement: Mask R-CNN's authors found separate per-class sigmoid masks clearly beat a per-pixel softmax over classes, which makes classes compete for each pixel.
+false_statement: Mask R-CNN's authors found a per-pixel softmax over classes clearly beat separate per-class sigmoid masks, which make classes compete for each pixel.
+explanation: Decoupling lets the mask head focus only on which pixels belong to the object, while the box head decides what the object is. Coupling the two through a softmax made masks noticeably worse in their COCO ablation.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/instance-segmentation.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 765f0c33b79879fb524ab503aae59e7f17e32559
+concepts:
+- kt:instance-segmentation
+- kt:mask-r-cnn
+- kt:ms-coco
+difficulty: 3
+created: '2026-12-07'
+status: active

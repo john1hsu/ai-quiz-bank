@@ -1,0 +1,21 @@
+id: ai-000790
+area: prompting-and-reasoning
+kind: mechanism
+topic: Decomposed prompting
+topic_type: Technique
+maturity: established
+true_statement: In decomposed prompting, a few-shot decomposer prompt writes the sub-task steps, and a symbolic controller routes each step to its handler and feeds the answer back.
+false_statement: In decomposed prompting, a symbolic controller writes the sub-task steps, and a few-shot decomposer prompt routes each step to its handler and feeds the answer back.
+explanation: The language model does the planning; plain code does the dispatching and loops until the decomposer emits an end marker. Handlers can be other prompts, trained models, calculators or retrievers, much like functions in a software library.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/decomposed-prompting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6fc4a2d19483d3cf092cc5e81b5ea9da73ba1915
+concepts:
+- kt:decomposed-prompting
+- kt:few-shot-prompting
+- kt:tool-use
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000779
+area: ai-history
+kind: origin
+topic: Allen Newell
+topic_type: Person
+maturity: historical
+true_statement: Newell, Shaw and Simon created the Information Processing Language (IPL), the first list-processing language, whose ideas LISP later built on.
+false_statement: Newell, Shaw and Simon programmed their early AI work in LISP, the first list-processing language, whose ideas IPL later built on.
+explanation: IPL was written to program the Logic Theorist and introduced lists, dynamic memory allocation, recursion and functions as arguments. LISP came afterwards and inherited these ideas, which is part of why list processing was cited in Newell's Turing Award.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/allen-newell.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c670cd3adaab431cdacae63bd4d6f71ff79e20fd
+concepts:
+- kt:allen-newell
+- kt:logic-theorist
+difficulty: 2
+created: '2026-12-07'
+status: active

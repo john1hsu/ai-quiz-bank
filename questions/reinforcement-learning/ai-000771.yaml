@@ -1,0 +1,20 @@
+id: ai-000771
+area: reinforcement-learning
+kind: evidence
+topic: Thompson sampling
+topic_type: Algorithm
+maturity: foundational
+true_statement: Thompson sampling can underperform at pure best-arm identification because it shifts to exploiting the apparently best arm too early.
+false_statement: Thompson sampling can underperform at pure best-arm identification because it keeps exploring clearly inferior arms for too long.
+explanation: It is tuned to collect reward while learning, so once an arm looks best it is played most of the time. When the goal is only to identify the best arm with confidence, spreading pulls more evenly among close contenders is more efficient.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/thompson-sampling.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5eeca9dd6c3d222398cd1953c30d11393564a533
+concepts:
+- kt:thompson-sampling
+- kt:exploration-exploitation
+difficulty: 3
+created: '2026-12-07'
+status: active

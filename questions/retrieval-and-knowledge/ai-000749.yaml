@@ -1,0 +1,20 @@
+id: ai-000749
+area: retrieval-and-knowledge
+kind: origin
+topic: Apache Lucene
+topic_type: Tool
+maturity: established
+true_statement: Doug Cutting released the Lucene search library as open source in 2000, a decade before Elasticsearch was built on top of it.
+false_statement: Doug Cutting released the Lucene search library as open source in 2010, the same year Elasticsearch was built on top of it.
+explanation: Cutting wrote Lucene while learning Java, and it joined Apache in 2001. Elasticsearch arrived in 2010 as one of several products wrapping the by-then mature library.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/retrieval-and-knowledge/apache-lucene.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: ceb46d604eec0dd71793629af03ff3fdc267a901
+concepts:
+- kt:apache-lucene
+- kt:doug-cutting
+difficulty: 1
+created: '2026-12-07'
+status: active

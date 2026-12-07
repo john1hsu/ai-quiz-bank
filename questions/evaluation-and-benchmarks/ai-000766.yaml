@@ -1,0 +1,21 @@
+id: ai-000766
+area: evaluation-and-benchmarks
+kind: mechanism
+topic: HotpotQA
+topic_type: Benchmark
+maturity: established
+true_statement: HotpotQA's distractor setting gives each question its two gold paragraphs mixed with eight distractor paragraphs retrieved by bigram tf-idf.
+false_statement: HotpotQA's distractor setting gives each question its two gold paragraphs mixed with eight distractor paragraphs sampled at random from Wikipedia.
+explanation: Retrieved distractors look relevant to the question, so a system cannot simply pick the on-topic paragraphs. The harder fullwiki setting removes the hand-picked set and makes systems search over five million paragraphs themselves.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/hotpotqa.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 72f93d1d11b2ce0051716a9cabc4434945ef5bf3
+concepts:
+- kt:hotpotqa
+- kt:tf-idf
+- kt:information-retrieval
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000831
+area: inference-and-optimization
+kind: definition
+topic: Lottery ticket hypothesis
+topic_type: Concept
+maturity: established
+true_statement: Zhou and colleagues' supermasks are pruning masks that alone give an untrained, randomly initialized network accuracy far above chance.
+false_statement: Zhou and colleagues' supermasks are pruning masks that let a fully trained network keep its accuracy with only a small fraction of its weights.
+explanation: Choosing which weights to keep can itself act like training, without changing any weight values. Their supermasks reached about 86% on MNIST from random weights, showing how much the mask alone encodes.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/lottery-ticket-hypothesis.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 0dc665c07067617bd98d26a55635a5b675d75a62
+concepts:
+- kt:lottery-ticket-hypothesis
+- kt:weight-initialization
+difficulty: 3
+created: '2026-12-07'
+status: active

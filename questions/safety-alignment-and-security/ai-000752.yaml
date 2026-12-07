@@ -1,0 +1,20 @@
+id: ai-000752
+area: safety-alignment-and-security
+kind: application
+topic: Model extraction
+topic_type: Risk
+maturity: established
+true_statement: Differential privacy does not defend against model extraction, because it protects individual training records rather than the model itself.
+false_statement: Differential privacy is a strong defence against model extraction, because it protects the model itself rather than individual training records.
+explanation: Extraction targets the model's parameters and behaviour, not who was in the training set. NIST instead points to query limits, detecting suspicious query patterns and side-channel hardening, while warning that a determined attacker can get around each.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/model-extraction.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d64107de3955fadeba379a9b3de155633e05b209
+concepts:
+- kt:model-extraction
+- kt:membership-inference-attack
+difficulty: 2
+created: '2026-12-07'
+status: active

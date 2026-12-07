@@ -1,0 +1,23 @@
+id: ai-000819
+area: transformers-and-llms
+kind: figure
+topic: Language model
+topic_type: Concept
+maturity: foundational
+true_statement: Mikolov et al. reported in 2010 that a mixture of recurrent neural network language models cut perplexity by about 50% compared with a state-of-the-art backoff n-gram model.
+false_statement: Mikolov et al. reported in 2010 that a mixture of recurrent neural network language models cut perplexity by about 18% compared with a state-of-the-art backoff n-gram model.
+explanation: About 18% was the reduction in speech-recognition word error rate on a Wall Street Journal task, not in perplexity. Replacing a fixed context window with recurrence let the model use longer histories, though training was costly.
+as_of: '2010'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 9f2d09a5bbb7d00b1fc47d78b554aeafada0d373
+concepts:
+- kt:language-model
+- kt:recurrent-neural-network
+- kt:perplexity
+- kt:automatic-speech-recognition
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000753
+area: safety-alignment-and-security
+kind: figure
+topic: Model extraction
+topic_type: Risk
+maturity: established
+true_statement: In 2024 Carlini and colleagues used ordinary API queries to recover the full final projection matrices of OpenAI's Ada and Babbage models for under $20.
+false_statement: In 2024 Carlini and colleagues used ordinary API queries to recover the full final projection matrices of OpenAI's Ada and Babbage models for under $2,000.
+explanation: The attack confirmed hidden dimensions of 1,024 and 2,048 and was billed as the first to pull precise parameters from black-box production LLMs. The roughly $2,000 figure was their estimate for gpt-3.5-turbo's full matrix, whose hidden size they did recover.
+as_of: '2024'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/model-extraction.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d64107de3955fadeba379a9b3de155633e05b209
+concepts:
+- kt:model-extraction
+- kt:large-language-model
+difficulty: 3
+created: '2026-12-07'
+status: active

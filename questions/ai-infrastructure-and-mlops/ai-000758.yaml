@@ -1,0 +1,21 @@
+id: ai-000758
+area: ai-infrastructure-and-mlops
+kind: mechanism
+topic: AI hardware
+topic_type: Hardware
+maturity: established
+true_statement: Google's TPU v4 supercomputer links its chips through optical circuit switches that can reconfigure the network topology.
+false_statement: Google's TPU v4 supercomputer links its chips through electrical packet switches that keep a fixed network topology.
+explanation: Reconfigurable optics let a pod be rewired for different jobs instead of being locked into one layout. Google reports the switches add under 5% of system cost and under 3% of power, a small price for that flexibility.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/ai-hardware.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 54c0dcc0c4f5b3bc2cf28263ea8fc91de9a8403a
+concepts:
+- kt:ai-hardware
+- kt:tpu
+- kt:distributed-training
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000742
+area: inference-and-optimization
+kind: mechanism
+topic: Grouped-query attention
+topic_type: Architecture
+maturity: established
+true_statement: To uptrain a multi-head checkpoint into grouped-query attention, Ainslie et al. mean-pooled each group's key and value projections, which beat keeping a single head's projections.
+false_statement: To uptrain a multi-head checkpoint into grouped-query attention, Ainslie et al. kept a single head's key and value projections per group, which beat mean-pooling them.
+explanation: Mean pooling keeps some information from every original head, so the converted model starts closer to the original and needs only a little extra pre-training. Keeping one head or initialising randomly both threw more away.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/grouped-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 2ba997a9211b7851473b755a295c71ee372e40f9
+concepts:
+- kt:grouped-query-attention
+- kt:gqa-training-generalized-multi-query-transformer-models-from-multi-head-checkpoints
+difficulty: 3
+created: '2026-12-07'
+status: active

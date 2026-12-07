@@ -1,0 +1,19 @@
+id: ai-000746
+area: prompting-and-reasoning
+kind: evidence
+topic: Contextual calibration
+topic_type: Technique
+maturity: established
+true_statement: 'Zhou et al. found an ''N/A'' probe is not neutral in natural language inference: the model sees the N/A premise matching the N/A hypothesis and leans toward entailment.'
+false_statement: 'Zhou et al. found an ''N/A'' probe is not neutral in natural language inference: the model sees the N/A premise clashing with the N/A hypothesis and leans toward contradiction.'
+explanation: Contextual calibration assumes the content-free input carries no signal. In two-sentence tasks identical placeholders look like agreement, so the estimated bias is wrong, which is why the method failed more often on NLI and paraphrase tasks.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/contextual-calibration.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5922f66014c626f74d2ad4ae5615710fcca31533
+concepts:
+- kt:contextual-calibration
+difficulty: 3
+created: '2026-12-07'
+status: active

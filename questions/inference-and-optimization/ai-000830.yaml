@@ -1,0 +1,21 @@
+id: ai-000830
+area: inference-and-optimization
+kind: mechanism
+topic: Lottery ticket hypothesis
+topic_type: Concept
+maturity: established
+true_statement: For large networks such as ResNet-50 on ImageNet, winning tickets were found by resetting surviving weights to values from early in training rather than to their initial values.
+false_statement: For large networks such as ResNet-50 on ImageNet, winning tickets were found by resetting surviving weights to their initial values rather than to values from early in training.
+explanation: Frankle and colleagues linked tickets to stability against SGD noise, which large networks reach only after some training. Small MNIST networks are already stable at initialization, so resetting to the start works there.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/lottery-ticket-hypothesis.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 0dc665c07067617bd98d26a55635a5b675d75a62
+concepts:
+- kt:lottery-ticket-hypothesis
+- kt:linear-mode-connectivity
+- kt:stochastic-gradient-descent
+difficulty: 3
+created: '2026-12-07'
+status: active

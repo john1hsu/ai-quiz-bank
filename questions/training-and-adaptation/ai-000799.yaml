@@ -1,0 +1,20 @@
+id: ai-000799
+area: training-and-adaptation
+kind: definition
+topic: Zero-shot learning
+topic_type: Paradigm
+maturity: established
+true_statement: Generalized zero-shot learning tests a model on seen and unseen classes mixed together, whereas the classic zero-shot protocol tests only on unseen classes.
+false_statement: Classic zero-shot learning tests a model on seen and unseen classes mixed together, whereas the generalized protocol tests only on unseen classes.
+explanation: Deployed systems meet familiar and novel classes at once, so the generalized setting is the more realistic test. It is also harder, because the model must decide whether an input is novel before it can classify it.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/zero-shot-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 62372d67f4dabee7ed25b492a8526e44add01635
+concepts:
+- kt:zero-shot-learning
+- kt:image-classification
+difficulty: 2
+created: '2026-12-07'
+status: active

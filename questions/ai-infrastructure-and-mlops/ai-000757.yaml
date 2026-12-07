@@ -1,0 +1,22 @@
+id: ai-000757
+area: ai-infrastructure-and-mlops
+kind: figure
+topic: AI hardware
+topic_type: Hardware
+maturity: established
+true_statement: Epoch AI's 2023 study of 47 ML accelerators found FP32 peak performance doubled about every 2.3 years, while memory capacity and bandwidth doubled only about every 4.
+false_statement: Epoch AI's 2023 study of 47 ML accelerators found memory capacity and bandwidth doubled about every 2.3 years, while FP32 peak performance doubled only about every 4.
+explanation: Arithmetic keeps outgrowing the memory that feeds it, so chips increasingly sit waiting for data. That is why headline FLOP/s overstate real throughput and why memory and interconnect now shape AI hardware design.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/ai-hardware.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 54c0dcc0c4f5b3bc2cf28263ea8fc91de9a8403a
+concepts:
+- kt:ai-hardware
+- kt:ai-accelerator
+- kt:high-bandwidth-memory
+difficulty: 2
+created: '2026-12-07'
+status: active

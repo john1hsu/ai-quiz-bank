@@ -1,0 +1,21 @@
+id: ai-000738
+area: governance-and-policy
+kind: origin
+topic: NIST Generative AI Profile
+topic_type: Policy
+maturity: established
+true_statement: NIST published its Generative AI Profile, NIST AI 600-1, in July 2024 under the direction of Executive Order 14110 on safe, secure and trustworthy AI.
+false_statement: NIST published its Generative AI Profile, NIST AI 600-1, in July 2024 under the direction of Executive Order 13859 on the American AI Initiative.
+explanation: EO 14110 (2023) both asked for the profile and supplied its definition of generative AI. EO 13859 is the 2019 order that launched the American AI Initiative, years before generative AI guidance was on the agenda.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/nist-generative-ai-profile.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 162310cb1132cd37aecd72ce48c306bdff78055e
+concepts:
+- kt:nist-generative-ai-profile
+- kt:executive-orders-on-ai
+- kt:nist
+difficulty: 2
+created: '2026-12-07'
+status: active

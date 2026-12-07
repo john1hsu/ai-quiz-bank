@@ -1,0 +1,20 @@
+id: ai-000802
+area: ai-infrastructure-and-mlops
+kind: mechanism
+topic: Tensor parallelism
+topic_type: Technique
+maturity: established
+true_statement: Megatron-LM fuses its vocabulary-split output layer with the cross-entropy loss, so GPUs exchange per-token scalar losses instead of full vocabulary-sized logits.
+false_statement: Megatron-LM fuses its vocabulary-split output layer with the cross-entropy loss, so GPUs exchange full vocabulary-sized logits instead of per-token scalar losses.
+explanation: Gathering logits for a vocabulary of tens of thousands of words at every position would swamp the links between GPUs. Computing the loss on each shard first shrinks the exchange to a handful of numbers per token.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-infrastructure-and-mlops/tensor-parallelism.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6ea0d4e5940934f89a396028273c9c91360569e2
+concepts:
+- kt:tensor-parallelism
+- kt:megatron-lm-training-multi-billion-parameter-language-models-using-model-parallelism
+difficulty: 3
+created: '2026-12-07'
+status: active

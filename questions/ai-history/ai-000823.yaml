@@ -1,0 +1,20 @@
+id: ai-000823
+area: ai-history
+kind: definition
+topic: Heuristic search
+topic_type: Technique
+maturity: foundational
+true_statement: A heuristic is admissible if it never overestimates the remaining cost to a goal, which guarantees that A* returns an optimal path.
+false_statement: A heuristic is admissible if it never underestimates the remaining cost to a goal, which guarantees that A* returns an optimal path.
+explanation: An optimistic estimate means A* never dismisses a node that could lie on a cheaper path. Relaxing a problem, as Manhattan distance does for the 8-puzzle, is a common way to get admissible heuristics.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/heuristic-search.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: b8d13f59a57ceb6dd940ddd306114f5d964d18d0
+concepts:
+- kt:heuristic-search
+- kt:a-star-search
+difficulty: 1
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000772
+area: transformers-and-llms
+kind: origin
+topic: A Neural Probabilistic Language Model
+topic_type: Work
+maturity: foundational
+true_statement: Bengio, Ducharme and Vincent's neural probabilistic language model first appeared at NIPS 2000, three years before its extended JMLR version.
+false_statement: Bengio, Ducharme and Vincent's neural probabilistic language model first appeared in JMLR in 2003, three years before an extended NIPS version.
+explanation: The conference paper came first and the 2003 journal version, which added Christian Jauvin as an author, gave the full experiments. ACM later cited this work when Bengio shared the 2018 Turing Award.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/a-neural-probabilistic-language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e114af907c3efa1ef9a3d41318b0112ab83ec8c
+concepts:
+- kt:a-neural-probabilistic-language-model
+- kt:yoshua-bengio
+difficulty: 1
+created: '2026-12-07'
+status: active

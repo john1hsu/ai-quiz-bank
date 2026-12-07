@@ -1,0 +1,20 @@
+id: ai-000780
+area: ai-history
+kind: mechanism
+topic: Allen Newell
+topic_type: Person
+maturity: historical
+true_statement: In Soar, an impasse spawns a subgoal, and once it is resolved chunking stores a new production so similar problems are later solved by recognition instead of search.
+false_statement: In Soar, an impasse spawns a subgoal, and once it is resolved chunking stores the full search trace so similar problems are later solved by replaying that search.
+explanation: Chunking compiles the outcome of problem solving into a single rule that fires directly next time, which is how Soar learns from experience. It turned Newell's view of thinking as search in problem spaces into a learning architecture.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/allen-newell.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c670cd3adaab431cdacae63bd4d6f71ff79e20fd
+concepts:
+- kt:allen-newell
+- kt:soar
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000775
+area: agents-and-tool-use
+kind: mechanism
+topic: OSWorld
+topic_type: Benchmark
+maturity: emerging
+true_statement: OSWorld scores each task with a script that inspects the files, settings and app state the agent leaves behind, so any route to the correct end state counts.
+false_statement: OSWorld scores each task by comparing the agent's actions with a recorded reference action sequence, so only the recorded route to the end state counts.
+explanation: 'Outcome-based checking fits open-ended desktop work, where there are many valid ways to finish a job. Its weak spot is the checker itself: the 2025 Verified revision mostly fixed evaluators that rejected correct alternatives.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/osworld.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a384e03732bc4c445228a514dfec9e22084a73a4
+concepts:
+- kt:osworld
+- kt:computer-use-agents
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ai-000740
+area: ml-foundations
+kind: mechanism
+topic: Stochastic gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: Averaging the gradient over a minibatch of b examples leaves its expectation unchanged and divides its standard deviation by the square root of b.
+false_statement: Averaging the gradient over a minibatch of b examples leaves its expectation unchanged and divides its standard deviation by b itself.
+explanation: Noise falls only with the square root of batch size, so quadrupling the batch merely halves it. That is why returns diminish as batches grow and batch size is usually set by memory and hardware efficiency rather than noise.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/stochastic-gradient-descent.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e230cea2d7cc75599855aef5807886242118603
+concepts:
+- kt:stochastic-gradient-descent
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000829
+area: inference-and-optimization
+kind: evidence
+topic: Lottery ticket hypothesis
+topic_type: Concept
+maturity: established
+true_statement: Frankle and Carbin found one-shot pruning also uncovers winning tickets, but larger and weaker ones than iterative magnitude pruning over several rounds.
+false_statement: Frankle and Carbin found one-shot pruning uncovers smaller and stronger winning tickets than iterative magnitude pruning over several rounds.
+explanation: 'Pruning a little at a time, retraining and resetting between rounds lets the mask adapt gradually. The catch is cost: iterative pruning trains the dense network repeatedly, which is why the original study skipped ImageNet.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/lottery-ticket-hypothesis.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 0dc665c07067617bd98d26a55635a5b675d75a62
+concepts:
+- kt:lottery-ticket-hypothesis
+- kt:iterative-magnitude-pruning
+- kt:model-pruning
+difficulty: 2
+created: '2026-12-07'
+status: active

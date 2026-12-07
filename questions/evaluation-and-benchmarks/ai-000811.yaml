@@ -1,0 +1,20 @@
+id: ai-000811
+area: evaluation-and-benchmarks
+kind: definition
+topic: BIG-bench
+topic_type: Benchmark
+maturity: established
+true_statement: About 80% of BIG-bench tasks are JSON files of inputs and targets, while the rest are programmatic Python tasks that can query a model over several rounds.
+false_statement: About 80% of BIG-bench tasks are programmatic Python tasks that can query a model over several rounds, while the rest are JSON files of inputs and targets.
+explanation: JSON tasks are easy to contribute and score with standard metrics like exact match. Programmatic tasks cost more to write but can adapt later questions to a model's earlier answers, enabling interactive tests.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/big-bench.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c88354cf2094e9e50d655c32f58e147ce71bfd4b
+concepts:
+- kt:big-bench
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

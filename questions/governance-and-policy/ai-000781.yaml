@@ -1,0 +1,21 @@
+id: ai-000781
+area: governance-and-policy
+kind: definition
+topic: Fairness, accountability and transparency (FAccT)
+topic_type: Field
+maturity: established
+true_statement: Selbst and colleagues' portability trap is assuming a fairness solution designed for one social context will transfer unchanged to another.
+false_statement: Selbst and colleagues' formalism trap is assuming a fairness solution designed for one social context will transfer unchanged to another.
+explanation: 'The formalism trap is a different error: reducing fairness, which is procedural and contested, to a single mathematical definition. All five traps share one root, treating fairness as a property of a model rather than of the sociotechnical system around it.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/fairness-accountability-and-transparency.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: e765065fba0d83640357fc73d61682947559b6a0
+concepts:
+- kt:fairness-accountability-and-transparency
+- kt:algorithmic-bias-and-fairness
+- kt:science-and-technology-studies
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000743
+area: inference-and-optimization
+kind: application
+topic: Grouped-query attention
+topic_type: Architecture
+maturity: established
+true_statement: Llama 2 used grouped-query attention in its 34B and 70B models but kept standard multi-head attention in its 7B and 13B models.
+false_statement: Llama 2 used grouped-query attention in its 7B and 13B models but kept standard multi-head attention in its 34B and 70B models.
+explanation: The KV-cache savings matter most for big models, which are the costly ones to serve and have more heads to collapse. Meta also preferred GQA over multi-query attention because it shards across GPUs more easily.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/grouped-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 2ba997a9211b7851473b755a295c71ee372e40f9
+concepts:
+- kt:grouped-query-attention
+- kt:llama-2
+difficulty: 2
+created: '2026-12-07'
+status: active

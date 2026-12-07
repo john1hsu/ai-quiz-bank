@@ -1,0 +1,21 @@
+id: ai-000816
+area: reinforcement-learning
+kind: mechanism
+topic: Double Q-learning
+topic_type: Algorithm
+maturity: foundational
+true_statement: TD3's clipped double Q-learning uses the minimum of two critics in its target, accepting some underestimation because undervalued actions are avoided rather than propagated.
+false_statement: TD3's clipped double Q-learning uses the maximum of two critics in its target, accepting some overestimation because overvalued actions are avoided rather than propagated.
+explanation: 'In actor-critic methods the online and target critics stay too similar for Double DQN''s trick to work. Taking the minimum is a deliberate pessimistic bias: the policy steers away from undervalued actions, so the error does not compound.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/double-q-learning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c0a09787ac833732d14da37eb31368776d51940a
+concepts:
+- kt:double-q-learning
+- kt:twin-delayed-ddpg
+- kt:actor-critic
+difficulty: 3
+created: '2026-12-07'
+status: active

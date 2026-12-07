@@ -1,0 +1,21 @@
+id: ai-000783
+area: governance-and-policy
+kind: figure
+topic: Fairness, accountability and transparency (FAccT)
+topic_type: Field
+maturity: established
+true_statement: A 2022 study of FAccT's first 224 papers found fairness discussed in 69% of them, against 26% each for transparency and accountability.
+false_statement: A 2022 study of FAccT's first 224 papers found transparency discussed in 69% of them, against 26% each for fairness and accountability.
+explanation: Despite the three-part name, the field's early work leaned heavily on fairness, often tested on a few datasets like Adult Income and COMPAS. Respondents also noted accountability work centred on audits and self-governance rather than regulation.
+as_of: '2022'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/fairness-accountability-and-transparency.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: e765065fba0d83640357fc73d61682947559b6a0
+concepts:
+- kt:fairness-accountability-and-transparency
+- kt:explainable-ai
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000827
+area: governance-and-policy
+kind: evidence
+topic: AI ethics
+topic_type: Field
+maturity: established
+true_statement: Mittelstadt argued that principles borrowed from medical ethics work poorly for AI, because AI development lacks medicine's shared goal, fiduciary duties and professional accountability.
+false_statement: Mittelstadt argued that principles borrowed from medical ethics suit AI well, because AI development shares medicine's common goal, fiduciary duties and professional accountability.
+explanation: In medicine, review boards, licensing and malpractice law turn principles into decisions. Without such machinery, he warned, broad agreement on AI principles can hide deep disagreement, so he called for auditing, licensing and binding accountability.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/ai-ethics.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a421d67c3984692d4e1a83169971516d85466504
+concepts:
+- kt:ai-ethics
+- kt:bioethics
+- kt:ai-governance
+difficulty: 2
+created: '2026-12-07'
+status: active

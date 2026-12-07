@@ -1,0 +1,21 @@
+id: ai-000813
+area: evaluation-and-benchmarks
+kind: evidence
+topic: BIG-bench
+topic_type: Benchmark
+maturity: established
+true_statement: BIG-bench's authors found tasks that improve smoothly with scale tend to rely on knowledge or memorisation, while sudden breakthrough tasks tend to need multi-step reasoning.
+false_statement: BIG-bench's authors found tasks that improve smoothly with scale tend to need multi-step reasoning, while sudden breakthrough tasks tend to rely on knowledge or memorisation.
+explanation: Knowledge accumulates gradually as models grow, while a multi-step task fails until every step works. They also noted that the choice of metric affects whether a curve looks gradual or sudden, a point later critics built on.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/big-bench.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c88354cf2094e9e50d655c32f58e147ce71bfd4b
+concepts:
+- kt:big-bench
+- kt:emergent-abilities
+- kt:scaling-laws
+difficulty: 3
+created: '2026-12-07'
+status: active

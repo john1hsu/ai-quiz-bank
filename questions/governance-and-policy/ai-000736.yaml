@@ -1,0 +1,20 @@
+id: ai-000736
+area: governance-and-policy
+kind: definition
+topic: NIST Generative AI Profile
+topic_type: Policy
+maturity: established
+true_statement: NIST's Generative AI Profile uses the term confabulation for false content stated with confidence, the failure usually called hallucination.
+false_statement: NIST's Generative AI Profile uses the term information integrity for false content stated with confidence, the failure usually called hallucination.
+explanation: 'Confabulation is one of the profile''s twelve generative AI risks. Information integrity is a separate risk on the list: content that blurs fact and fiction and helps disinformation spread at scale, whether or not the model believes it.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/nist-generative-ai-profile.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 162310cb1132cd37aecd72ce48c306bdff78055e
+concepts:
+- kt:nist-generative-ai-profile
+- kt:hallucination
+difficulty: 1
+created: '2026-12-07'
+status: active

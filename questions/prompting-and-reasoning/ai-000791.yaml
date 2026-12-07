@@ -1,0 +1,21 @@
+id: ai-000791
+area: prompting-and-reasoning
+kind: definition
+topic: Decomposed prompting
+topic_type: Technique
+maturity: established
+true_statement: Decomposed prompting can call its decomposer recursively, for example reversing a long list by halving it, whereas least-to-most prompting follows a linear easy-to-hard chain.
+false_statement: Least-to-most prompting can call its decomposer recursively, for example reversing a long list by halving it, whereas decomposed prompting follows a linear easy-to-hard chain.
+explanation: Both methods break problems into sub-questions, but DecomP's program-like structure allows hierarchy and recursion. That let it generalise to longer lists than its exemplars showed, where chain-of-thought did not.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/prompting-and-reasoning/decomposed-prompting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6fc4a2d19483d3cf092cc5e81b5ea9da73ba1915
+concepts:
+- kt:decomposed-prompting
+- kt:least-to-most-prompting
+- kt:chain-of-thought
+difficulty: 2
+created: '2026-12-07'
+status: active

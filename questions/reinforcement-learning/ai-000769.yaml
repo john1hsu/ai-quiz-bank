@@ -1,0 +1,21 @@
+id: ai-000769
+area: reinforcement-learning
+kind: mechanism
+topic: Thompson sampling
+topic_type: Algorithm
+maturity: foundational
+true_statement: In Beta-Bernoulli Thompson sampling, a success adds 1 to the played arm's α and a failure adds 1 to its β, leaving every other arm's posterior unchanged.
+false_statement: In Beta-Bernoulli Thompson sampling, a success adds 1 to every arm's α and a failure adds 1 to every arm's β, keeping all the posteriors in step.
+explanation: Only the played arm produced evidence, so only its Beta posterior moves. Arms tried rarely keep wide posteriors, which occasionally yield high samples and get them explored without any explicit exploration bonus.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/reinforcement-learning/thompson-sampling.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5eeca9dd6c3d222398cd1953c30d11393564a533
+concepts:
+- kt:thompson-sampling
+- kt:multi-armed-bandit
+- kt:bayesian-inference
+difficulty: 2
+created: '2026-12-07'
+status: active

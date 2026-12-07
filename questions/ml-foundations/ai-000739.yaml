@@ -1,0 +1,21 @@
+id: ai-000739
+area: ml-foundations
+kind: definition
+topic: Stochastic gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: Stochastic gradient descent steps along the gradient of one randomly drawn example's loss, an unbiased estimate of the full gradient that costs O(1) per step instead of O(n).
+false_statement: Stochastic gradient descent steps along the gradient of one randomly drawn example's loss, a biased estimate of the full gradient that costs O(n) per step instead of O(1).
+explanation: Averaged over a uniformly random example, the per-example gradient equals the full-dataset gradient, so each step is right on average. The payoff is that step cost no longer grows with dataset size, which is why SGD scales to huge datasets.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/stochastic-gradient-descent.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e230cea2d7cc75599855aef5807886242118603
+concepts:
+- kt:stochastic-gradient-descent
+- kt:gradient-descent
+- kt:loss-function
+difficulty: 1
+created: '2026-12-07'
+status: active

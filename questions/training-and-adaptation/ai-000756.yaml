@@ -1,0 +1,21 @@
+id: ai-000756
+area: training-and-adaptation
+kind: application
+topic: Catastrophic forgetting
+topic_type: Risk
+maturity: foundational
+true_statement: Biderman et al. (2024) found LoRA usually learned the target domain less well than full fine-tuning but preserved the base model's other abilities better.
+false_statement: Biderman et al. (2024) found LoRA usually learned the target domain better than full fine-tuning but preserved the base model's other abilities less well.
+explanation: LoRA's low-rank update can only nudge the model, while full fine-tuning made weight changes of far higher rank. That limits both new learning and forgetting, a trade-off to weigh when adapting an LLM.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/training-and-adaptation/catastrophic-forgetting.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a4f353e956099805bf6b3fd17bca1f979ccd5811
+concepts:
+- kt:catastrophic-forgetting
+- kt:parameter-efficient-fine-tuning
+- kt:fine-tuning
+difficulty: 2
+created: '2026-12-07'
+status: active

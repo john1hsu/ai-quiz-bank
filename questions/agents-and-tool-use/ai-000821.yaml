@@ -1,0 +1,21 @@
+id: ai-000821
+area: agents-and-tool-use
+kind: figure
+topic: WebArena
+topic_type: Benchmark
+maturity: established
+true_statement: When WebArena was released in 2023, human testers completed 78.24% of its tasks, while the best GPT-4 agent with chain-of-thought reached 14.41%.
+false_statement: When WebArena was released in 2023, human testers completed 78.24% of its tasks, while the best GPT-4 agent with chain-of-thought reached 44.41%.
+explanation: The gap showed that strong language models were still poor at long-horizon web work. Failures included settling on the first plausible answer and repeating actions until the step limit ran out.
+as_of: '2023'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/webarena.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: da0fae1156eefe5d64ec50ce1ba398efe13b8f79
+concepts:
+- kt:webarena
+- kt:large-language-model
+difficulty: 2
+created: '2026-12-07'
+status: active

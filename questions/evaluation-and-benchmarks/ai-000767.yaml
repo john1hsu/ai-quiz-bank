@@ -1,0 +1,20 @@
+id: ai-000767
+area: evaluation-and-benchmarks
+kind: definition
+topic: HotpotQA
+topic_type: Benchmark
+maturity: established
+true_statement: HotpotQA's joint exact-match and F1 scores credit a system only when both its answer and its sentence-level supporting facts are right.
+false_statement: HotpotQA's joint exact-match and F1 scores credit a system whenever either its answer or its sentence-level supporting facts are right.
+explanation: The benchmark was built to reward explainable answers, so a lucky guess without the right evidence should not count. Joint scores were far below answer-only scores for the 2018 baseline, showing how often answers lacked correct support.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/hotpotqa.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 72f93d1d11b2ce0051716a9cabc4434945ef5bf3
+concepts:
+- kt:hotpotqa
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

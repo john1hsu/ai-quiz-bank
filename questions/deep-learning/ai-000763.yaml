@@ -1,0 +1,20 @@
+id: ai-000763
+area: deep-learning
+kind: definition
+topic: Weight initialization
+topic_type: Technique
+maturity: foundational
+true_statement: Hidden-layer weights must start random because units given identical starting weights receive identical gradients and stay identical, acting like a single unit.
+false_statement: Hidden-layer weights must start random because units given identical starting weights receive zero gradients and never update, acting like a frozen layer.
+explanation: 'The problem with constant initialization is symmetry, not a lack of gradient: every unit computes the same thing, so gradient descent can never tell them apart. Random draws break that symmetry, while biases can safely start at zero.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/weight-initialization.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 793a76484531647a5afd23e7506679a1308d6b2e
+concepts:
+- kt:weight-initialization
+- kt:backpropagation
+difficulty: 1
+created: '2026-12-07'
+status: active

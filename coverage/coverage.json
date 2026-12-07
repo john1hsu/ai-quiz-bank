@@ -1,72 +1,72 @@
 {
  "totals": {
-  "active": 733
+  "active": 830
  },
  "areas": {
   "agents-and-tool-use": {
-   "active": 51
+   "active": 57
   },
   "ai-history": {
-   "active": 51
+   "active": 57
   },
   "ai-infrastructure-and-mlops": {
-   "active": 49
+   "active": 55
   },
   "computer-vision-and-multimodal": {
-   "active": 49
+   "active": 55
   },
   "deep-learning": {
-   "active": 49
+   "active": 55
   },
   "evaluation-and-benchmarks": {
-   "active": 49
+   "active": 55
   },
   "governance-and-policy": {
-   "active": 48
+   "active": 57
   },
   "inference-and-optimization": {
-   "active": 48
+   "active": 57
   },
   "ml-foundations": {
-   "active": 48
+   "active": 55
   },
   "prompting-and-reasoning": {
-   "active": 48
+   "active": 54
   },
   "reinforcement-learning": {
-   "active": 49
+   "active": 55
   },
   "retrieval-and-knowledge": {
-   "active": 48
+   "active": 54
   },
   "safety-alignment-and-security": {
-   "active": 48
+   "active": 54
   },
   "training-and-adaptation": {
-   "active": 48
+   "active": 54
   },
   "transformers-and-llms": {
-   "active": 50
+   "active": 56
   }
  },
  "kinds": {
   "application": {
-   "active": 66
+   "active": 78
   },
   "definition": {
-   "active": 95
+   "active": 116
   },
   "evidence": {
-   "active": 161
+   "active": 175
   },
   "figure": {
-   "active": 91
+   "active": 101
   },
   "mechanism": {
-   "active": 204
+   "active": 230
   },
   "origin": {
-   "active": 116
+   "active": 130
   }
  },
  "articles": {
@@ -103,6 +103,9 @@
   "articles/agents-and-tool-use/multi-agent-systems.md": {
    "active": 3
   },
+  "articles/agents-and-tool-use/osworld.md": {
+   "active": 3
+  },
   "articles/agents-and-tool-use/planning-in-llms.md": {
    "active": 3
   },
@@ -121,10 +124,16 @@
   "articles/agents-and-tool-use/voyager.md": {
    "active": 3
   },
+  "articles/agents-and-tool-use/webarena.md": {
+   "active": 3
+  },
   "articles/ai-history/a-logical-calculus-of-the-ideas-immanent-in-nervous-activity.md": {
    "active": 3
   },
   "articles/ai-history/ai-winter.md": {
+   "active": 3
+  },
+  "articles/ai-history/allen-newell.md": {
    "active": 3
   },
   "articles/ai-history/artificial-intelligence.md": {
@@ -154,6 +163,9 @@
   "articles/ai-history/geoffrey-hinton.md": {
    "active": 3
   },
+  "articles/ai-history/heuristic-search.md": {
+   "active": 3
+  },
   "articles/ai-history/imagenet-and-alexnet.md": {
    "active": 3
   },
@@ -173,6 +185,9 @@
    "active": 3
   },
   "articles/ai-infrastructure-and-mlops/ai-accelerator.md": {
+   "active": 3
+  },
+  "articles/ai-infrastructure-and-mlops/ai-hardware.md": {
    "active": 3
   },
   "articles/ai-infrastructure-and-mlops/cuda.md": {
@@ -220,6 +235,9 @@
   "articles/ai-infrastructure-and-mlops/tensor-cores.md": {
    "active": 3
   },
+  "articles/ai-infrastructure-and-mlops/tensor-parallelism.md": {
+   "active": 3
+  },
   "articles/ai-infrastructure-and-mlops/tpu.md": {
    "active": 3
   },
@@ -244,7 +262,13 @@
   "articles/computer-vision-and-multimodal/generative-adversarial-network.md": {
    "active": 3
   },
+  "articles/computer-vision-and-multimodal/image-captioning.md": {
+   "active": 3
+  },
   "articles/computer-vision-and-multimodal/image-classification.md": {
+   "active": 3
+  },
+  "articles/computer-vision-and-multimodal/instance-segmentation.md": {
    "active": 3
   },
   "articles/computer-vision-and-multimodal/latent-diffusion-model.md": {
@@ -316,6 +340,9 @@
   "articles/deep-learning/residual-connection.md": {
    "active": 3
   },
+  "articles/deep-learning/rmsprop.md": {
+   "active": 3
+  },
   "articles/deep-learning/universal-approximation-theorem.md": {
    "active": 3
   },
@@ -325,6 +352,9 @@
   "articles/deep-learning/variational-autoencoder.md": {
    "active": 1
   },
+  "articles/deep-learning/weight-initialization.md": {
+   "active": 3
+  },
   "articles/evaluation-and-benchmarks/ai-evaluation.md": {
    "active": 3
   },
@@ -332,6 +362,9 @@
    "active": 3
   },
   "articles/evaluation-and-benchmarks/benchmark-contamination.md": {
+   "active": 3
+  },
+  "articles/evaluation-and-benchmarks/big-bench.md": {
    "active": 3
   },
   "articles/evaluation-and-benchmarks/bleu.md": {
@@ -344,6 +377,9 @@
    "active": 1
   },
   "articles/evaluation-and-benchmarks/gsm8k.md": {
+   "active": 3
+  },
+  "articles/evaluation-and-benchmarks/hotpotqa.md": {
    "active": 3
   },
   "articles/evaluation-and-benchmarks/human-evaluation.md": {
@@ -379,6 +415,9 @@
   "articles/governance-and-policy/ai-chip-export-controls.md": {
    "active": 3
   },
+  "articles/governance-and-policy/ai-ethics.md": {
+   "active": 3
+  },
   "articles/governance-and-policy/ai-governance.md": {
    "active": 3
   },
@@ -409,6 +448,9 @@
   "articles/governance-and-policy/executive-orders-on-ai.md": {
    "active": 3
   },
+  "articles/governance-and-policy/fairness-accountability-and-transparency.md": {
+   "active": 3
+  },
   "articles/governance-and-policy/iso-iec-42001.md": {
    "active": 3
   },
@@ -416,6 +458,9 @@
    "active": 3
   },
   "articles/governance-and-policy/nist-ai-risk-management-framework.md": {
+   "active": 3
+  },
+  "articles/governance-and-policy/nist-generative-ai-profile.md": {
    "active": 3
   },
   "articles/governance-and-policy/oecd-ai-principles.md": {
@@ -439,13 +484,22 @@
   "articles/inference-and-optimization/gptq.md": {
    "active": 3
   },
+  "articles/inference-and-optimization/grouped-query-attention.md": {
+   "active": 3
+  },
   "articles/inference-and-optimization/llm-inference-optimization.md": {
+   "active": 3
+  },
+  "articles/inference-and-optimization/lottery-ticket-hypothesis.md": {
    "active": 3
   },
   "articles/inference-and-optimization/model-compression.md": {
    "active": 3
   },
   "articles/inference-and-optimization/model-pruning.md": {
+   "active": 3
+  },
+  "articles/inference-and-optimization/multi-query-attention.md": {
    "active": 3
   },
   "articles/inference-and-optimization/orca-serving-system.md": {
@@ -499,8 +553,14 @@
   "articles/ml-foundations/hidden-markov-model.md": {
    "active": 3
   },
+  "articles/ml-foundations/loss-function.md": {
+   "active": 3
+  },
   "articles/ml-foundations/machine-learning.md": {
    "active": 3
+  },
+  "articles/ml-foundations/mathematical-optimization.md": {
+   "active": 1
   },
   "articles/ml-foundations/overfitting.md": {
    "active": 3
@@ -514,6 +574,9 @@
   "articles/ml-foundations/statistical-learning-theory.md": {
    "active": 3
   },
+  "articles/ml-foundations/stochastic-gradient-descent.md": {
+   "active": 3
+  },
   "articles/ml-foundations/supervised-learning.md": {
    "active": 3
   },
@@ -521,6 +584,12 @@
    "active": 3
   },
   "articles/prompting-and-reasoning/chain-of-thought.md": {
+   "active": 3
+  },
+  "articles/prompting-and-reasoning/contextual-calibration.md": {
+   "active": 3
+  },
+  "articles/prompting-and-reasoning/decomposed-prompting.md": {
    "active": 3
   },
   "articles/prompting-and-reasoning/few-shot-prompting.md": {
@@ -586,6 +655,9 @@
   "articles/reinforcement-learning/deep-q-network.md": {
    "active": 3
   },
+  "articles/reinforcement-learning/double-q-learning.md": {
+   "active": 3
+  },
   "articles/reinforcement-learning/exploration-exploitation.md": {
    "active": 3
   },
@@ -616,7 +688,13 @@
   "articles/reinforcement-learning/temporal-difference-learning.md": {
    "active": 3
   },
+  "articles/reinforcement-learning/thompson-sampling.md": {
+   "active": 3
+  },
   "articles/reinforcement-learning/upper-confidence-bound.md": {
+   "active": 3
+  },
+  "articles/retrieval-and-knowledge/apache-lucene.md": {
    "active": 3
   },
   "articles/retrieval-and-knowledge/approximate-nearest-neighbor-search.md": {
@@ -647,6 +725,9 @@
    "active": 3
   },
   "articles/retrieval-and-knowledge/named-entity-recognition.md": {
+   "active": 3
+  },
+  "articles/retrieval-and-knowledge/recommender-system.md": {
    "active": 3
   },
   "articles/retrieval-and-knowledge/reranking.md": {
@@ -700,7 +781,13 @@
   "articles/safety-alignment-and-security/mechanistic-interpretability.md": {
    "active": 3
   },
+  "articles/safety-alignment-and-security/model-extraction.md": {
+   "active": 3
+  },
   "articles/safety-alignment-and-security/prompt-injection.md": {
+   "active": 3
+  },
+  "articles/safety-alignment-and-security/responsible-scaling-policy.md": {
    "active": 3
   },
   "articles/safety-alignment-and-security/reward-hacking.md": {
@@ -716,6 +803,9 @@
    "active": 3
   },
   "articles/training-and-adaptation/bradley-terry-model.md": {
+   "active": 3
+  },
+  "articles/training-and-adaptation/catastrophic-forgetting.md": {
    "active": 3
   },
   "articles/training-and-adaptation/constitutional-ai.md": {
@@ -763,6 +853,12 @@
   "articles/training-and-adaptation/transfer-learning.md": {
    "active": 3
   },
+  "articles/training-and-adaptation/zero-shot-learning.md": {
+   "active": 3
+  },
+  "articles/transformers-and-llms/a-neural-probabilistic-language-model.md": {
+   "active": 3
+  },
   "articles/transformers-and-llms/attention-is-all-you-need.md": {
    "active": 3
   },
@@ -785,6 +881,9 @@
    "active": 3
   },
   "articles/transformers-and-llms/kv-cache.md": {
+   "active": 3
+  },
+  "articles/transformers-and-llms/language-model.md": {
    "active": 3
   },
   "articles/transformers-and-llms/language-models-are-few-shot-learners.md": {

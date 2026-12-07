@@ -1,0 +1,21 @@
+id: ai-000825
+area: ai-history
+kind: mechanism
+topic: Heuristic search
+topic_type: Technique
+maturity: foundational
+true_statement: Korf's IDA* (1985) cut A*'s memory to linear space by running repeated depth-first searches with a rising cutoff on f.
+false_statement: Korf's IDA* (1985) cut A*'s memory to linear space by keeping only the few best nodes of the frontier at each depth, like beam search.
+explanation: A* must store its whole frontier, so memory usually runs out before time. IDA* stays optimal with an admissible heuristic, but because it remembers no visited states it struggles in spaces with many cycles.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/heuristic-search.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: b8d13f59a57ceb6dd940ddd306114f5d964d18d0
+concepts:
+- kt:heuristic-search
+- kt:iterative-deepening-a-star
+- kt:beam-search
+difficulty: 2
+created: '2026-12-07'
+status: active

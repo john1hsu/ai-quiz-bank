@@ -1,0 +1,20 @@
+id: ai-000812
+area: evaluation-and-benchmarks
+kind: application
+topic: BIG-bench
+topic_type: Benchmark
+maturity: established
+true_statement: Every BIG-bench task file carries a fixed canary string so developers can detect the benchmark and filter it out of web-scraped training data.
+false_statement: Every BIG-bench task file carries a fixed canary string so evaluators can spot copied answers in model outputs at test time.
+explanation: Public test sets end up in web crawls, and a model trained on them can score well by memory. The canary only helps if developers actually search for it and drop matching documents before training.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/evaluation-and-benchmarks/big-bench.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c88354cf2094e9e50d655c32f58e147ce71bfd4b
+concepts:
+- kt:big-bench
+- kt:benchmark-contamination
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000765
+area: deep-learning
+kind: evidence
+topic: Weight initialization
+topic_type: Technique
+maturity: foundational
+true_statement: He and colleagues reported that their rectifier-aware initialization let a 30-layer ReLU network converge where Xavier initialization stalled.
+false_statement: He and colleagues reported that Xavier initialization let a 30-layer ReLU network converge where their rectifier-aware initialization stalled.
+explanation: Xavier's derivation assumes roughly linear, zero-mean units, but ReLU zeroes about half its inputs, so signals shrink layer after layer. Doubling the variance to 2/n compensates, which made very deep ReLU nets trainable from scratch.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/weight-initialization.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 793a76484531647a5afd23e7506679a1308d6b2e
+concepts:
+- kt:weight-initialization
+- kt:delving-deep-into-rectifiers
+- kt:activation-function
+difficulty: 2
+created: '2026-12-07'
+status: active

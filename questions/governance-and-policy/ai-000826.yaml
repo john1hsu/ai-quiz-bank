@@ -1,0 +1,21 @@
+id: ai-000826
+area: governance-and-policy
+kind: definition
+topic: AI ethics
+topic_type: Field
+maturity: established
+true_statement: Floridi and Cowls added explicability to bioethics' four principles, combining intelligibility (how the system works) with accountability (who is responsible for it).
+false_statement: Floridi and Cowls added explicability to bioethics' four principles, combining intelligibility (how the system works) with fairness (whether it treats groups equally).
+explanation: They found most of 47 principles across six major AI guidelines fit beneficence, non-maleficence, autonomy and justice. What AI needed in addition was a way to understand systems and to know who answers for them.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/governance-and-policy/ai-ethics.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a421d67c3984692d4e1a83169971516d85466504
+concepts:
+- kt:ai-ethics
+- kt:bioethics
+- kt:explainable-ai
+difficulty: 2
+created: '2026-12-07'
+status: active

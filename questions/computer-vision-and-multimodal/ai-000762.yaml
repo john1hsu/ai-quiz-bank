@@ -1,0 +1,20 @@
+id: ai-000762
+area: computer-vision-and-multimodal
+kind: application
+topic: Image captioning
+topic_type: Application
+maturity: established
+true_statement: BLIP cleans noisy web image-text data by having a captioner write synthetic captions for web images and a learned filter discard the poor ones.
+false_statement: BLIP cleans noisy web image-text data by having a captioner write synthetic captions for web images and human annotators discard the poor ones.
+explanation: Web pairs are plentiful but noisy, and curated caption sets are small. Bootstrapping with a model-based filter scales the clean-up, and the cleaned data improved captioning while one model served both understanding and generation tasks.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/image-captioning.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 5287db1b77fb6df7c466d5a68b5f9886c517911f
+concepts:
+- kt:image-captioning
+- kt:vision-language-model
+difficulty: 2
+created: '2026-12-07'
+status: active

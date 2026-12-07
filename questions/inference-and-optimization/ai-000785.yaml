@@ -1,0 +1,20 @@
+id: ai-000785
+area: inference-and-optimization
+kind: mechanism
+topic: Multi-query attention
+topic_type: Architecture
+maturity: established
+true_statement: Multi-query attention saves memory only when a KV cache is used; a single uncached forward pass still forms a separate query-key product for every query head.
+false_statement: Multi-query attention saves memory even without a KV cache, because a single uncached forward pass forms one query-key product shared by every query head.
+explanation: Each query head still has its own queries, so the attention scores are computed per head whatever happens to keys and values. The win is a cache that holds one key and value vector per token instead of one per head.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/multi-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 12c8a26eb019490bc6517a02fe463469dcc69569
+concepts:
+- kt:multi-query-attention
+- kt:kv-cache
+difficulty: 3
+created: '2026-12-07'
+status: active

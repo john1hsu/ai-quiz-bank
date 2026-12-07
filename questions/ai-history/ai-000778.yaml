@@ -1,0 +1,21 @@
+id: ai-000778
+area: ai-history
+kind: definition
+topic: Allen Newell
+topic_type: Person
+maturity: historical
+true_statement: Newell and Simon's physical symbol system hypothesis holds that a physical symbol system has the necessary and sufficient means for general intelligent action.
+false_statement: Newell and Simon's physical symbol system hypothesis holds that a physical symbol system has necessary but not sufficient means for general intelligent action.
+explanation: 'The claim is two-sided: any general intelligence must be a symbol system, and a symbol system of the right kind is enough. They framed it as an empirical hypothesis to test by building programs, the core bet of symbolic AI.'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ai-history/allen-newell.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: c670cd3adaab431cdacae63bd4d6f71ff79e20fd
+concepts:
+- kt:allen-newell
+- kt:physical-symbol-system-hypothesis
+- kt:symbolic-ai
+difficulty: 1
+created: '2026-12-07'
+status: active

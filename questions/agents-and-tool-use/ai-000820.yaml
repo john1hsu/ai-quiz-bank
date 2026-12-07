@@ -1,0 +1,21 @@
+id: ai-000820
+area: agents-and-tool-use
+kind: definition
+topic: WebArena
+topic_type: Benchmark
+maturity: established
+true_statement: WebArena runs self-hosted copies of open-source web apps, such as GitLab and a Magento store, in containers so their state can be reset for reproducible runs.
+false_statement: WebArena runs agents on the live public websites of GitLab and Magento, recording page snapshots so that runs can be replayed reproducibly.
+explanation: Live sites change over time and cached pages cannot react to actions, so neither supports fair, repeatable tests of agents that click and type. Self-hosted apps filled with realistic data give both realism and a clean reset.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/webarena.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: da0fae1156eefe5d64ec50ce1ba398efe13b8f79
+concepts:
+- kt:webarena
+- kt:ai-agent
+- kt:carnegie-mellon-university
+difficulty: 1
+created: '2026-12-07'
+status: active

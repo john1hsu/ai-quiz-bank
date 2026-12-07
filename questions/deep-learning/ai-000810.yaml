@@ -1,0 +1,20 @@
+id: ai-000810
+area: deep-learning
+kind: application
+topic: RMSprop
+topic_type: Algorithm
+maturity: established
+true_statement: PyTorch's RMSprop adds epsilon after taking the square root of the averaged squared gradient, while TensorFlow adds it before, so hyperparameters do not transfer exactly.
+false_statement: PyTorch's RMSprop adds epsilon before taking the square root of the averaged squared gradient, while TensorFlow adds it after, so hyperparameters do not transfer exactly.
+explanation: Epsilon only guards against division by zero, but where it sits changes its effective size, especially when gradients are tiny. Defaults also differ between libraries, so porting a training recipe needs care.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/deep-learning/rmsprop.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 3198e9dc02b8399f8de6409eff6836984e5a0090
+concepts:
+- kt:rmsprop
+- kt:pytorch
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000818
+area: transformers-and-llms
+kind: origin
+topic: Language model
+topic_type: Concept
+maturity: foundational
+true_statement: Claude Shannon's 1948 paper built ever-closer approximations to English as a Markov process, producing the higher-order samples by hand from randomly opened books.
+false_statement: Claude Shannon's 1948 paper built ever-closer approximations to English as a Markov process, producing the higher-order samples by computer from tables of counted text.
+explanation: He would open a book at random, find the chosen letter or word, and record what followed it, then repeat. Each extra step of context made the output look more like English, the core intuition behind n-gram language models.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 9f2d09a5bbb7d00b1fc47d78b554aeafada0d373
+concepts:
+- kt:language-model
+- kt:markov-chain
+difficulty: 2
+created: '2026-12-07'
+status: active

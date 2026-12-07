@@ -1,0 +1,21 @@
+id: ai-000786
+area: inference-and-optimization
+kind: application
+topic: Multi-query attention
+topic_type: Architecture
+maturity: established
+true_statement: Google's 540B-parameter PaLM used multi-query attention, reporting a neutral effect on quality and training speed and significant savings in decoding.
+false_statement: Google's 540B-parameter PaLM used grouped-query attention, reporting a neutral effect on quality and training speed and significant savings in decoding.
+explanation: PaLM predates grouped-query attention, which arrived in 2023 as a middle ground. Its serving work credited multi-query attention, with suitable partitioning over TPU v4 chips, for supporting contexts up to 32 times longer.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/inference-and-optimization/multi-query-attention.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 12c8a26eb019490bc6517a02fe463469dcc69569
+concepts:
+- kt:multi-query-attention
+- kt:palm
+- kt:context-window
+difficulty: 2
+created: '2026-12-07'
+status: active

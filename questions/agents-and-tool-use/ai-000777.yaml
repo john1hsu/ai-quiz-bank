@@ -1,0 +1,21 @@
+id: ai-000777
+area: agents-and-tool-use
+kind: figure
+topic: OSWorld
+topic_type: Benchmark
+maturity: emerging
+true_statement: OSWorld-Verified's maintainers noted in 2025 that one model scored anywhere from 9.1% to 23.0% depending on the step budget it was given.
+false_statement: OSWorld-Verified's maintainers noted in 2025 that one model scored anywhere from 9.1% to 23.0% depending on the virtual machine host it ran on.
+explanation: More allowed steps give an agent more chances to recover from mistakes, so the budget changes the score a lot. Results are only comparable when run under the same protocol, a caution worth applying to every reported number.
+as_of: '2025'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/agents-and-tool-use/osworld.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: a384e03732bc4c445228a514dfec9e22084a73a4
+concepts:
+- kt:osworld
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ai-000788
+area: ml-foundations
+kind: mechanism
+topic: Loss function
+topic_type: Concept
+maturity: foundational
+true_statement: For a softmax classifier trained with cross-entropy, the gradient of the loss with respect to each logit is simply the predicted probability minus the label.
+false_statement: For a softmax classifier trained with cross-entropy, the gradient of the loss with respect to each logit is simply the label divided by the predicted probability.
+explanation: The log in cross-entropy cancels the exponential in softmax, leaving a clean difference between prediction and target. That makes the combination cheap and numerically stable to backpropagate, one reason it is the default for classification.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/loss-function.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: d434dc7621832cd08a41d012ff4b714910d07a9c
+concepts:
+- kt:loss-function
+- kt:cross-entropy
+- kt:backpropagation
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ai-000741
+area: ml-foundations
+kind: evidence
+topic: Stochastic gradient descent
+topic_type: Algorithm
+maturity: foundational
+true_statement: Keskar et al. found large-batch training tends to converge to sharp minimizers that generalize worse, while batches of about 32 to 512 reach flatter ones.
+false_statement: Keskar et al. found large-batch training tends to converge to flat minimizers that generalize better, while batches of about 32 to 512 reach sharper ones.
+explanation: They attribute the difference to the gradient noise of small batches, which helps the optimizer escape sharp basins. It means SGD's noise acts partly as a regularizer, not only as a cost to be averaged away.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/ml-foundations/stochastic-gradient-descent.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e230cea2d7cc75599855aef5807886242118603
+concepts:
+- kt:stochastic-gradient-descent
+- kt:overfitting
+difficulty: 3
+created: '2026-12-07'
+status: active

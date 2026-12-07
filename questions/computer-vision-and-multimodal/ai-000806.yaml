@@ -1,0 +1,21 @@
+id: ai-000806
+area: computer-vision-and-multimodal
+kind: mechanism
+topic: Instance segmentation
+topic_type: Application
+maturity: established
+true_statement: RoIAlign samples region features by bilinear interpolation instead of rounding region coordinates to the feature grid as RoIPool did, which sharpened Mask R-CNN's masks.
+false_statement: RoIPool samples region features by bilinear interpolation instead of rounding region coordinates to the feature grid as RoIAlign did, which sharpened Mask R-CNN's masks.
+explanation: Rounding shifts features slightly away from the pixels they describe, which hardly matters for a box but hurts a pixel-accurate mask. The gain from RoIAlign was largest on coarse, high-stride backbones, where rounding errors are biggest.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/computer-vision-and-multimodal/instance-segmentation.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 765f0c33b79879fb524ab503aae59e7f17e32559
+concepts:
+- kt:instance-segmentation
+- kt:mask-r-cnn
+- kt:faster-r-cnn
+difficulty: 2
+created: '2026-12-07'
+status: active

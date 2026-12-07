@@ -1,0 +1,21 @@
+id: ai-000797
+area: safety-alignment-and-security
+kind: mechanism
+topic: Responsible scaling policy
+topic_type: Policy
+maturity: emerging
+true_statement: In METR's outline of a responsible scaling policy, 'limits' are capability observations that would make scaling unsafe, while 'response' is the commitment to pause if protections lag.
+false_statement: In METR's outline of a responsible scaling policy, 'response' names capability observations that would make scaling unsafe, while 'limits' is the commitment to pause if protections lag.
+explanation: METR's five elements are limits, protections, evaluation, response and accountability. Evaluations watch for the limits, and the response says what happens when they are reached, which makes the policy conditional rather than a fixed plan.
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/safety-alignment-and-security/responsible-scaling-policy.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 349eddd3494e88cf4c0e326f7a439b0a0a183661
+concepts:
+- kt:responsible-scaling-policy
+- kt:metr
+- kt:ai-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

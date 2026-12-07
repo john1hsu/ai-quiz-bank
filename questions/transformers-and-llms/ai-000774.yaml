@@ -1,0 +1,21 @@
+id: ai-000774
+area: transformers-and-llms
+kind: figure
+topic: A Neural Probabilistic Language Model
+topic_type: Work
+maturity: foundational
+true_statement: In Bengio et al.'s 2003 neural language model, about 99.7% of the computation on AP News went into the vocabulary-sized softmax output layer.
+false_statement: In Bengio et al.'s 2003 neural language model, about 99.7% of the computation on AP News went into the tanh hidden layer.
+explanation: Scoring every word in a vocabulary of about 18,000 at every step dwarfs the rest of the network. The authors suggested hierarchical output layers and sampling subsets of words, ideas later used to make neural language models practical.
+as_of: '2003'
+source:
+  repo: john1hsu/ai-knowledge-graph
+  path: articles/transformers-and-llms/a-neural-probabilistic-language-model.md
+  commit: 2711c1589de7898758e2a60a84841d8d8b32a912
+  blob: 6e114af907c3efa1ef9a3d41318b0112ab83ec8c
+concepts:
+- kt:a-neural-probabilistic-language-model
+- kt:language-model
+difficulty: 3
+created: '2026-12-07'
+status: active
